@@ -103,6 +103,10 @@ jobs:
           git pull --rebase origin main
           git push origin main
 
+      - name: Purge jsDelivr CDN cache for instant website sync
+        if: success()
+        run: curl -fsS "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/data/rule-watch.json" >/dev/null || true
+
       - name: Optional Telegram notification
         if: success()
         env:
