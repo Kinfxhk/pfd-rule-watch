@@ -27,8 +27,11 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.error
+import urllib.parse
 import urllib.request
+from collections import defaultdict, deque
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
@@ -147,36 +150,42 @@ def _strip_noise_lines(raw_text: str) -> str:
 
 def clean_html_to_text(raw_html: str) -> str:
     if BeautifulSoup is not None:
-        soup = BeautifulSoup(raw_html, "html.parser")
-        container = (
-            soup.find("article")
-            or soup.find("main")
-            or soup.find(attrs={"role": "main"})
-            or soup.body
-            or soup
-        )
-        # Decompose structural chrome and noisy widgets
-        for tag in container.find_all(["script", "style", "noscript", "svg", "nav", "header", "footer", "aside", "form", "iframe"]):
-            tag.decompose()
         noisy_class_re = re.compile(
             r"(related[-_]?articles|intercom-reaction|article-footer|breadcrumb|table-of-contents|toc[-_]|cookie|consent|newsletter|sidebar|share[-_]?buttons)",
             re.I,
         )
-        for node in list(container.find_all(attrs={"class": noisy_class_re})):
-            if getattr(node, "attrs", None) is not None:
-                node.decompose()
-        raw_text = container.get_text("\n")
+
+        def _extract_from(node: Any) -> str:
+            for tag in node.find_all(["script", "style", "noscript", "svg", "nav", "header", "footer", "aside", "form", "iframe"]):
+                tag.decompose()
+            for noisy in list(node.find_all(attrs={"class": noisy_class_re})):
+                if getattr(noisy, "attrs", None) is not None:
+                    noisy.decompose()
+            return _strip_noise_lines(node.get_text("\n"))
+
+        soup = BeautifulSoup(raw_html, "html.parser")
+        primary = soup.find("article") or soup.find("main") or soup.find(attrs={"role": "main"})
+        if primary is not None:
+            txt = _extract_from(BeautifulSoup(str(primary), "html.parser"))
+            if len(txt) >= 160:
+                return txt
+        body = soup.body or soup
+        return _extract_from(body)
     else:
+        def _clean_regex(chunk: str) -> str:
+            c = re.sub(r"<(script|style|noscript|svg|nav|header|footer|aside|form)\b[^>]*>[\s\S]*?</\1>", " ", chunk, flags=re.I)
+            c = re.sub(r"<(br|p|div|li|tr|h[1-6]|section|dt|dd)\b[^>]*>", "\n", c, flags=re.I)
+            c = re.sub(r"<[^>]+>", " ", c)
+            return _strip_noise_lines(html_lib.unescape(c))
+
         m = re.search(r"<article\b[^>]*>([\s\S]*?)</article>", raw_html, flags=re.I)
         if not m:
             m = re.search(r"<main\b[^>]*>([\s\S]*?)</main>", raw_html, flags=re.I)
-        chunk = m.group(1) if m else raw_html
-        chunk = re.sub(r"<(script|style|noscript|svg|nav|header|footer|aside|form)\b[^>]*>[\s\S]*?</\1>", " ", chunk, flags=re.I)
-        chunk = re.sub(r"<(br|p|div|li|tr|h[1-6]|section|dt|dd)\b[^>]*>", "\n", chunk, flags=re.I)
-        chunk = re.sub(r"<[^>]+>", " ", chunk)
-        raw_text = html_lib.unescape(chunk)
-
-    return _strip_noise_lines(raw_text)
+        if m:
+            txt = _clean_regex(m.group(1))
+            if len(txt) >= 160:
+                return txt
+        return _clean_regex(raw_html)
 
 
 def normalize_markdown(md: str) -> str:
@@ -219,45 +228,76 @@ def fetch_via_playwright(url: str, timeout_ms: int = 30000) -> tuple[bool, str, 
         return False, "", f"pw_err:{type(exc).__name__}"
 
 
+def interleave_by_host(items: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Round-robin pages across hostnames so we never burst-hammer one domain."""
+    buckets: dict[str, deque[dict[str, Any]]] = defaultdict(deque)
+    host_order: list[str] = []
+    for item in items:
+        host = urllib.parse.urlparse(str(item.get("url") or "")).netloc.lower()
+        if host not in buckets:
+            host_order.append(host)
+        buckets[host].append(item)
+    out: list[dict[str, Any]] = []
+    while host_order:
+        next_order: list[str] = []
+        for h in host_order:
+            q = buckets[h]
+            if q:
+                out.append(q.popleft())
+            if q:
+                next_order.append(h)
+        host_order = next_order
+    return out
+
+
 def fetch_page(session: Any, item: dict[str, Any], *, use_playwright: bool = False) -> tuple[bool, str, str]:
     url = item["url"]
     kind = item.get("kind", "html")
     primary_err = ""
 
-    try:
-        if session is not None:
-            r = session.get(url, timeout=25, allow_redirects=True)
-            status_code = r.status_code
-            body_text = r.text
-        else:
-            req = urllib.request.Request(
-                url,
-                headers={"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36"},
-            )
-            with urllib.request.urlopen(req, timeout=25) as resp:
-                status_code = resp.status
-                body_text = resp.read().decode("utf-8", "ignore")
-
-        if status_code != 200:
-            primary_err = f"HTTP {status_code}"
-        elif kind != "zendesk" and kind != "md" and is_interstitial(body_text):
-            primary_err = "waf_interstitial"
-        else:
-            if kind == "zendesk":
-                payload = json.loads(body_text)
-                art = payload.get("article") or {}
-                title = str(art.get("title") or "").strip()
-                body = str(art.get("body") or "")
-                text = (title + "\n" + clean_html_to_text(body)).strip()
-            elif kind == "md":
-                text = normalize_markdown(body_text)
+    for attempt in range(2):
+        try:
+            if session is not None:
+                r = session.get(url, timeout=25, allow_redirects=True)
+                status_code = r.status_code
+                body_text = r.text
             else:
-                text = clean_html_to_text(body_text)
-            if len(text) >= 120:
-                return True, text, "ok"
-            primary_err = f"too_short({len(text)})"
-    except Exception as exc:
-        primary_err = f"err:{type(exc).__name__}"
+                req = urllib.request.Request(
+                    url,
+                    headers={"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36"},
+                )
+                with urllib.request.urlopen(req, timeout=25) as resp:
+                    status_code = resp.status
+                    body_text = resp.read().decode("utf-8", "ignore")
+
+            if status_code != 200:
+                primary_err = f"HTTP {status_code}"
+                if status_code in (403, 429, 502, 503) and attempt == 0:
+                    time.sleep(3.5)
+                    continue
+            elif kind != "zendesk" and kind != "md" and is_interstitial(body_text):
+                primary_err = "waf_interstitial"
+            else:
+                if kind == "zendesk":
+                    payload = json.loads(body_text)
+                    art = payload.get("article") or {}
+                    title = str(art.get("title") or "").strip()
+                    body = str(art.get("body") or "")
+                    text = (title + "\n" + clean_html_to_text(body)).strip()
+                elif kind == "md":
+                    text = normalize_markdown(body_text)
+                else:
+                    text = clean_html_to_text(body_text)
+                if len(text) >= 120:
+                    return True, text, "ok"
+                primary_err = f"too_short({len(text)})"
+            break
+        except Exception as exc:
+            primary_err = f"err:{type(exc).__name__}"
+            if attempt == 0:
+                time.sleep(2.0)
+                continue
+            break
 
     if use_playwright and kind == "html":
         pw_ok, pw_text, pw_status = fetch_via_playwright(url)
@@ -495,6 +535,10 @@ def scan_watchlist(
     today = now.strftime("%Y-%m-%d")
 
     session = cffi_requests.Session(impersonate="chrome") if cffi_requests is not None else None
+    ordered_items = interleave_by_host(items)
+    host_last_fetch: dict[str, float] = {}
+    min_host_gap = float(os.environ.get("PFD_HOST_COOLDOWN_SECS", "2.2"))
+    watchlist_by_key: dict[str, dict[str, Any]] = {}
 
     new_events: list[dict[str, Any]] = []
     watchlist_rows: list[dict[str, Any]] = []
@@ -503,7 +547,12 @@ def scan_watchlist(
     error_count = 0
     new_baselines = 0
 
-    for item in items:
+    for item in ordered_items:
+        host = urllib.parse.urlparse(str(item.get("url") or "")).netloc.lower()
+        if host and host in host_last_fetch and min_host_gap > 0:
+            elapsed = time.monotonic() - host_last_fetch[host]
+            if elapsed < min_host_gap:
+                time.sleep(min_host_gap - elapsed)
         key = item["key"]
         firm_slug = item["firm"]
         firm_info = firms_meta.get(firm_slug) or {}
@@ -518,6 +567,8 @@ def scan_watchlist(
         snapshot_url = f"https://github.com/{repo_slug}/blob/main/snapshots/{key}.txt"
 
         ok, text, detail = fetch_page(session, item_enriched, use_playwright=use_playwright)
+        if host:
+            host_last_fetch[host] = time.monotonic()
         status = classify_fetch_status(ok, detail)
 
         if not ok:
@@ -651,6 +702,10 @@ def scan_watchlist(
             "history_url": history_url,
             "snapshot_url": snapshot_url,
         })
+
+    # Preserve original watchlist.json display order in output JSON
+    row_by_key = {r["key"]: r for r in watchlist_rows}
+    watchlist_rows = [row_by_key[it["key"]] for it in items if it["key"] in row_by_key]
 
     # Prepend new events and trim rolling archive
     if new_events:

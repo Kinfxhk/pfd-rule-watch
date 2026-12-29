@@ -87,6 +87,25 @@ class TestScanRules(unittest.TestCase):
             self.assertIn("Minimum payout is $1,000.", ev["hunks"][0]["added"])
 
 
+    def test_interleave_by_host_and_body_fallback(self):
+        items = [
+            {"key": "a1", "url": "https://a.example/1"},
+            {"key": "a2", "url": "https://a.example/2"},
+            {"key": "b1", "url": "https://b.example/1"},
+            {"key": "c1", "url": "https://c.example/1"},
+        ]
+        order = [x["key"] for x in scan_rules.interleave_by_host(items)]
+        self.assertEqual(order, ["a1", "b1", "c1", "a2"])
+
+        short_main = """
+        <html><body>
+          <main><h1>Terms</h1></main>
+          <section><p>Section 1: All simulated accounts remain subject to compliance review, consistency thresholds, and prohibited conduct clauses across all regions.</p></section>
+        </body></html>
+        """
+        extracted = scan_rules.clean_html_to_text(short_main)
+        self.assertIn("prohibited conduct clauses", extracted)
+
     def test_public_url_conversion(self):
         self.assertEqual(
             scan_rules.public_url_for({
