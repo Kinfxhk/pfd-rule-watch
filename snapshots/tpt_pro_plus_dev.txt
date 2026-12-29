@@ -1,0 +1,74 @@
+PRO+ Development Accounts
+PRO+ Development is a version of our live-market account designed to support more consistent risk management and disciplined trading. You'll still be trading TPT’s live capital. What changes is the risk structure around how.
+Why These Accounts Exist
+The capital you trade in PRO+ is TPT’s real money, carefully deployed in the live market. There's real capital risk on every trade, both for our continued ability to keep funding live traders and for the longevity of your account.
+PRO+ Development is designed to protect both, with three differences from standard PRO+:
+Reduced contract sizing
+A daily loss limit
+A smaller trailing drawdown
+The drawdown type follows your plan: intraday on the Intraday plan, end of day (EOD) on the Classic, EOD, and Legacy plans.
+Account Size
+Contract Maximum (Mini/Micro)
+Daily Loss Limit
+(Soft/Hard Breach)
+Trailing Drawdown
+$25K
+1/10
+$500
+$750
+$50K
+2/20
+$1,000
+$1,250
+$150K
+5/50
+$2,000
+$2,250
+On the Intraday, Classic, and EOD plans, the daily loss limit can be a soft or hard breach.
+A soft breach (balance at or above the starting balance) pauses trading until the next session.
+A hard breach (balance below the starting balance) breaches the account, and a reset is required to trade it again.
+Learn more in
+Daily Loss Limit (DLL): Soft Breach vs. Hard Breach
+PRO+ Development Legacy Accounts
+PRO+ Development accounts from legacy accounts (purchased before November 23, 2026) keep a soft-breach-only daily loss limit.
+Account Size
+Contract Maximum (Mini/Micro)
+Daily Loss Limit
+(Soft Breach)
+Trailing Drawdown
+$25K
+1/10
+$500
+$750
+$50K
+2/20
+$1,000
+$1,250
+$75K
+3/30
+$1,250
+$1,500
+$100K
+4/40
+$1,500
+$1,750
+$150K
+5/50
+$2,000
+$2,250
+Who Gets Moved To PRO+ Development
+Placement in PRO+ Development is based on a review of your overall trading performance, strategy, and risk behavior across both PRO and live accounts. It reflects patterns over time, not any single trade or blown account. This typically applies to traders showing patterns of:
+Aggressive sizing
+Rapid drawdowns
+Blown through loss limits
+Reckless risk management
+Or single-session losses that put account longevity at risk.
+The Path Forward From PRO+ Development
+PRO+ Development isn’t a permanent placement. It’s designed so that a trader can hone their live-market skills and build better live-market habits over time. We want to see roughly 60 days of consistent, disciplined risk management. Which means appropriate position sizing, controlled drawdowns, and trading that protects your account and the firm's capital rather than putting it at risk. We're not looking for a specific profit number. We're looking for evidence that you're managing live capital responsibly. You can also request a manual review at any time.
+Can I Ask For A Review Or Reconsideration?
+Yes. If you believe your placement in PRO+ Development isn't right, you can request a manual review. Just submit your User ID along with any relevant context to
+development@takeprofittrader.com
+and our team will review. Sometimes we get it wrong, and when we do, we're glad to correct it. Reviews can take some time, so we appreciate your patience and you're free to keep trading your tests and PRO+ Development accounts while we review. We'll follow up once we've had a chance to complete it.
+The Bottom Line
+PRO+ is real capital, deployed by TPT, with real stakes on every trade. Our job is to keep deploying it. The trader's job is to trade it responsibly.
+The PRO+ Development account exists to make sure both jobs can keep getting done and to give consistent traders a clear path back to the big leagues of PRO+.

@@ -1,0 +1,155 @@
+Restricted Countries
+Take Profit Trader
+, we are committed to maintaining a fair and compliant trading environment in line with regulatory requirements and CME guidelines.
+Access to our platform - including trading accounts and market data - is
+strictly prohibited
+from restricted countries.
+If any activity is detected from a restricted country, including:
+placing a trade
+accessing or viewing market data
+we are required to take immediate action.
+Please note that
+even a single instance
+of such activity is considered a violation. In accordance with CME rules, the associated account(s) will be
+restricted or blocked without exception
+We kindly ask all users to ensure that they do not access their accounts from restricted jurisdictions at any time. This includes the use of VPNs, remote connections, or shared networks that may route activity through a restricted country.
+Failure to comply may result in:
+account restriction or termination
+additional actions required for regulatory compliance
+These measures are in place to protect both our traders and the integrity of the platform.
+A - C:
+D - K:
+L - P:
+Q - T:
+U - Z:
+Afghanistan
+Democratic Republic of Congo
+Lao People's Democratic Republic
+Qatar
+Uganda
+Albania
+Djibouti
+Lebanon
+Romania
+Ukraine
+Algeria
+Dominica
+Lesotho
+Russia
+Uzbekistan
+Andorra
+East Timor ( Timor-Leste )
+Liberia
+Rwanda
+Venezuela
+Angola
+Equatorial Guinea
+Libya
+Saint Vincent and the Grenadines
+Vietnam
+Barbados
+Eritrea
+Macao
+Sao Tome and Principe
+Western Sahara
+Belarus
+Ethiopia
+Malawi
+Senegal
+Yemen
+Belize
+Falkland Islands (Malvinas)
+Mali
+Serbia
+Zambia
+Benin
+Fiji
+Malta
+Seychelles
+Zimbabwe
+Bosnia and Herzegovina
+Gabon
+Mauritania
+Sierra Leone
+Botswana
+Gambia
+Mauritius
+Slovenia
+Bulgaria
+Ghana
+Mayotte
+Somalia
+Burkina Faso
+Guinea
+Micronesia
+South Africa
+Burundi
+Guinea-Bissau
+Monaco
+South Sudan
+Cambodia
+Guyana
+Mongolia
+South Georgia South Sandwich Islands
+Cameroon
+Haiti
+Montenegro
+Sri Lanka
+Cape Verde
+Heard and Mc Donald Islands
+Montserrat
+Sudan
+Chad
+Iran
+Morocco
+Suriname
+Christmas Island
+Iraq
+Mozambique
+Svalbarn and Jan Mayen Islands
+Cocos (Keeling) Islands
+Ivory Coast
+Myanmar
+Syria
+Comoros
+Jamaica
+Namibia
+Tajikistan
+Congo
+Jordan
+Nauru
+Tanzania
+Cook Islands
+Kazakhstan
+Nepal
+Togo
+Croatia
+Kenya
+Nicaragua
+Trinidad and Tobago
+Cuba
+Kiribati
+Niger
+Tunisia
+Kosovo
+Nigeria
+Turkey
+Kyrgyzstan
+North Korea
+Turkmenistan
+North Macedonia
+Tuvalu
+Northern Mariana Islands
+Pakistan
+Palestinian Territories
+Panama
+Papua New Guinea
+Peru
+Philippines
+This list is
+subject to change
+based on regulatory or brokerage updates.
+For assistance or questions, please contact
+live support
+via the website chat or email
+support@takeprofittrader.com

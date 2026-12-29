@@ -1,0 +1,83 @@
+PRO+ Account Rules
+Listed below are the rules that are applicable for PRO+ accounts.
+1. Eligible Instruments & Trading Hours
+You may only trade
+approved instruments
+during the permitted trading hours.
+2. Trailing Drawdown
+Your account balance, including open positions, must not reach or exceed your maximum drawdown limit. Your PRO+ drawdown type depends on your plan:
+Plan
+PRO+ Drawdown Type
+Intraday
+Intraday
+Classic
+End of Day
+EOD
+End of Day, plus a daily loss limit
+Legacy
+End of Day
+3. Trade your Account
+Monthly Trading Requirement
+To keep your PRO+ Account active, you must trade at least
+one day per calendar month
+“traded day”
+is defined as a day where at least one round-trip has been executed on any permitted instrument.
+4. No Counter Positions
+You cannot hold open positions in
+opposite directions
+within the same product or closely related products.
+This applies across
+all account types
+: Test, PRO, and PRO+.
+5. Avoid the Limit Up/Down
+Understanding Market Price Limits
+Futures and related markets can reach
+limit up
+limit down
+levels, triggering circuit breakers.
+This limits how far the market can go in a single day.
+Current daily price limits can be found on the CME website:
+CME PRICE LIMITS
+Trader Responsibilities
+You must exit all open positions
+before
+a price limit is reached.
+If the market approaches a limit, our company must "hedge" against traders holding positions near those levels.
+Account Liquidation
+If a price limit is hit, and you have not exited your position, you will lose your PRO+ Account.
+6. No Open Positions During Prohibited News
+General Rule
+All PRO/PRO+ Accounts must be out of all open positions and have no open orders
+ne minute before, d
+uring and o
+ne minute after
+any prohibited news event.
+Prohibited News Events (All Products)
+FOMC statements/announcements
+Wednesdays at 2:00 PM ET (FED speakers, FOMC meeting minutes are allowed)
+Non-Farm Payroll (NFP)
+Monthly, Fridays at 8:30 AM ET
+Consumer Price Index (CPI)
+How to Track Prohibited News
+Review news marked with the
+red folder
+USD currency
+, on:
+forexfactory.com
+All required news events also appear on the trader calendar:
+https://takeprofittrader.com/user-info/calendar
+7. Daily Loss Limit (EOD PRO+ Accounts Only)
+EOD plan PRO+ accounts have a daily loss limit:
+EOD PRO+ Account Size
+Daily Loss Limit
+$25K
+$500
+$50K
+$1,000
+$150K
+$2,500
+When you reach it, open positions are closed and trading stops for the rest of the session. What happens next depends on your balance:
+Soft breach: Your balance is at or above the starting balance. You can resume trading on the next trading day.
+Hard breach: Your balance is below the starting balance. Your account is breached, and you’ll need a reset to trade it again.
+Learn more in
+Daily Loss Limit (DLL): Soft Breach vs. Hard Breach

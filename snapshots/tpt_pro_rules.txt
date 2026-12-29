@@ -1,0 +1,102 @@
+PRO Account Rules
+Here you will find all the rules for PRO accounts. This will all be in the PRO contract we send you as well.
+1. No Trading bots/Algos
+We do not allow any automated or bot trading of any kind.
+All trades must be manually executed by the trader.
+2. Avoid the Limit Up/Down
+Understanding Market Price Limits
+Futures and related markets can reach
+limit up
+limit down
+levels, triggering circuit breakers.
+This limits how far the market can go in a single day.
+Current daily price limits can be found on the CME website:
+CME PRICE LIMITS
+Trader Responsibilities
+You must exit all open positions
+before
+a price limit is reached.
+If the market approaches a limit, our company must "hedge" against traders holding positions near those levels.
+Account Liquidation
+If a price limit is hit, and you have not exited your position, you will lose your PRO Account.
+3. Trade your Account
+Monthly Trading Requirement
+To keep your PRO Account active, you must trade at least
+one day per calendar month
+“traded day”
+is defined as a day where at least one round-trip has been executed on any permitted instrument.
+Exceptions
+Life circumstances may prevent trading.
+Contact support if you need a temporary exception.
+4. No Counter Positions
+You cannot hold open positions in
+opposite directions
+within the same product or closely related products.
+This applies across
+all account types
+: Test, PRO, and PRO+.
+5. Stay Within Your Drawdown and Daily Loss Limit
+How the Trailing Drawdown Works
+Your maximum trailing drawdown sets the lowest balance your account can reach. Your maximum drawdown in PRO is the same as the maximum drawdown from your passed Test. The drawdown trails up as your account grows and stops once it reaches your starting balance.
+How it moves depends on your plan
+Plan
+PRO Drawdown Type
+Intraday
+Intraday
+Classic
+Intraday
+EOD
+End of Day, plus a daily loss limit
+Legacy
+Intraday
+End-of-day (EOD) trailing drawdown
+is calculated only at the end of the trading day, based on your closing balance. Unrealized profits during the session do not move it.
+Example:
+For a $50,000 PRO account with a $2,000 drawdown:
+The minimum account balance starts at $48,000 ($50,000 minus $2,000).
+If a trader ends Day 1 up $1,000, their end-of-day balance becomes $51,000 and the minimum account balance moves to $49,000.
+This continues until the minimum account balance reaches the starting balance of $50,000. Once it reaches that point, it stops trailing and remains fixed.
+Intraday trailing drawdown
+adjusts in real time as your account reaches new highs, including unrealized profits on open positions.
+Example: Intraday Trailing Drawdown
+For a $50,000 PRO account:
+A trade reaches $1,500 in unrealized profit. The minimum account balance moves up to $49,500 right away.
+If the trader then closes the trade flat, the minimum account balance stays at $49,500. The trader now has $500 of room left.
+Daily Loss Limit (EOD Plan Only)
+EOD plan PRO accounts also have a daily loss limit (DLL): the maximum amount you can lose in a single trading day. It is tracked in real time and includes realized and unrealized profit and loss, including commissions.
+Account Size
+Daily Loss Limit
+$25K
+$500
+$50K
+$1,000
+$150K
+$2,500
+When you reach your DLL, all open positions are automatically closed and trading stops for the rest of the session. What happens next depends on your balance:
+Soft breach: Your balance is at or above the starting balance. You can resume trading on the next trading day.
+Hard breach: Your balance is below the starting balance. Your account is breached, and you’ll need a reset to trade it again.
+Intraday, Classic, and Legacy PRO accounts don’t have a daily loss limit. Learn more in
+Daily Loss Limit (DLL): Soft Breach vs. Hard Breach
+Account Liquidation
+If your account balance drops to the Minimum Account Balance at any time, through realized or unrealized losses, the account is immediately liquidated. On the EOD plan, the account also fails if you hit your daily loss limit while your balance is below the starting balance.
+6. No Open Positions During Prohibited News
+General Rule
+All PRO Accounts must be out of all open positions and have no open orders
+ne minute before, d
+uring and o
+ne minute after
+any prohibited news event.
+Prohibited News Events (All Products)
+FOMC statements/announcements
+Wednesdays at 2:00 PM ET (FED speakers, FOMC meeting minutes are allowed)
+Non-Farm Payroll (NFP)
+Monthly, Fridays at 8:30 AM ET
+Consumer Price Index (CPI)
+How to Track Prohibited News
+Review news marked with the
+red folder
+USD currency
+, on:
+forexfactory.com
+All required news events also appear on the trader calendar:
+https://takeprofittrader.com/user-info/calendar

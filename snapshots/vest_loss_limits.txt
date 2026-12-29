@@ -1,0 +1,82 @@
+> For the complete documentation index, see [llms.txt](https://docs.vestmarkets.com/llms.txt). Markdown versions of documentation pages are available by appending `.md` to page URLs; this page is available as [Markdown](https://docs.vestmarkets.com/vest-capital/loss-limits.md). Agents can also search and read this documentation through its [MCP server](https://docs.vestmarkets.com/~gitbook/mcp).
+# Loss Limits
+Vest Capital's loss limits follow your **account type**, not its phase. Whatever applies during the Evaluation Phase carries through unchanged into the Funded Phase.
+Every Funded Account carries Max. Drawdown. Personal Limits (soft breach) are optional. Set a daily loss limit, a daily profit target, or both, on each account. When one is hit, positions on open markets are closed at market and orders that could open or add to a position are cancelled. Trading is not blocked, and the account stays open. A hard-breach Daily Loss Limit applies only to accounts bought with one before November 23, 2026, and to Vest Experimental accounts that include one.
+#### Hard-breach Daily Loss Limit at a glance
+If your account has a hard-breach Daily Loss Limit, the daily reset boundary is **20:00 ET**. The reset balance includes reserved collateral but **excludes unrealized PnL**. Your daily floor is **reset balance × (1 − your DLL rate) + net non-trading transfers since reset**. Current account equity, including unrealized PnL, is checked against this floor.
+For example, a $25,000 reset balance with a 4% DLL sets a $24,000 daily floor before transfers. Withdrawals lower this floor by the full amount; non-trading credits raise it by the full amount. Equity falling below either applicable loss floor closes the account permanently. The separate Max. Drawdown floor still applies. Instant Accounts and Customizer accounts have no hard-breach Daily Loss Limit.
+{% hint style="danger" %}
+**Breaching either rule results in immediate, permanent account closure.** There is no warning and no grace period. You would need to purchase a new Funded Account to trade again.
+{% endhint %}
+***
+### Which rules apply to your account
+| Account type | Max. Drawdown | Hard-breach Daily Loss Limit |
+| -------------------------------------------------------------- | ------------- | ---------------------------- |
+| Customizer 1-Step, or 2-Step bought without a Daily Loss Limit | Yes | No |
+| Instant Account | Yes | No |
+| Bought with a Daily Loss Limit before Nov 23, 2026 | Yes | Yes, as chosen at purchase |
+Personal Limits are optional and user-set on every account type. See Personal Limits below.
+***
+### Max. Drawdown
+A **fixed floor**, set once when your account is created. It never moves.
+* Profits don't raise it.
+* Losses don't lower it further.
+* Calculated as a percentage of your **starting capital,** not your current balance.
+If your account equity drops below the floor at any point, intraday or otherwise, the account closes immediately.
+{% hint style="info" %}
+"Account equity" here means the same thing as **Account Value** as labelled on UI.
+{% endhint %}
+With evaluation. Chosen at purchase, 6%, 7% or 8% of capital. Accounts already bought as 2-Step use 6%.
+| Starting Capital | Max. Drawdown at 6% / 7% / 8% | Floor at 6% / 7% / 8% |
+| ---------------- | ----------------------------- | --------------------------- |
+| $1,000 | $60 / $70 / $80 | $940 / $930 / $920 |
+| $2,500 | $150 / $175 / $200 | $2,350 / $2,325 / $2,300 |
+| $5,000 | $300 / $350 / $400 | $4,700 / $4,650 / $4,600 |
+| $10,000 | $600 / $700 / $800 | $9,400 / $9,300 / $9,200 |
+| $25,000 | $1,500 / $1,750 / $2,000 | $23,500 / $23,250 / $23,000 |
+| $50,000 | $3,000 / $3,500 / $4,000 | $47,000 / $46,500 / $46,000 |
+**Instant Accounts**: Always equal to your one-time payment, but the rate isn't uniform:
+| Starting Capital | Max. Drawdown | Rate | Floor |
+| ---------------- | ------------- | ---- | ------- |
+| $500 | $10 | 2% | $490 |
+| $1,000 | $40 | 4% | $960 |
+| $2,500 | $100 | 4% | $2,400 |
+| $5,000 | $200 | 4% | $4,800 |
+| $10,000 | $400 | 4% | $9,600 |
+| $25,000 | $1,000 | 4% | $24,000 |
+| $50,000 | $2,000 | 4% | $48,000 |
+***
+### Personal Limits (Soft Breach)
+Personal Limits are a daily loss limit and a daily profit target that you set yourself on each Funded Account, in the Evaluation Phase and the Funded Phase. Both are optional, do not change the price of the account, and can be changed at any time. A change takes effect immediately, unless the account has already passed that level today.
+* The trading day runs from 6:00 PM to 6:00 PM ET, measured from your account value at 6:00 PM ET, unrealized PnL included.
+* When the day's result reaches your limit or target, all positions on open markets are closed at market, and orders that could open or add to a position are cancelled.
+* The account stays open and you can keep trading. The limit or target stays inactive until the next 6:00 PM ET reset, or until you save it again.
+* Positions on markets that are closed at that moment stay open, along with their reduce-only and close orders.
+* Execution at your exact level is not guaranteed. Prices can move past it before positions are closed.
+Personal Limits never replace your account's own rules. Max. Drawdown, and the Daily Loss Limit on accounts bought with one, still apply.
+### Hard-breach Daily Loss Limit
+Applies only to accounts bought with a hard-breach Daily Loss Limit before November 23, 2026, and to Vest Experimental accounts that include one. The rate was set at purchase and carries through unchanged into the Funded Phase. It never applies to Instant Accounts or Customizer accounts. For the optional user-set limit, see Personal Limits.
+* The daily loss allowance is 3% or 4% of your reset balance: account balance plus reserved collateral, excluding unrealized PnL.
+* The daily reset boundary is 20:00 ET (America/New\_York). The reset balance is captured on the first account update after that boundary, before that update is applied.
+* Daily floor = reset balance × (1 − rate) + net non-trading transfers since reset. Before transfers, this is 97% of reset balance at 3%, or 96% at 4%.
+* Between resets, trading PnL does not move the floor. Non-trading transfers adjust it dollar-for-dollar: withdrawals lower it by the full amount, while credits raise it by the full amount. Current equity includes unrealized PnL and is checked against the adjusted floor.
+{% hint style="warning" %}
+If your account equity drops through that day's threshold at any point before the next reset, the account closes immediately and permanently.
+{% endhint %}
+***
+### Example
+An Evaluation account bought before November 23, 2026, with $25,000 capital and a 4% Daily Loss Limit chosen at purchase.
+**Max. Drawdown** is fixed at **$23,500** as an equity floor from day one: $25,000 minus the $1,500 loss allowance (6% of starting capital). The floor never moves, regardless of how the account performs.
+Daily Loss Limit recalculates every day. If your reset balance is $25,000, the floor is $25,000 × 0.96 = $24,000 before transfers. An open position with $2,000 of unrealized profit raises current equity to $27,000 but does not raise the reset balance or the daily floor. If your realized balance, including reserved collateral, is $27,000 at the next reset, the new floor is $27,000 × 0.96 = $25,920.
+A $500 withdrawal after a $25,000 reset lowers the DLL floor from $24,000 to $23,500. The full withdrawal is deducted from the floor, even if the account has made profits since reset. A $500 non-trading credit instead raises it to $24,500. The separate Max. Drawdown floor stays fixed.
+Both limits are active at once. Before transfers in this example, the Daily Loss Limit floor ($24,000) sits above the Max. Drawdown floor ($23,500). Equity falling below either applicable floor closes the account; equality alone does not breach a limit.
+An Instant Account or a Customizer account only has the Max. Drawdown floor that can close it. There is no daily threshold to track. Personal Limits, if you set them, close positions but never the account.
+***
+### What Happens If You Breach
+The account closes immediately and permanently. Whichever rule was breached, and whether it happened during the Evaluation Phase or the Funded Phase. There is no warning, no grace period, and the account cannot be recovered.
+***
+### Checking Your Risk Before You Trade
+The order form shows an estimated **Fail Price** for both long and short exposure. What it references depends on your account:
+* Accounts without a hard-breach Daily Loss Limit. Fail Price shows the price that would put you at your Max. Drawdown floor.
+* Accounts with a hard-breach Daily Loss Limit. Fail Price shows the price that would trigger Max. Drawdown or the Daily Loss Limit, whichever comes first.
+Use estimated Fail Price to check your downside before submitting a trade. See [Order Types](https://docs.vestmarkets.com/trading/order-types.md#order-types) for more.

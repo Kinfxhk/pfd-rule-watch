@@ -1,0 +1,57 @@
+Payouts from Tradeify Perps reach you through a third-party payout processor. Rise is our main payout method, and Plane is an alternative if you can't use Rise. You choose your payout method in the payout section of the dashboard. To receive a payout, you need an account with the payout processor, set up and verified in your own name.
+How payouts reach you
+Request a payout on the "Payouts" tab and choose your payout method.
+We review and approve it. See "Payouts and Rewards".
+We send your Rewards to your Rise or Plane account.
+You withdraw from there to your bank account or crypto wallet.
+Payouts go only to an account held in your own name, or to a Rise business account you've set up, as explained below.
+Choosing Rise or Plane
+Rise
+is the default payout method.
+Plane
+is offered if you can't use Rise because of country restrictions, or if your Rise application is declined.
+Rise
+Rise is free to receive payouts. You set up your Rise account once, and future payouts go to it automatically.
+What you'll need:
+government-issued photo ID (passport, driving license or national ID);
+a clear selfie;
+your bank account or crypto wallet details; and
+your tax number: an SSN or ITIN in the US, or your country's tax ID elsewhere.
+Setting up Rise:
+Once your first payout is approved, look for an email inviting you to join Rise. If you can't find it, check your spam folder or contact support to resend it.
+Create your Rise account from the link in the email. Use your name exactly as it appears on your ID, and the same email address as your Tradeify login.
+Choose the "Receive Payments" account type, complete your profile and sign Rise's Master Service Agreement.
+Complete Rise's identity verification with your selfie and ID. Most checks are instant; a manual review can take 1 to 3 business days.
+Create your Rise ID and save your 12-word recovery code somewhere safe and offline. It's the only way to recover your Rise account, so never share it with anyone, including support.
+Add a withdrawal method: bank transfer (ACH), crypto or a local currency.
+In Rise, open "Action Items" and accept the team invitation from Tradeify. You can't receive payouts until you do.
+Withdrawing from Rise:
+Method
+Typical time
+Bank transfer (ACH)
+1 to 3 business days
+Crypto
+Hours, up to 1 day
+Local currencies
+Varies by region
+For help with verification, documents or withdrawals, see the
+Rise Help Center
+Plane
+Plane pays out by bank-to-bank transfer. It's a manual process, so it takes longer than Rise:
+setting up and verifying your Plane account takes about a week; and
+each payout can take up to 7 days to arrive.
+Have your details and verification documents ready to speed things up. For help with Plane, contact our support team.
+Rise business accounts
+If you receive payouts through Rise, you can set up a business (entity) account with Rise to receive them. You're still the account holder on Tradeify Perps, you're still responsible for your accounts, and identity verification is still carried out on you as an individual.
+You can't hold personal and business Tradeify logins in parallel. See "Your Tradeify login and account ownership".
+Fees and verification
+Processor terms apply.
+Payouts are subject to the processor's own terms, privacy policy, verification and anti-money-laundering checks, sanctions screening, limits and processing times.
+Processor decisions.
+We don't control the processor's services or decisions. We're not responsible for a delay, rejection, freeze, reversal or restriction the processor applies.
+Holds.
+We may hold or cancel a payout request if the processor requires it, or reports a compliance, fraud, sanctions or anti-money-laundering concern.
+Your details.
+You're responsible for giving the processor accurate details. You bear any loss caused by incorrect payment details, rejected transfers or restrictions the processor applies.
+Fees.
+Rise is free to receive payouts. Any other fees, such as withdrawal fees, are set by the processor. Check them with Rise or Plane.

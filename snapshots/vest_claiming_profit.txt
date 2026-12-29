@@ -1,0 +1,52 @@
+> For the complete documentation index, see [llms.txt](https://docs.vestmarkets.com/llms.txt). Markdown versions of documentation pages are available by appending `.md` to page URLs; this page is available as [Markdown](https://docs.vestmarkets.com/vest-capital/claiming-profit.md). Agents can also search and read this documentation through its [MCP server](https://docs.vestmarkets.com/~gitbook/mcp).
+# Claiming Profit
+## Requesting Payouts
+Request Payout moves your share of profit from an account in the Funded Phase to your **Payout Balance**. You request payouts on the **Payouts** page.
+{% hint style="info" %}
+**Payouts go to your Payout Balance.** Your Primary Account holds two balances, your **Trading Balance** and your **Payout Balance**. Every payout request is credited to your Payout Balance. From there you can withdraw it, move it to your Trading Balance, or use it to buy an account. See Payout Balance.
+{% endhint %}
+This works the same whether your account reached the Funded Phase through a passed evaluation or an Instant Account purchase.
+***
+#### How to request a payout
+{% stepper %}
+{% step %}
+#### Open the Payouts page
+Click **Payouts** in the top menu, or open **Portfolio** and pick the **Payouts** tab. The **Request Payout** tab lists your active Funded Accounts with profit you can request.
+You can also press **Request Payout** on a Funded Account in Portfolio.
+{% endstep %}
+{% step %}
+#### Choose what to request
+Request from one account, several, or all of them at once. The request window shows the amount you're requesting and the amount you'll receive, which is your share after the profit split. You can lower the amount before you confirm.
+{% endstep %}
+{% step %}
+#### Confirm
+Each account shows as its own row in the **Requests** tab with the status Processing, and the amount shows under **Pending**.
+{% endstep %}
+{% step %}
+#### Funds arrive in your Payout Balance
+Payout requests are usually paid within 24 hours. When a request is paid, its status changes to Paid and the amount moves to your **Payout Balance**.
+{% endstep %}
+{% endstepper %}
+***
+#### Which accounts can be requested
+You can request a payout from an account when:
+* it has no open positions or orders, and
+* your share of its profit is at least **$1**, the minimum request.
+Profit becomes available to request once you close your positions.
+***
+#### Request statuses
+| Status | What it means |
+| ---------- | -------------------------------------------------------------------------------------------------------- |
+| Processing | Requested and being processed |
+| Paid | Credited to your Payout Balance |
+| Refunded | Not paid. The profit went back to the Funded Account |
+| Failed | Not paid. The profit is back on the Funded Account. Request again, and contact support if it fails again |
+The **Requests** tab shows every payout request, including ones paid before December 20, 2026. It shows the account, gross amount, net amount, date requested, date paid and status. You can filter it by account, status and period, and export it as CSV.
+***
+#### Profit Split
+Your rate depends on your account. **70%, 80%, 90% or 95% with evaluation** (whichever you chose at purchase) or **95% flat on Instant**. It's set at purchase and doesn't change when your account moves to the Funded Phase. It's applied to every payout request, with no further fees or deductions.
+***
+#### Processing Time & Frequency
+* Each payout request is paid about **24 hours** after you submit it, whatever the age of the account. Larger amounts can go through a manual review and take longer.
+* A payout request can't be cancelled once submitted.
+* The minimum request is **$1** of what you receive. There's no maximum and no cap on how often you request.

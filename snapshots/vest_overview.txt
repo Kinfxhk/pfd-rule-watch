@@ -1,0 +1,113 @@
+> For the complete documentation index, see [llms.txt](https://docs.vestmarkets.com/llms.txt). Markdown versions of documentation pages are available by appending `.md` to page URLs; this page is available as [Markdown](https://docs.vestmarkets.com/vest-capital/overview.md). Agents can also search and read this documentation through its [MCP server](https://docs.vestmarkets.com/~gitbook/mcp).
+# Overview
+## Vest Capital
+Get funded and keep **70–95% of your profits**. No capital at risk beyond your one-time purchase.
+<figure><img src="https://2341405424-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fmtyq3TiRkCLBw4GxPfDX%2Fuploads%2FngRwInGIo1NhIzUwgpTM%2Fimage.png?alt=media&amp;token=f45ea76c-eb8b-4ce4-9dfb-286fe1ac1b4f" alt=""><figcaption></figcaption></figure>
+***
+### Two ways to get funded
+Vest Capital offers two paths to the Funded Phase. Both use the same trading platform and the same execution, they differ in path to the Funded Phase, risk rules, and profit split.
+Every Funded Account has a Max. Drawdown, a fixed floor that never moves. Hard-breach Daily Loss Limit accounts are no longer sold in the Customizer, and accounts already bought with one keep their rules. Soft breach is available as a user-set option on all account types. Read [Loss Limits](https://docs.vestmarkets.com/vest-capital/loss-limits.md) for how each rule works.
+1. **With Evaluation** — The traditional prop path. Purchase an account, trade in the **Evaluation Phase**, and configure your risk and reward, Profit Target, Max. Drawdown and profit split. Hit your goal to move to the Funded Phase.
+Sizes from $1,000 to $100,000, as a 1-Step evaluation. $100,000 requires a completed profile. 2-Step returns in limited quantities through Vest Experimental.
+2. **Instant Account** — Skip the evaluation. Purchase an account and start in the **Funded Phase right away**.
+Your one-time payment sets your **Max. Drawdown**, the maximum loss the account can absorb before closing.&#x20;
+Eight capital sizes, from $500 up to $100,000. $100,000 requires a completed profile
+#### Comparison
+| | With Evaluation | Instant Account |
+| ------------------------ | ----------------------------------------------------------------------------------- | -------------------------------------------------------------------------- |
+| **Path to Funded Phase** | Pass the Evaluation Phase | Funded phase from purchase |
+| **Profit goal** | 5%, 10%, 15% or 20% of capital | None |
+| **Risk rules** | Max. Drawdown (6%, 7% or 8%, chosen at purchase). Optional soft breach | Max. Drawdown (2–4%, equal to your payment). Optional soft breach |
+| **Profit split** | 70%, 80%, 90% or 95%, selected at purchase | 95% flat |
+| **Capital range** | $1,000 – $100,000 | $500 – $100,000 |
+| Account structure | Seven sizes, $1,000 to $100,000. Configurable 1-Step | Priced by capital size |
+| **Best for** | Traders who want to tailor risk and reward, and are confident hitting a profit goal | Traders who want to start in the Funded Phase right away, no configuration |
+***
+### What you get in the Funded Phase
+* **A profit split set at purchase.** 70%, 80%, 90% or 95% with evaluation, 95% flat on Instant. Whichever you chose, it stays fixed into the Funded Phase
+* **Cross margin across all markets.** Equities, indices, crypto, commodities, FX. Hold positions across asset classes from a single account.
+* **Up to 100x leverage** (market-dependent).
+* **Request payouts on demand.** Request payouts from your Funded Accounts on the Payouts page. Payouts credit to your Payout Balance, usually within 24 hours.
+* **No time limits.** Trade at your own pace, provided you stay within your account's risk rules.
+***
+### Choose your account
+#### With Evaluation
+Every Evaluation account is built from these choices, priced together.
+* Size. $1,000, $2,500, $5,000, $10,000, $25,000, $50,000 or $100,000
+* Profit Target. 5%, 10%, 15% or 20% of capital&#x20;
+* Max. Drawdown. 6%, 7% or 8% of capital&#x20;
+* Profit split. 70%, 80%, 90% or 95%
+Hard-breach Daily Loss Limit accounts are no longer in the Customizer. Soft breach is available as a user-set option.
+Select your size, Profit Target, Max. Drawdown and profit split to build your account.
+| Trading Capital | Max. Drawdown at 6% / 7% / 8% | Floor at 6% / 7% / 8% |
+| --------------- | ----------------------------- | --------------------------- |
+| $1,000 | $60 / $70 / $80 | $940 / $930 / $920 |
+| $2,500 | $150 / $175 / $200 | $2,350 / $2,325 / $2,300 |
+| $5,000 | $300 / $350 / $400 | $4,700 / $4,650 / $4,600 |
+| $10,000 | $600 / $700 / $800 | $9,400 / $9,300 / $9,200 |
+| $25,000 | $1,500 / $1,750 / $2,000 | $23,500 / $23,250 / $23,000 |
+| $50,000 | $3,000 / $3,500 / $4,000 | $47,000 / $46,500 / $46,000 |
+| $100,000 | $6,000 / $7,000 / $8,000 | $94,000 / $93,000 / $92,000 |
+> Pricing across the full set of Profit Target / Max. Drawdown / split combinations is at Account Tiers & Sizes, and at [next.vestmarkets.com/vest-capital/evaluation](https://next.vestmarkets.com/vest-capital/evaluation).
+#### Instant Accounts
+No tiers, no configuration. Priced by capital size. In the Funded Phase the moment payment clears.
+| Trading Capital | One-Time Payment | Max. Drawdown |
+| --------------- | ---------------- | ------------- |
+| $500 | $10 | $10 (2%) |
+| $1,000 | $40 | $40 (4%) |
+| $2,500 | $100 | $100 (4%) |
+| $5,000 | $200 | $200 (4%) |
+| $10,000 | $400 | $400 (4%) |
+| $25,000 | $1,000 | $1,000 (4%) |
+| $50,000 | $2,000 | $2,000 (4%) |
+| $100,000 | $4,000 | $4,000 (4%) |
+Payment always equals your Max. Drawdown. It is 2% on the $500 size and 4% on every other size.
+***
+### Payment Methods
+Choose how to pay when you purchase a Funded Account. Open **Choose Payment Method** on the purchase screen to select or switch your method before buying.
+* **Cards & More.** Pay by card or another accepted payment method.
+* **Pay with Crypto.** Pay with crypto. This may not be available for all users or purchases.
+* **Payout Balance.** Pay from your Payout Balance. It shows how much you have available and the price you'll pay.
+{% hint style="info" %}
+Your Payout Balance is made up of payouts from your Funded Accounts and affiliate payouts sent to your Vest account.
+{% endhint %}
+**Deposited funds cannot be used**. Only funded profits and affiliate commission count toward your Payout Balance. If your Payout Balance is below an account's price, choose another payment method.
+<figure><img src="https://2341405424-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fmtyq3TiRkCLBw4GxPfDX%2Fuploads%2FPLS989SZK0Hn9lzd7X3M%2Fimage.png?alt=media&amp;token=a646fee5-16f0-4c4a-bb95-e5e5b23bc013" alt=""><figcaption></figcaption></figure>
+***
+### Loss Limits
+Limits follow your **account type**, whatever applies during the Evaluation Phase carries through unchanged into the Funded Phase.
+* Max. Drawdown applies to every account. Set at account creation, 6%, 7% or 8% of capital with evaluation, 2–4% on Instant depending on size (always equal to your payment). It is static and never moves.
+* Personal Limits (soft breach) are optional. Set a daily loss limit, a daily profit target, or both, on each account. When one is hit, positions on open markets are closed at market and orders that could open or add to a position are cancelled. Trading is not blocked, and the account stays open. They reset at 6:00 PM ET.
+* A hard-breach Daily Loss Limit applies only to accounts bought with one before November 23, 2026, and to Vest Experimental accounts that include one.
+Breaching Max. Drawdown, or a hard-breach Daily Loss Limit, closes the account immediately and permanently. No warning, no grace period.
+<a href="https://docs.vestmarkets.com/vest-capital/loss-limits.md#which-rules-apply-to-your-account" class="button secondary">Read the full Loss Limits page →</a>
+***
+### Request your payouts
+When you want to take profits off your Funded Accounts, request a payout from the **Payouts** page, on the **Request Payout** tab.
+* Your profit split is 70%, 80%, 90% or 95% with evaluation, 95% flat on Instant, whichever applies to your account. It's applied to every payout request.
+* Payouts are credited to your **Payout Balance**, usually within 24 hours.
+* A payout request can't be cancelled once submitted.
+* From your Payout Balance, withdraw USDC to your wallet, move it to your Trading Balance, or use it to buy an account. See Payout Balance.
+<a href="https://docs.vestmarkets.com/vest-capital/claiming-profit.md#how-to-claim-profit" class="button secondary">Read the full Requesting Payouts page →</a>
+***
+### Requirements & limits
+**Account limits and restrictions:**
+* **Maximum 10 Funded Phase per user**, across both paths combined.
+* **Maximum 100 Evaluation Phase accounts per user.**
+* **API trading is not currently available** on any Vest Capital account, in the Evaluation Phase or the Funded Phase.
+* **Funded Accounts cannot receive deposits**.
+* Non-crypto positions follow the standard weekend market schedule.
+**Trading rules**
+* Trading across your own accounts, in the same or different assets, is allowed.
+* Self-matching is not allowed. Placing orders that fill against your own orders, on any of your accounts, results in a ban.
+Full terms are in the [Terms of Service](https://next.vestmarkets.com/prop-terms-of-service).
+***
+### Refund policy
+Refunds are available within **3 days of purchase**, provided no trades have been placed on the account.
+Contact support via Intercom or email [**support@vestmarkets.com**](mailto:support@vestmarkets.com) to request a refund.
+***
+### Ready to get funded?
+Visit [next.vestmarkets.com](https://next.vestmarkets.com/) to purchase your Funded Account.
+{% hint style="info" %}
+**Need help?** Reach the support team via **Intercom**, the chat widget available throughout the Vest platform, or email [**support@vestmarkets.com**](mailto:support@vestmarkets.com).
+{% endhint %}
