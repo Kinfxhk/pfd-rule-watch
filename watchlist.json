@@ -1,0 +1,469 @@
+{
+  "firms": {
+    "tradeify": { "name": "Tradeify", "priority": 1 },
+    "tpt": { "name": "Take Profit Trader", "priority": 2 },
+    "apex-trader-funding": { "name": "Apex Trader Funding", "priority": 3 },
+    "lucid": { "name": "Lucid Trading", "priority": 4 },
+    "vest": { "name": "Vest", "priority": 5 },
+    "tradeify_perp": { "name": "Tradeify Perps", "priority": 6 },
+    "ftmo-futures": { "name": "FTMO Futures", "priority": 7 },
+    "mffu": { "name": "MyFundedFutures", "priority": 8 },
+    "phidias-propfirm": { "name": "Phidias Propfirm", "priority": 9 },
+    "topstep": { "name": "Topstep", "priority": 10 },
+    "myfundedperps": { "name": "MyFundedPerps", "priority": 11 },
+    "fundednext-futures": { "name": "FundedNext Futures", "priority": 12 },
+    "blusky-trading": { "name": "BluSky Trading", "priority": 13 },
+    "earn2trade": { "name": "Earn2Trade", "priority": 14 },
+    "bulenox": { "name": "Bulenox", "priority": 15 }
+  },
+  "pages": [
+    {
+      "key": "tradeify_restricted",
+      "firm": "tradeify",
+      "label": "Restricted Countries",
+      "category": "restricted",
+      "kind": "html",
+      "url": "https://help.tradeify.co/en/articles/10495888-rules-restricted-countries"
+    },
+    {
+      "key": "tradeify_select",
+      "firm": "tradeify",
+      "label": "Select Evaluation Accounts",
+      "category": "rules",
+      "kind": "html",
+      "url": "https://help.tradeify.co/en/articles/12853921-select-evaluation-accounts"
+    },
+    {
+      "key": "tradeify_lightning",
+      "firm": "tradeify",
+      "label": "Lightning Funded Accounts",
+      "category": "rules",
+      "kind": "html",
+      "url": "https://help.tradeify.co/en/articles/10495938-lightning-funded-accounts"
+    },
+    {
+      "key": "tradeify_growth_payout",
+      "firm": "tradeify",
+      "label": "Growth Payout Policy",
+      "category": "payout",
+      "kind": "html",
+      "url": "https://help.tradeify.co/en/articles/11083796-growth-funded-account-payout-policy"
+    },
+    {
+      "key": "tradeify_hedging",
+      "firm": "tradeify",
+      "label": "Hedging & Correlated Products",
+      "category": "prohibited",
+      "kind": "html",
+      "url": "https://help.tradeify.co/en/articles/10495868-rules-hedging-correlated-products"
+    },
+    {
+      "key": "tradeify_permitted_times",
+      "firm": "tradeify",
+      "label": "Permitted Times to Trade",
+      "category": "rules",
+      "kind": "html",
+      "url": "https://help.tradeify.co/en/articles/10495876-rules-permitted-times-to-trade"
+    },
+    {
+      "key": "tradeify_news",
+      "firm": "tradeify",
+      "label": "News Trading Rules",
+      "category": "rules",
+      "kind": "html",
+      "url": "https://help.tradeify.co/en/articles/10495874-rules-news-trading"
+    },
+    {
+      "key": "tradeify_copy",
+      "firm": "tradeify",
+      "label": "Copy Trading Policy",
+      "category": "prohibited",
+      "kind": "html",
+      "url": "https://help.tradeify.co/en/articles/13196343-tradovate-order-entry-copy-trading"
+    },
+    {
+      "key": "tradeify_perp_restricted",
+      "firm": "tradeify_perp",
+      "label": "Perps Restricted Countries",
+      "category": "restricted",
+      "kind": "html",
+      "url": "https://help.tradeifyperps.co/en/articles/18320746-restricted-countries"
+    },
+    {
+      "key": "tradeify_perp_payouts",
+      "firm": "tradeify_perp",
+      "label": "Perps Payouts (Rise & Plane)",
+      "category": "payout",
+      "kind": "html",
+      "url": "https://help.tradeifyperps.co/en/articles/18320698-getting-paid-rise-and-plane"
+    },
+    {
+      "key": "tpt_restricted",
+      "firm": "tpt",
+      "label": "Restricted Countries",
+      "category": "restricted",
+      "kind": "zendesk",
+      "url": "https://takeprofittraderhelp.zendesk.com/api/v2/help_center/en-us/articles/22447557656477.json"
+    },
+    {
+      "key": "tpt_pro_rules",
+      "firm": "tpt",
+      "label": "PRO Account Rules",
+      "category": "rules",
+      "kind": "zendesk",
+      "url": "https://takeprofittraderhelp.zendesk.com/api/v2/help_center/en-us/articles/15171769361053.json"
+    },
+    {
+      "key": "tpt_pro_plus_dev",
+      "firm": "tpt",
+      "label": "PRO+ Development",
+      "category": "payout",
+      "kind": "zendesk",
+      "url": "https://takeprofittraderhelp.zendesk.com/api/v2/help_center/en-us/articles/36429526878237.json"
+    },
+    {
+      "key": "tpt_pro_plus_cooldown",
+      "firm": "tpt",
+      "label": "PRO+ 30-Day Cooldown",
+      "category": "prohibited",
+      "kind": "zendesk",
+      "url": "https://takeprofittraderhelp.zendesk.com/api/v2/help_center/en-us/articles/39331980656925.json"
+    },
+    {
+      "key": "tpt_independent_exec",
+      "firm": "tpt",
+      "label": "Independent Execution Policy",
+      "category": "prohibited",
+      "kind": "zendesk",
+      "url": "https://takeprofittraderhelp.zendesk.com/api/v2/help_center/en-us/articles/34431223270557.json"
+    },
+    {
+      "key": "tpt_no_counter",
+      "firm": "tpt",
+      "label": "Rule 6: No Counter Positions",
+      "category": "prohibited",
+      "kind": "zendesk",
+      "url": "https://takeprofittraderhelp.zendesk.com/api/v2/help_center/en-us/articles/30331694826909.json"
+    },
+    {
+      "key": "tpt_news",
+      "firm": "tpt",
+      "label": "News Trading Rules",
+      "category": "rules",
+      "kind": "zendesk",
+      "url": "https://takeprofittraderhelp.zendesk.com/api/v2/help_center/en-us/articles/15172006753821.json"
+    },
+    {
+      "key": "apex_restricted",
+      "firm": "apex-trader-funding",
+      "label": "Restricted Countries",
+      "category": "restricted",
+      "kind": "html",
+      "url": "https://apextraderfunding.com/help-center/getting-started/restricted-countries/"
+    },
+    {
+      "key": "apex_prohibited",
+      "firm": "apex-trader-funding",
+      "label": "Prohibited Activities",
+      "category": "prohibited",
+      "kind": "html",
+      "url": "https://apextraderfunding.com/help-center/getting-started/prohibited-activities/"
+    },
+    {
+      "key": "apex_consistency",
+      "firm": "apex-trader-funding",
+      "label": "50% Consistency Requirement",
+      "category": "rules",
+      "kind": "html",
+      "url": "https://apextraderfunding.com/help-center/additional-helpful-items/50-consistency-requirement/"
+    },
+    {
+      "key": "apex_instant_sim",
+      "firm": "apex-trader-funding",
+      "label": "Instant Sim Funding",
+      "category": "rules",
+      "kind": "html",
+      "url": "https://apextraderfunding.com/help-center/limited-time/instant-sim-funding/"
+    },
+    {
+      "key": "apex_eod_payouts",
+      "firm": "apex-trader-funding",
+      "label": "EOD Payouts",
+      "category": "payout",
+      "kind": "html",
+      "url": "https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-payouts/"
+    },
+    {
+      "key": "apex_max_pa",
+      "firm": "apex-trader-funding",
+      "label": "Max Paid Funded Accounts",
+      "category": "rules",
+      "kind": "html",
+      "url": "https://apextraderfunding.com/help-center/performance-accounts-pa/how-many-paid-funded-accounts-am-i-allowed-to-have/"
+    },
+    {
+      "key": "lucid_restricted",
+      "firm": "lucid",
+      "label": "Restricted Countries",
+      "category": "restricted",
+      "kind": "html",
+      "url": "https://support.lucidtrading.com/en/articles/11404636-restricted-countries"
+    },
+    {
+      "key": "lucid_hedging",
+      "firm": "lucid",
+      "label": "Prohibited Hedging",
+      "category": "prohibited",
+      "kind": "html",
+      "url": "https://support.lucidtrading.com/en/articles/11404734-prohibited-hedging"
+    },
+    {
+      "key": "lucid_max_accounts",
+      "firm": "lucid",
+      "label": "Maximum Number of Accounts",
+      "category": "rules",
+      "kind": "html",
+      "url": "https://support.lucidtrading.com/en/articles/11404617-maximum-number-of-accounts"
+    },
+    {
+      "key": "lucid_flex_funded",
+      "firm": "lucid",
+      "label": "LucidFlex Funded Rules",
+      "category": "payout",
+      "kind": "html",
+      "url": "https://support.lucidtrading.com/en/articles/12945795-lucidflex-funded-account"
+    },
+    {
+      "key": "lucid_other_activities",
+      "firm": "lucid",
+      "label": "Other Trading Activities",
+      "category": "prohibited",
+      "kind": "html",
+      "url": "https://support.lucidtrading.com/en/articles/11404728-other-trading-activities"
+    },
+    {
+      "key": "vest_loss_limits",
+      "firm": "vest",
+      "label": "Loss Limits",
+      "category": "rules",
+      "kind": "md",
+      "url": "https://docs.vestmarkets.com/vest-capital/loss-limits.md"
+    },
+    {
+      "key": "vest_claiming_profit",
+      "firm": "vest",
+      "label": "Claiming Profit (Payouts)",
+      "category": "payout",
+      "kind": "md",
+      "url": "https://docs.vestmarkets.com/vest-capital/claiming-profit.md"
+    },
+    {
+      "key": "vest_rules",
+      "firm": "vest",
+      "label": "General Trading Rules",
+      "category": "rules",
+      "kind": "md",
+      "url": "https://docs.vestmarkets.com/vest-capital/rules.md"
+    },
+    {
+      "key": "vest_overview",
+      "firm": "vest",
+      "label": "Program Overview",
+      "category": "rules",
+      "kind": "md",
+      "url": "https://docs.vestmarkets.com/vest-capital/overview.md"
+    },
+    {
+      "key": "vest_faq",
+      "firm": "vest",
+      "label": "Official FAQ",
+      "category": "faq",
+      "kind": "md",
+      "url": "https://docs.vestmarkets.com/vest-capital/faq.md"
+    },
+    {
+      "key": "ftmo_futures_rules",
+      "firm": "ftmo-futures",
+      "label": "Futures Trading Objectives & Rules",
+      "category": "rules",
+      "kind": "html",
+      "url": "https://ftmo.com/en/futures/trading-objectives-and-rules/"
+    },
+    {
+      "key": "ftmo_terms",
+      "firm": "ftmo-futures",
+      "label": "Terms & Conditions",
+      "category": "terms",
+      "kind": "html",
+      "url": "https://ftmo.com/en/terms-and-conditions/"
+    },
+    {
+      "key": "ftmo_news",
+      "firm": "ftmo-futures",
+      "label": "Futures News Trading FAQ",
+      "category": "faq",
+      "kind": "html",
+      "url": "https://ftmo.com/en/futures/faq/ftr-can-i-trade-news/"
+    },
+    {
+      "key": "ftmo_vpn",
+      "firm": "ftmo-futures",
+      "label": "Futures Travel & VPN/VPS FAQ",
+      "category": "restricted",
+      "kind": "html",
+      "url": "https://ftmo.com/en/futures/faq/ftr-can-i-travel-or-use-vpn-vps/"
+    },
+    {
+      "key": "mffu_rapid_50k",
+      "firm": "mffu",
+      "label": "Rapid Plan 50K Rules",
+      "category": "rules",
+      "kind": "html",
+      "url": "https://help.myfundedfutures.com/en/articles/13134709-rapid-plan-50k-a-comprehensive-look"
+    },
+    {
+      "key": "mffu_signature",
+      "firm": "mffu",
+      "label": "Signature Plans Guide",
+      "category": "rules",
+      "kind": "html",
+      "url": "https://help.myfundedfutures.com/en/articles/18543937-signature-plans-a-comprehensive-guide"
+    },
+    {
+      "key": "mffu_copy",
+      "firm": "mffu",
+      "label": "Copy Trading Policy",
+      "category": "prohibited",
+      "kind": "html",
+      "url": "https://help.myfundedfutures.com/en/articles/10771500-copy-trading-at-myfundedfutures"
+    },
+    {
+      "key": "mffu_hedging",
+      "firm": "mffu",
+      "label": "Hedging Policy",
+      "category": "prohibited",
+      "kind": "html",
+      "url": "https://help.myfundedfutures.com/en/articles/12011241-hedging-what-you-should-know"
+    },
+    {
+      "key": "mffu_news",
+      "firm": "mffu",
+      "label": "News Trading Policy",
+      "category": "rules",
+      "kind": "html",
+      "url": "https://help.myfundedfutures.com/en/articles/8230009-news-trading-policy"
+    },
+    {
+      "key": "phidias_rules",
+      "firm": "phidias-propfirm",
+      "label": "Official Rules",
+      "category": "rules",
+      "kind": "html",
+      "url": "https://phidiaspropfirm.com/rules"
+    },
+    {
+      "key": "topstep_terms",
+      "firm": "topstep",
+      "label": "Terms of Use",
+      "category": "terms",
+      "kind": "html",
+      "url": "https://www.topstep.com/terms-of-use/"
+    },
+    {
+      "key": "topstep_eligibility",
+      "firm": "topstep",
+      "label": "Eligibility & Travel",
+      "category": "restricted",
+      "kind": "html",
+      "url": "https://help.topstep.com/en/articles/8284116-am-i-eligible-to-trade-with-topstep"
+    },
+    {
+      "key": "topstep_prohibited",
+      "firm": "topstep",
+      "label": "Prohibited Conduct",
+      "category": "prohibited",
+      "kind": "html",
+      "url": "https://help.topstep.com/en/articles/10296582-prohibited-conduct"
+    },
+    {
+      "key": "topstep_xfa",
+      "firm": "topstep",
+      "label": "Express Funded Parameters",
+      "category": "payout",
+      "kind": "html",
+      "url": "https://help.topstep.com/en/articles/8284215-express-funded-account-parameters"
+    },
+    {
+      "key": "topstep_hedging",
+      "firm": "topstep",
+      "label": "Understanding Hedging",
+      "category": "prohibited",
+      "kind": "html",
+      "url": "https://help.topstep.com/en/articles/13747047-understanding-hedging"
+    },
+    {
+      "key": "mfp_terms",
+      "firm": "myfundedperps",
+      "label": "Terms of Service",
+      "category": "terms",
+      "kind": "html",
+      "url": "https://myfundedperpetuals.com/terms"
+    },
+    {
+      "key": "mfp_faq",
+      "firm": "myfundedperps",
+      "label": "Official FAQ",
+      "category": "faq",
+      "kind": "html",
+      "url": "https://myfundedperpetuals.com/faq"
+    },
+    {
+      "key": "fundednext_prohibited",
+      "firm": "fundednext-futures",
+      "label": "Prohibited Trading Strategies",
+      "category": "prohibited",
+      "kind": "html",
+      "url": "https://helpfutures.fundednext.com/en/articles/14298337-what-are-the-prohibited-trading-strategies-of-fundednext-futures"
+    },
+    {
+      "key": "fundednext_news",
+      "firm": "fundednext-futures",
+      "label": "News Trading Rules",
+      "category": "rules",
+      "kind": "html",
+      "url": "https://helpfutures.fundednext.com/en/articles/14298245-are-there-any-news-trading-rules-for-fundednext-futures"
+    },
+    {
+      "key": "blusky_eval",
+      "firm": "blusky-trading",
+      "label": "Evaluation Rules",
+      "category": "rules",
+      "kind": "html",
+      "url": "https://help.blusky.pro/en/articles/12434059-evaluation-rules"
+    },
+    {
+      "key": "blusky_copy",
+      "firm": "blusky-trading",
+      "label": "Multiple Accounts & Copy Trading",
+      "category": "prohibited",
+      "kind": "html",
+      "url": "https://help.blusky.pro/en/articles/12433943-multiple-accounts-copy-trading"
+    },
+    {
+      "key": "earn2trade_copy",
+      "firm": "earn2trade",
+      "label": "Copy Trading Policy",
+      "category": "prohibited",
+      "kind": "html",
+      "url": "https://help.earn2trade.com/en/articles/12034590-am-i-allowed-to-copy-trades-across-multiple-accounts"
+    },
+    {
+      "key": "bulenox_qual",
+      "firm": "bulenox",
+      "label": "Qualification Rules",
+      "category": "rules",
+      "kind": "html",
+      "url": "https://bulenox.com/help-center/qualification"
+    }
+  ]
+}
