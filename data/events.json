@@ -1,1 +1,221 @@
-[]
+[
+  {
+    "id": "2026-12-30-mfp_faq-a209f0ed",
+    "detected_at": "2026-12-30T11:15:37+08:00",
+    "detected_display": "2026-12-30 11:15 HKT",
+    "date": "2026-12-30",
+    "key": "mfp_faq",
+    "firm": "myfundedperps",
+    "firm_name": "MyFundedPerps",
+    "category": "faq",
+    "category_zh": "官方 FAQ／細則",
+    "label": "Official FAQ",
+    "url": "https://myfundedperpetuals.com/faq",
+    "severity": "high",
+    "severity_zh": "重大條款",
+    "topics_zh": [
+      "出金規則",
+      "獲利／出金上限",
+      "禁止行為",
+      "受限地區",
+      "回撤／風控"
+    ],
+    "added_lines": 94,
+    "removed_lines": 777,
+    "summary_zh": "系統偵測到 MyFundedPerps《Official FAQ》官方原文有修訂（新增 94 行／刪除 777 行），涉及範疇：出金規則、獲利／出金上限、禁止行為、受限地區。請展開下方紅綠原文對照核實細節。",
+    "summary_source": "auto_rules",
+    "hunks": [
+      {
+        "context_before": [
+          "Challenge."
+        ],
+        "removed": [
+          "154 answers across 18 categories. Not here? Ask on Discord."
+        ],
+        "added": [
+          "159 answers across 19 categories. Not here? Ask on Discord."
+        ],
+        "context_after": [
+          "Docs & API"
+        ],
+        "truncated": false
+      },
+      {
+        "context_before": [
+          "How do I get started?"
+        ],
+        "removed": [
+          "Open the challenge selector, choose an available plan and size, and review its evaluation rules, funded payout terms, and final price. Complete checkout, then select the issued account from your dashboard. If purchases are unavailable, follow the availability message shown in the app.",
+          "Compare available challenges"
+        ],
+        "added": [
+          "Open the challenge selector, choose an available plan and size, and review its evaluation rules, funded payout terms, and final price. Complete checkout, then select the issued account from your dashboard. If purchases are unavailable, follow the availability message shown in the app. Compare available challenges"
+        ],
+        "context_after": [
+          "Who is behind MyFundedPerps?"
+        ],
+        "truncated": false
+      },
+      {
+        "context_before": [
+          "What challenge plans are available?"
+        ],
+        "removed": [
+          "Select and Elite are 1-Step evaluations. Select offers $10,000, $25,000, $50,000, and $100,000 accounts. Elite offers $5,000, $10,000, $25,000, and $50,000 accounts, each available with a 3% daily loss limit (3% DLL) or with no daily loss limit (No DLL). Compare the profit target, static maximum drawdown, fee, and optional profit-split upgrade before choosing a plan.",
+          "Direct skips the evaluation: the account is Sim Funded from purchase, with no profit target, a 4% static maximum loss limit, no daily loss limit, and a 95% profit split. Direct comes in $2,500, $5,000, $10,000, and $25,000 sizes.",
+          "Prime and Signature are no longer offered to new buyers. Prime and Signature accounts you already hold keep their rules and payout terms.",
+          "Compare challenge plans"
+        ],
+        "added": [
+          "Select and Elite are 1-Step evaluations. Select offers $10,000, $25,000, $50,000, and $100,000 accounts. Elite offers $5,000, $10,000, $25,000, and $50,000 accounts, each available with a 3% daily loss limit (3% DLL) or with no daily loss limit (No DLL). Compare the profit target, static maximum drawdown, fee, and optional profit-split upgrade before choosing a plan. Direct skips the evaluation: the account is Sim Funded from purchase, with no profit target, a 4% static maximum loss limit, no daily loss limit, and a 95% profit split. Direct comes in $2,500, $5,000, $10,000, and $25,000 sizes. "
+        ],
+        "context_after": [
+          "What account sizes can I choose?"
+        ],
+        "truncated": false
+      },
+      {
+        "context_before": [
+          "How much does a challenge cost?"
+        ],
+        "removed": [
+          "The fee depends on the plan, account size, and any profit-split upgrade. Check the challenge selector for current prices and review the final checkout total before paying. Challenge fees are one-time charges, not trading deposits.",
+          "PERPS is shown on the challenge cards but is not applied automatically: enter PERPS (or another code) in Discount or Affiliate Code at checkout and select Add Code. A code from an affiliate link is applied automatically. Only one code applies per order; codes do not stack. The final total includes the selected upgrade and confirmed discount.",
+          "View current challenge prices",
+          "Select has a 9% profit target, a 3% static maximum drawdown, and a 3% daily loss limit. Funded Select accounts can request one payout per New York calendar day.",
+          "Elite has a 10% profit target, a 5% static maximum drawdown, and a choice of a 3% daily loss limit or no daily loss limit. Funded Elite accounts can request payouts anytime, with no daily limit.",
+          "Select and Elite have no consistency rule, no minimum trading-day requirement, and no evaluation time limit. Their standard funded profit split is 80% to you, with an optional 90/10 upgrade at checkout.",
+          "Direct has no evaluation and no profit target. It has a 4% static maximum loss limit, no daily loss limit, a fixed 95% profit split, and on-demand payouts.",
+          "Percentages use starting balance. The profit target and loss limits use equity, including open-position profit or loss.",
+          "Prime and Signature are no longer offered. Prime accounts you already hold keep a 12% profit target and 5% static maximum drawdown; Signature accounts keep a 10% profit target and 6% static maximum drawdown. Both keep a 3% daily loss limit and one payout request per New York calendar day."
+        ],
+        "added": [
+          "The fee depends on the plan, account size, and any profit-split upgrade. Check the challenge selector for current prices and review the final checkout total before paying. Challenge fees are one-time charges, not trading deposits. PERPS is shown on the challenge cards but is not applied automatically: enter PERPS (or another code) in Discount or Affiliate Code at checkout and select Add Code. A code from an affiliate link is applied automatically. Only one code applies per order; codes do not stack. The final total includes the selected upgrade and confirmed discount. View current challenge pr",
+          "Select has a 9% profit target, a 3% static maximum drawdown, and a 3% daily loss limit. Funded Select accounts can request one payout per New York calendar day. Elite has a 10% profit target, a 5% static maximum drawdown, and a choice of a 3% daily loss limit or no daily loss limit. Funded Elite accounts can request payouts anytime, with no daily limit. Select and Elite have no consistency rule, no minimum trading-day requirement, and no evaluation time limit. Their standard funded profit split is 80% to you, with an optional 90/10 upgrade at checkout. Direct has no evaluation and no profit ta"
+        ],
+        "context_after": [
+          "How do the plans' trading rules compare?",
+          "Is there a time limit to finish the evaluation?"
+        ],
+        "truncated": false
+      },
+      {
+        "context_before": [
+          "What is the maximum allocation I can trade?"
+        ],
+        "removed": [
+          "Active evaluations: You can hold up to $100,000 in active evaluations per plan type: Select and Elite, plus Prime and Signature for evaluations you already hold. Evaluation sizes add together within each plan, so two $50,000 Select evaluations use Select's full evaluation allowance. Exactly $100,000 is allowed.",
+          "Funded accounts: You can hold up to $100,000 in funded accounts per plan type and $300,000 in total across all plan types. Direct is its own plan type, and you can hold one open Direct account at a time.",
+          "Evaluation and funded limits are separate. Having $100,000 funded in a plan doesn't stop you from holding up to $100,000 in active evaluations of that same plan. Limits use original account size, not account count or current equity.",
+          "Passed and failed evaluations stop counting toward the evaluation limit. If a purchase would take you over a plan's limit, checkout blocks it and shows your remaining room. Choose another plan with room, or wait until an existing evaluation passes or fails. A passed account that would exceed a funded limit enters Funding Review after identity verification and agreement completion. Review does not guarantee funding."
+        ],
+        "added": [
+          "Active evaluations: You can hold up to $100,000 in active evaluations per plan type: Select and Elite, plus Prime and Signature for evaluations you already hold. Evaluation sizes add together within each plan, so two $50,000 Select evaluations use Select's full evaluation allowance. Exactly $100,000 is allowed. Funded accounts: You can hold up to $100,000 in funded accounts per plan type and $300,000 in total across all plan types. Direct is its own plan type, and you can hold one open Direct account at a time. Evaluation and funded limits are separate. Having $100,000 funded in a plan doesn't"
+        ],
+        "context_after": [
+          "What is the Reduced Fee add-on?"
+        ],
+        "truncated": false
+      },
+      {
+        "context_before": [
+          "What markets can I trade?"
+        ],
+        "removed": [
+          "The platform offers crypto, stocks, commodities, indices, and forex markets. Open Markets to see the current instruments, source venues, and availability. Trading and balances are simulated, using real market data.",
+          "Markets marked 24/7 include NAS100 on Composite, SP500 on Hyperliquid, QQQ and gold (XAU). Forex pairs on Veranta trade on a 24/5 schedule with daily breaks. Check Markets for current availability and trading hours.",
+          "Browse available markets"
+        ],
+        "added": [
+          "The platform offers crypto, stocks, commodities, indices, and forex markets. Open Markets to see the current instruments, source venues, and availability. Trading and balances are simulated, using real market data. Markets marked 24/7 include NAS100 on Composite, SP500 on Hyperliquid, QQQ and gold (XAU). Forex pairs on Veranta trade on a 24/5 schedule with daily breaks. Check Markets for current availability and trading hours. Browse available markets"
+        ],
+        "context_after": [
+          "Are my trades executed on a real exchange?"
+        ],
+        "truncated": false
+      },
+      {
+        "context_before": [
+          "What are commissions?"
+        ],
+        "removed": [
+          "Commissions are execution fees charged on every fill, including entry and exit. Each fee uses the filled quantity multiplied by the execution price, not just the margin you put up. Partial fills are charged only on the quantity that fills.",
+          "The commission is 0.03% for crypto, 0.0025% for forex and indices, and 0.005% for stocks and commodities. Maker and taker rates are the same. A $10,000 crypto entry costs $3, and a $10,000 exit costs another $3, for $6 total.",
+          "Leverage does not change the fee on an otherwise identical fill. Hourly swap fees are separate holding costs; see “What trading fees do I pay?” for the current schedule.",
+          "Select and Elite accounts, and Prime or Signature accounts you already hold, bought with the Reduced Fee add-on pay 0.01% commission on crypto and half the standard rate on every other commission and every swap fee. See \"What is the Reduced Fee add-on?\""
+        ],
+        "added": [
+          "Commissions are execution fees charged on every fill, including entry and exit. Each fee uses the filled quantity multiplied by the execution price, not just the margin you put up. Partial fills are charged only on the quantity that fills. The commission is 0.03% for crypto, 0.0025% for forex and indices, and 0.005% for stocks and commodities. Maker and taker rates are the same. A $10,000 crypto entry costs $3, and a $10,000 exit costs another $3, for $6 total. Leverage does not change the fee on an otherwise identical fill. Hourly swap fees are separate holding costs; see “What trading fees d"
+        ],
+        "context_after": [
+          "What leverage and position limits apply?"
+        ],
+        "truncated": false
+      },
+      {
+        "context_before": [
+          "What trading fees do I pay?"
+        ],
+        "removed": [
+          "You pay a commission on each fill and an hourly swap fee while a position remains open. Both long and short positions pay swap fees. The schedule below shows the current rates.",
+          "Each hourly swap charge uses the position’s notional at the applicable mark price and one twenty-fourth of the daily rate. During a scheduled closure of a stock, index, or commodity market, the latest valid closing mark values the charge. Crypto and forex need a fresh mark, so a forex charge that falls while the market is paused or closed is skipped. A position closed before the next hourly charge does not pay that charge.",
+          "Venue funding rates shown in the terminal are informational. They do not change your balance or replace the fixed swap fee. Spread and slippage can also affect execution prices.",
+          "Select and Elite accounts, and Prime or Signature accounts you already hold, bought with the Reduced Fee add-on pay 0.01% commission on crypto and half the standard rate on every other commission and every swap fee. See \"What is the Reduced Fee add-on?\""
+        ],
+        "added": [
+          "You pay a commission on each fill and an hourly swap fee while a position remains open. Both long and short positions pay swap fees. The schedule below shows the current rates. Each hourly swap charge uses the position’s notional at the applicable mark price and one twenty-fourth of the daily rate. During a scheduled closure of a stock, index, or commodity market, the latest valid closing mark values the charge. Crypto and forex need a fresh mark, so a forex charge that falls while the market is paused or closed is skipped. A position closed before the next hourly charge does not pay that char"
+        ],
+        "context_after": [
+          "Can fees, markets, or trading conditions change?"
+        ],
+        "truncated": false
+      }
+    ],
+    "prev_sha256_short": "66a21214f1eb",
+    "new_sha256_short": "a209f0ed1d76",
+    "history_url": "https://github.com/Kinfxhk/pfd-rule-watch/commits/main/snapshots/mfp_faq.txt",
+    "snapshot_url": "https://github.com/Kinfxhk/pfd-rule-watch/blob/main/snapshots/mfp_faq.txt"
+  },
+  {
+    "id": "2026-12-30-blusky_copy-3554ee2b",
+    "detected_at": "2026-12-30T11:15:37+08:00",
+    "detected_display": "2026-12-30 11:15 HKT",
+    "date": "2026-12-30",
+    "key": "blusky_copy",
+    "firm": "blusky-trading",
+    "firm_name": "BluSky Trading",
+    "category": "prohibited",
+    "category_zh": "禁止行為／風控紅線",
+    "label": "Multiple Accounts & Copy Trading",
+    "url": "https://help.blusky.pro/en/articles/12433943-multiple-accounts-copy-trading",
+    "severity": "medium",
+    "severity_zh": "規則修訂",
+    "topics_zh": [
+      "跟單／多帳戶",
+      "實盤轉移"
+    ],
+    "added_lines": 1,
+    "removed_lines": 1,
+    "summary_zh": "系統偵測到 BluSky Trading《Multiple Accounts & Copy Trading》官方原文有修訂（新增 1 行／刪除 1 行），涉及範疇：跟單／多帳戶、實盤轉移。請展開下方紅綠原文對照核實細節。",
+    "summary_source": "auto_rules",
+    "hunks": [
+      {
+        "context_before": [],
+        "removed": [
+          "You can have any number of Evaluation Accounts of any combination. Funded accounts can only be 3 at any time (Sim Funded, Instant Sim Funded or Direct to Funded Accounts). Traders in the same household must be in control of their own accounts, and must be trading on different machines."
+        ],
+        "added": [
+          "You can have any number of Evaluation Accounts of any combination. Funded accounts can only be 3 at any time (Sim Funded, Instant Sim Funded or Direct 2 Funded Accounts). Traders in the same household must be in control of their own accounts, and must be trading on different machines."
+        ],
+        "context_after": [
+          "Account Size"
+        ],
+        "truncated": false
+      }
+    ],
+    "prev_sha256_short": "e716dfe69c9e",
+    "new_sha256_short": "3554ee2bedc9",
+    "history_url": "https://github.com/Kinfxhk/pfd-rule-watch/commits/main/snapshots/blusky_copy.txt",
+    "snapshot_url": "https://github.com/Kinfxhk/pfd-rule-watch/blob/main/snapshots/blusky_copy.txt"
+  }
+]

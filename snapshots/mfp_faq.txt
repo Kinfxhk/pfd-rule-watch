@@ -1,6 +1,6 @@
 Everything About the
 Challenge.
-154 answers across 18 categories. Not here? Ask on Discord.
+159 answers across 19 categories. Not here? Ask on Discord.
 Docs & API
 Getting Started
 5 questions
@@ -11,228 +11,94 @@ All evaluation and funded trading is simulated. Prices and order books come from
 Who can participate?
 You must meet the age and residency requirements in the Terms of Use and provide accurate account information. Use one personal login; you can manage multiple eligible challenge accounts within it. Registration and checkout enforce the platform’s current country restrictions.
 How do I get started?
-Open the challenge selector, choose an available plan and size, and review its evaluation rules, funded payout terms, and final price. Complete checkout, then select the issued account from your dashboard. If purchases are unavailable, follow the availability message shown in the app.
-Compare available challenges
+Open the challenge selector, choose an available plan and size, and review its evaluation rules, funded payout terms, and final price. Complete checkout, then select the issued account from your dashboard. If purchases are unavailable, follow the availability message shown in the app. Compare available challenges
 Who is behind MyFundedPerps?
 MyFundedPerps comes from the team behind My Funded Futures. Read the current Terms of Use and Trading Disclaimer for the operating entity and service terms.
 Challenge Plans and Pricing
 7 questions
 What challenge plans are available?
-Select and Elite are 1-Step evaluations. Select offers $10,000, $25,000, $50,000, and $100,000 accounts. Elite offers $5,000, $10,000, $25,000, and $50,000 accounts, each available with a 3% daily loss limit (3% DLL) or with no daily loss limit (No DLL). Compare the profit target, static maximum drawdown, fee, and optional profit-split upgrade before choosing a plan.
-Direct skips the evaluation: the account is Sim Funded from purchase, with no profit target, a 4% static maximum loss limit, no daily loss limit, and a 95% profit split. Direct comes in $2,500, $5,000, $10,000, and $25,000 sizes.
-Prime and Signature are no longer offered to new buyers. Prime and Signature accounts you already hold keep their rules and payout terms.
-Compare challenge plans
+Select and Elite are 1-Step evaluations. Select offers $10,000, $25,000, $50,000, and $100,000 accounts. Elite offers $5,000, $10,000, $25,000, and $50,000 accounts, each available with a 3% daily loss limit (3% DLL) or with no daily loss limit (No DLL). Compare the profit target, static maximum drawdown, fee, and optional profit-split upgrade before choosing a plan. Direct skips the evaluation: the account is Sim Funded from purchase, with no profit target, a 4% static maximum loss limit, no daily loss limit, and a 95% profit split. Direct comes in $2,500, $5,000, $10,000, and $25,000 sizes. Prime and Signature are no longer offered to new buyers. Prime and Signature accounts you already hold keep their rules and payout terms. Compare challenge plans
 What account sizes can I choose?
 Select comes in $10,000, $25,000, $50,000, and $100,000 sizes. Elite comes in $5,000, $10,000, $25,000, and $50,000 sizes. Direct comes in $2,500, $5,000, $10,000, and $25,000 sizes.
 How much does a challenge cost?
-The fee depends on the plan, account size, and any profit-split upgrade. Check the challenge selector for current prices and review the final checkout total before paying. Challenge fees are one-time charges, not trading deposits.
-PERPS is shown on the challenge cards but is not applied automatically: enter PERPS (or another code) in Discount or Affiliate Code at checkout and select Add Code. A code from an affiliate link is applied automatically. Only one code applies per order; codes do not stack. The final total includes the selected upgrade and confirmed discount.
-View current challenge prices
+The fee depends on the plan, account size, and any profit-split upgrade. Check the challenge selector for current prices and review the final checkout total before paying. Challenge fees are one-time charges, not trading deposits. PERPS is shown on the challenge cards but is not applied automatically: enter PERPS (or another code) in Discount or Affiliate Code at checkout and select Add Code. A code from an affiliate link is applied automatically. Only one code applies per order; codes do not stack. The final total includes the selected upgrade and confirmed discount. View current challenge prices
 How do the plans' trading rules compare?
-Select has a 9% profit target, a 3% static maximum drawdown, and a 3% daily loss limit. Funded Select accounts can request one payout per New York calendar day.
-Elite has a 10% profit target, a 5% static maximum drawdown, and a choice of a 3% daily loss limit or no daily loss limit. Funded Elite accounts can request payouts anytime, with no daily limit.
-Select and Elite have no consistency rule, no minimum trading-day requirement, and no evaluation time limit. Their standard funded profit split is 80% to you, with an optional 90/10 upgrade at checkout.
-Direct has no evaluation and no profit target. It has a 4% static maximum loss limit, no daily loss limit, a fixed 95% profit split, and on-demand payouts.
-Percentages use starting balance. The profit target and loss limits use equity, including open-position profit or loss.
-Prime and Signature are no longer offered. Prime accounts you already hold keep a 12% profit target and 5% static maximum drawdown; Signature accounts keep a 10% profit target and 6% static maximum drawdown. Both keep a 3% daily loss limit and one payout request per New York calendar day.
+Select has a 9% profit target, a 3% static maximum drawdown, and a 3% daily loss limit. Funded Select accounts can request one payout per New York calendar day. Elite has a 10% profit target, a 5% static maximum drawdown, and a choice of a 3% daily loss limit or no daily loss limit. Funded Elite accounts can request payouts anytime, with no daily limit. Select and Elite have no consistency rule, no minimum trading-day requirement, and no evaluation time limit. Their standard funded profit split is 80% to you, with an optional 90/10 upgrade at checkout. Direct has no evaluation and no profit target. It has a 4% static maximum loss limit, no daily loss limit, a fixed 95% profit split, and on-demand payouts. Percentages use starting balance. The profit target and loss limits use equity, including open-position profit or loss. Prime and Signature are no longer offered. Prime accounts you already hold keep a 12% profit target and 5% static maximum drawdown; Signature accounts keep a 10% profit target and 6% static maximum drawdown. Both keep a 3% daily loss limit and one payout request per New York calendar day.
 Is there a time limit to finish the evaluation?
 No. Select and Elite evaluations, and Prime or Signature evaluations you already hold, have no completion deadline or minimum trading-day requirement. Reach the profit target in equity, including open-position profit or loss, while staying within your plan's loss limits. An evaluation must still record an executed trade at least once every 30 consecutive calendar days. If 30 days pass without a trade, the evaluation fails under the 30-Day Inactivity Rule. Direct accounts have no evaluation.
 What is the maximum allocation I can trade?
-Active evaluations: You can hold up to $100,000 in active evaluations per plan type: Select and Elite, plus Prime and Signature for evaluations you already hold. Evaluation sizes add together within each plan, so two $50,000 Select evaluations use Select's full evaluation allowance. Exactly $100,000 is allowed.
-Funded accounts: You can hold up to $100,000 in funded accounts per plan type and $300,000 in total across all plan types. Direct is its own plan type, and you can hold one open Direct account at a time.
-Evaluation and funded limits are separate. Having $100,000 funded in a plan doesn't stop you from holding up to $100,000 in active evaluations of that same plan. Limits use original account size, not account count or current equity.
-Passed and failed evaluations stop counting toward the evaluation limit. If a purchase would take you over a plan's limit, checkout blocks it and shows your remaining room. Choose another plan with room, or wait until an existing evaluation passes or fails. A passed account that would exceed a funded limit enters Funding Review after identity verification and agreement completion. Review does not guarantee funding.
+Active evaluations: You can hold up to $100,000 in active evaluations per plan type: Select and Elite, plus Prime and Signature for evaluations you already hold. Evaluation sizes add together within each plan, so two $50,000 Select evaluations use Select's full evaluation allowance. Exactly $100,000 is allowed. Funded accounts: You can hold up to $100,000 in funded accounts per plan type and $300,000 in total across all plan types. Direct is its own plan type, and you can hold one open Direct account at a time. Evaluation and funded limits are separate. Having $100,000 funded in a plan doesn't stop you from holding up to $100,000 in active evaluations of that same plan. Limits use original account size, not account count or current equity. Passed and failed evaluations stop counting toward the evaluation limit. If a purchase would take you over a plan's limit, checkout blocks it and shows your remaining room. Choose another plan with room, or wait until an existing evaluation passes or fails. A passed account that would exceed a funded limit enters Funding Review after identity verification and agreement completion. Review does not guarantee funding.
 What is the Reduced Fee add-on?
 The Reduced Fee add-on lowers the crypto commission from 0.03% to 0.01% and halves every other commission and every swap fee for the account's life, including after funding. It's available at checkout on Select and Elite (both the 3% DLL and No DLL options) for 10% of the challenge fee after any discount code (not counting the 90/10 upgrade), with a $10 minimum. Direct accounts are not eligible. Prime and Signature accounts you already hold that were bought with the add-on keep it.
 Trading Rules
 17 questions
 What markets can I trade?
-The platform offers crypto, stocks, commodities, indices, and forex markets. Open Markets to see the current instruments, source venues, and availability. Trading and balances are simulated, using real market data.
-Markets marked 24/7 include NAS100 on Composite, SP500 on Hyperliquid, QQQ and gold (XAU). Forex pairs on Veranta trade on a 24/5 schedule with daily breaks. Check Markets for current availability and trading hours.
-Browse available markets
+The platform offers crypto, stocks, commodities, indices, and forex markets. Open Markets to see the current instruments, source venues, and availability. Trading and balances are simulated, using real market data. Markets marked 24/7 include NAS100 on Composite, SP500 on Hyperliquid, QQQ and gold (XAU). Forex pairs on Veranta trade on a 24/5 schedule with daily breaks. Check Markets for current availability and trading hours. Browse available markets
 Are my trades executed on a real exchange?
 No. Fills, positions, and balances are simulated using real market data. No order is sent to an exchange to open a real position.
 What are commissions?
-Commissions are execution fees charged on every fill, including entry and exit. Each fee uses the filled quantity multiplied by the execution price, not just the margin you put up. Partial fills are charged only on the quantity that fills.
-The commission is 0.03% for crypto, 0.0025% for forex and indices, and 0.005% for stocks and commodities. Maker and taker rates are the same. A $10,000 crypto entry costs $3, and a $10,000 exit costs another $3, for $6 total.
-Leverage does not change the fee on an otherwise identical fill. Hourly swap fees are separate holding costs; see “What trading fees do I pay?” for the current schedule.
-Select and Elite accounts, and Prime or Signature accounts you already hold, bought with the Reduced Fee add-on pay 0.01% commission on crypto and half the standard rate on every other commission and every swap fee. See "What is the Reduced Fee add-on?"
+Commissions are execution fees charged on every fill, including entry and exit. Each fee uses the filled quantity multiplied by the execution price, not just the margin you put up. Partial fills are charged only on the quantity that fills. The commission is 0.03% for crypto, 0.0025% for forex and indices, and 0.005% for stocks and commodities. Maker and taker rates are the same. A $10,000 crypto entry costs $3, and a $10,000 exit costs another $3, for $6 total. Leverage does not change the fee on an otherwise identical fill. Hourly swap fees are separate holding costs; see “What trading fees do I pay?” for the current schedule. Select and Elite accounts, and Prime or Signature accounts you already hold, bought with the Reduced Fee add-on pay 0.01% commission on crypto and half the standard rate on every other commission and every swap fee. See "What is the Reduced Fee add-on?"
 What leverage and position limits apply?
 The order ticket shows the leverage available for the selected market. Market caps, personal leverage settings, account limits, available collateral, and existing exposure can further restrict an order. Review a rejection’s explanation before changing or resubmitting it.
 What trading fees do I pay?
-You pay a commission on each fill and an hourly swap fee while a position remains open. Both long and short positions pay swap fees. The schedule below shows the current rates.
-Each hourly swap charge uses the position’s notional at the applicable mark price and one twenty-fourth of the daily rate. During a scheduled closure of a stock, index, or commodity market, the latest valid closing mark values the charge. Crypto and forex need a fresh mark, so a forex charge that falls while the market is paused or closed is skipped. A position closed before the next hourly charge does not pay that charge.
-Venue funding rates shown in the terminal are informational. They do not change your balance or replace the fixed swap fee. Spread and slippage can also affect execution prices.
-Select and Elite accounts, and Prime or Signature accounts you already hold, bought with the Reduced Fee add-on pay 0.01% commission on crypto and half the standard rate on every other commission and every swap fee. See "What is the Reduced Fee add-on?"
+You pay a commission on each fill and an hourly swap fee while a position remains open. Both long and short positions pay swap fees. The schedule below shows the current rates. Each hourly swap charge uses the position’s notional at the applicable mark price and one twenty-fourth of the daily rate. During a scheduled closure of a stock, index, or commodity market, the latest valid closing mark values the charge. Crypto and forex need a fresh mark, so a forex charge that falls while the market is paused or closed is skipped. A position closed before the next hourly charge does not pay that charge. Venue funding rates shown in the terminal are informational. They do not change your balance or replace the fixed swap fee. Spread and slippage can also affect execution prices. Select and Elite accounts, and Prime or Signature accounts you already hold, bought with the Reduced Fee add-on pay 0.01% commission on crypto and half the standard rate on every other commission and every swap fee. See "What is the Reduced Fee add-on?"
 Can fees, markets, or trading conditions change?
 Yes. MyFundedPerps can add, change, or remove trading fees, the markets and instruments available to trade, source venues, market hours, slippage settings, and leverage and exposure caps at any time, at its own discretion. Changes apply to all accounts, including active evaluations and funded accounts, and only to fills that happen after the change takes effect.
 We give notice by email or in the platform when a commission or swap rate increases or a slippage cap is raised, before the change takes effect where practicable.
 What are market exposure caps?
-An exposure cap limits the combined open notional (long plus short) on a market across your own accounts of the same challenge product and account size. Other customers' positions never use your allowance. An increase that would exceed the cap is rejected; reducing exposure remains allowed. Caps can differ by market, product, and account size.
-Elite accounts work differently: their exposure caps apply to each account separately rather than across a group. See "What is the maximum exposure on Elite accounts?"
-View market exposure caps
+An exposure cap limits the combined open notional (long plus short) on a market across your own accounts of the same challenge product and account size. Other customers' positions never use your allowance. An increase that would exceed the cap is rejected; reducing exposure remains allowed. Caps can differ by market, product, and account size. Elite accounts work differently: their exposure caps apply to each account separately rather than across a group. See "What is the maximum exposure on Elite accounts?" View market exposure caps
 Is news trading allowed?
 Yes, during the evaluation. There are no restrictions on opening, holding, or closing trades around news events while you are in the evaluation stage. On funded accounts, trades around high-impact news releases are not blocked, but fills in the restricted windows are flagged and their profit can be removed at payout review: see "Is news trading allowed on funded?" for the specific windows.
 Can someone else trade my account?
-No.
-Your MyFundedPerps account is personal to you. The individual who completes account registration and identity verification must be the person making the trading decisions and controlling the account.
-You may not:
-Give another person access to your account.
-Allow another person to place trades for you.
-Have a friend, family member, employee, mentor, signal provider, account manager, or third-party trader operate your account.
-Sell, rent, lease, lend, transfer, or otherwise provide your account to another person.
-Purchase or operate an account on behalf of another individual.
-Complete an Evaluation for another person.
-Pay someone to pass an Evaluation or trade a Funded Account for you.
-Participate in an account-passing or account-management service.
-Using your own API key with an approved MyFundedPerps API partner is the only exception: it is permitted, all trading rules still apply, and you remain responsible for every trade on your account.
-MyFundedPerps may request additional verification when activity suggests that an account may be controlled by someone other than the verified trader.
+No. Your MyFundedPerps account is personal to you. The individual who completes account registration and identity verification must be the person making the trading decisions and controlling the account. You may not: Give another person access to your account. Allow another person to place trades for you. Have a friend, family member, employee, mentor, signal provider, account manager, or third-party trader operate your account. Sell, rent, lease, lend, transfer, or otherwise provide your account to another person. Purchase or operate an account on behalf of another individual. Complete an Evaluation for another person. Pay someone to pass an Evaluation or trade a Funded Account for you. Participate in an account-passing or account-management service. Using your own API key with an approved MyFundedPerps API partner is the only exception: it is permitted, all trading rules still apply, and you remain responsible for every trade on your account. MyFundedPerps may request additional verification when activity suggests that an account may be controlled by someone other than the verified trader.
 Can I share a device with another trader or copy their trades?
-No. You must trade your own strategy and place your own trades, which means entering, exiting, and cancelling them yourself. You may not copy another trader's trades, and another trader may not copy yours. The built-in Copy Trading settings, which link eligible accounts under your own personal login, are still allowed. Using your own API key with an approved MyFundedPerps API partner is also permitted; all trading rules still apply.
-You may not use the same device (tablet, phone, or computer) that another trader uses.
-Breaking this rule can lead to permanent restriction from using our services.
+No. You must trade your own strategy and place your own trades, which means entering, exiting, and cancelling them yourself. You may not copy another trader's trades, and another trader may not copy yours. The built-in Copy Trading settings, which link eligible accounts under your own personal login, are still allowed. Using your own API key with an approved MyFundedPerps API partner is also permitted; all trading rules still apply. You may not use the same device (tablet, phone, or computer) that another trader uses. Breaking this rule can lead to permanent restriction from using our services.
 Can I share my device or IP address?
-Accounts should ordinarily be accessed from devices and networks controlled by the verified account holder.
-You may not use the same device (tablet, phone, or computer) as another trader. See "Can I share a device with another trader or copy their trades?"
-Traders may not intentionally disguise, manipulate, or falsify device, browser, network, or location information for the purpose of avoiding MyFundedPerps security, compliance, or risk controls.
+Accounts should ordinarily be accessed from devices and networks controlled by the verified account holder. You may not use the same device (tablet, phone, or computer) as another trader. See "Can I share a device with another trader or copy their trades?" Traders may not intentionally disguise, manipulate, or falsify device, browser, network, or location information for the purpose of avoiding MyFundedPerps security, compliance, or risk controls.
 Are VPNs, proxies, or location-masking services allowed?
-VPNs, proxies, remote-access tools, anonymization services, location spoofing, and similar technologies may not be used to disguise the identity or physical location of the trader, circumvent geographic restrictions, bypass security controls, or make an account appear to be operated by someone other than the actual trader.
-MyFundedPerps may restrict or review account access involving VPNs, hosting providers, datacenter IP addresses, residential proxies, remote desktops, virtual machines, or other infrastructure that obscures the true origin of account activity.
+VPNs, proxies, remote-access tools, anonymization services, location spoofing, and similar technologies may not be used to disguise the identity or physical location of the trader, circumvent geographic restrictions, bypass security controls, or make an account appear to be operated by someone other than the actual trader. MyFundedPerps may restrict or review account access involving VPNs, hosting providers, datacenter IP addresses, residential proxies, remote desktops, virtual machines, or other infrastructure that obscures the true origin of account activity.
 Can I share my MyFundedPerps login?
-No.
-Account credentials must remain under the exclusive control of the verified account holder.
-Sharing usernames, sign-in codes, authenticator codes, passkey approvals, sessions, API credentials, authentication tokens, or other account-access information is prohibited.
-Using your own API key with an approved MyFundedPerps API partner is the only exception: it is permitted, all trading rules still apply, and you remain responsible for every trade on your account.
-You are responsible for maintaining the security of your account credentials.
+No. Account credentials must remain under the exclusive control of the verified account holder. Sharing usernames, sign-in codes, authenticator codes, passkey approvals, sessions, API credentials, authentication tokens, or other account-access information is prohibited. Using your own API key with an approved MyFundedPerps API partner is the only exception: it is permitted, all trading rules still apply, and you remain responsible for every trade on your account. You are responsible for maintaining the security of your account credentials.
 Can I hold on the weekends?
-Yes, you can hold positions over the weekend on markets marked 24/7, including NAS100 on Composite and SP500 on Hyperliquid.
-On markets marked 24/5 or 23/5, including forex and any remaining SP500 positions on Ostium, open positions close automatically 15 minutes before the scheduled Friday close. If a holiday closes the market all day Friday, positions close 15 minutes before Thursday’s close instead. Check the trading hours before placing a trade.
+Yes, you can hold positions over the weekend on markets marked 24/7, including NAS100 on Composite and SP500 on Hyperliquid. On markets marked 24/5 or 23/5, including forex and any remaining SP500 positions on Ostium, open positions close automatically 15 minutes before the scheduled Friday close. If a holiday closes the market all day Friday, positions close 15 minutes before Thursday’s close instead. Check the trading hours before placing a trade.
 Can I hold the same market on two venues?
 No. An account can hold each instrument on one venue at a time. To trade it on a different venue, close the existing position first.
 Are there limits on orders and open positions?
-Yes. Each account can hold up to 15 open positions and 20 resting orders at once (Take Profit and Stop Loss orders included), and each order must be worth at least $10. Orders on one account must be at least half a second apart, with up to 30 orders per minute and 250 per hour. An order that breaks one of these limits is rejected, and the message says which limit applied.
-Closes, reductions, and Take Profit or Stop Loss exits are never blocked by the per-minute or per-hour limits or the $10 minimum. The half-second gap still applies to every order you send, including closes and rejected attempts: if a close is rejected for coming too soon after your previous order, or while another market order on the same market is still executing, wait a moment and send it again.
-Separately, each account can open or add at most $25,000,000 of notional per market in any rolling hour, and at most 512 opening fills per market in that hour. Reductions and closes do not count. An order above either budget is rejected with the hourly limit message, and room frees up as earlier fills pass the one-hour mark.
+Yes. Each account can hold up to 15 open positions and 20 resting orders at once (Take Profit and Stop Loss orders included), and each order must be worth at least $10. Orders on one account must be at least half a second apart, with up to 30 orders per minute and 250 per hour. An order that breaks one of these limits is rejected, and the message says which limit applied. Closes, reductions, and Take Profit or Stop Loss exits are never blocked by the per-minute or per-hour limits or the $10 minimum. The half-second gap still applies to every order you send, including closes and rejected attempts: if a close is rejected for coming too soon after your previous order, or while another market order on the same market is still executing, wait a moment and send it again. Separately, each account can open or add at most $25,000,000 of notional per market in any rolling hour, and at most 512 opening fills per market in that hour. Reductions and closes do not count. An order above either budget is rejected with the hourly limit message, and room frees up as earlier fills pass the one-hour mark.
 Is there a daily profit limit?
-Yes. The limit is $25,000 in combined net profit per calendar day across all of your simulated accounts. It counts realized profit and loss plus the day's change in unrealized profit and loss on open positions.
-When your combined profit for the day reaches $25,000, all open positions across your accounts are closed at market, outstanding orders are canceled, and trading is locked on every account for the rest of the day. The lock also covers accounts you buy or activate that day, and it stays in place even if closing your positions brings your final total below $25,000.
-The limit and the lock reset at midnight New York time. This is a temporary trading lock. It does not breach your accounts or forfeit your payouts.
+Yes. The limit is $25,000 in combined net profit per calendar day across all of your simulated accounts. It counts realized profit and loss plus the day's change in unrealized profit and loss on open positions. When your combined profit for the day reaches $25,000, all open positions across your accounts are closed at market, outstanding orders are canceled, and trading is locked on every account for the rest of the day. The lock also covers accounts you buy or activate that day, and it stays in place even if closing your positions brings your final total below $25,000. The limit and the lock reset at midnight New York time. This is a temporary trading lock. It does not breach your accounts or forfeit your payouts.
 Drawdown and Risk Limits
 5 questions
 What is the maximum drawdown on each plan?
-Select uses a 3% static maximum drawdown, measured from starting balance; on a $100,000 Select account, the initial maximum loss floor is $97,000. Elite uses 5%; on Elite $5K, $10K, $25K, and $50K accounts, the floors are $4,750, $9,500, $23,750, and $47,500. Direct uses 4%; on Direct $2.5K, $5K, $10K, and $25K accounts, the floors are $2,400, $4,800, $9,600, and $24,000. Prime and Signature accounts you already hold keep 5% and 6%.
-Loss limits use equity, including open-position profit or loss. On Select, Prime, Signature, and Elite, reaching the maximum loss floor breaches the account. On Direct, equity exactly at the floor is allowed; only falling below it breaches. On Select, Prime, and Signature, the first funded withdrawal locks that floor permanently to starting balance; equity exactly at the locked floor is allowed, but falling below it breaches. On Elite and Direct, the floor never moves, no matter how many payouts you take.
+Select uses a 3% static maximum drawdown, measured from starting balance; on a $100,000 Select account, the initial maximum loss floor is $97,000. Elite uses 5%; on Elite $5K, $10K, $25K, and $50K accounts, the floors are $4,750, $9,500, $23,750, and $47,500. Direct uses 4%; on Direct $2.5K, $5K, $10K, and $25K accounts, the floors are $2,400, $4,800, $9,600, and $24,000. Prime and Signature accounts you already hold keep 5% and 6%. Loss limits use equity, including open-position profit or loss. On Select, Prime, Signature, and Elite, reaching the maximum loss floor breaches the account. On Direct, equity exactly at the floor is allowed; only falling below it breaches. On Select, Prime, and Signature, the first funded withdrawal locks that floor permanently to starting balance; equity exactly at the locked floor is allowed, but falling below it breaches. On Elite and Direct, the floor never moves, no matter how many payouts you take.
 What is the type of drawdown?
-All plans, including Elite and Direct, use static maximum drawdown. The initial maximum loss limit (MLL) is starting balance minus the plan’s drawdown allowance. It does not follow intraday or end-of-day profit highs.
-For example, a $100,000 Select account starts with a $97,000 MLL floor. Growing equity to $110,000 leaves that initial floor at $97,000. On the first funded withdrawal, the MLL floor becomes $100,000 permanently. Later withdrawals never move it. On Select, and on Prime or Signature accounts you already hold, the separate daily loss limit continues to apply. Elite and Direct are different: their MLL floor never moves, even after withdrawals. Elite accounts bought with the 3% DLL option also have a 3% daily loss limit; No DLL Elite accounts and Direct accounts have none.
+All plans, including Elite and Direct, use static maximum drawdown. The initial maximum loss limit (MLL) is starting balance minus the plan’s drawdown allowance. It does not follow intraday or end-of-day profit highs. For example, a $100,000 Select account starts with a $97,000 MLL floor. Growing equity to $110,000 leaves that initial floor at $97,000. On the first funded withdrawal, the MLL floor becomes $100,000 permanently. Later withdrawals never move it. On Select, and on Prime or Signature accounts you already hold, the separate daily loss limit continues to apply. Elite and Direct are different: their MLL floor never moves, even after withdrawals. Elite accounts bought with the 3% DLL option also have a 3% daily loss limit; No DLL Elite accounts and Direct accounts have none.
 Is there a daily loss limit?
-Yes, on Select, on Prime and Signature accounts you already hold, and on Elite accounts bought with the 3% DLL option, which have a 3% daily loss limit. Elite accounts bought with the No DLL option and Direct accounts have no daily loss limit; their only loss rule is the static maximum loss limit. The dollar allowance is 3% of starting balance, measured from the account’s start-of-day equity, including open-position profit or loss.
-The trading day resets at midnight New York time. On a $100,000 account, the daily allowance is $3,000. If start-of-day equity is $102,000, that day’s loss floor is $99,000. Reaching or falling below the daily loss floor fails the account. A new day does not reopen a failed account.
-No DLL Elite accounts and Direct accounts have no daily loss limit, so this reset doesn't apply to them.
+Yes, on Select, on Prime and Signature accounts you already hold, and on Elite accounts bought with the 3% DLL option, which have a 3% daily loss limit. Elite accounts bought with the No DLL option and Direct accounts have no daily loss limit; their only loss rule is the static maximum loss limit. The dollar allowance is 3% of starting balance, measured from the account’s start-of-day equity, including open-position profit or loss. The trading day resets at midnight New York time. On a $100,000 account, the daily allowance is $3,000. If start-of-day equity is $102,000, that day’s loss floor is $99,000. Reaching or falling below the daily loss floor fails the account. A new day does not reopen a failed account. No DLL Elite accounts and Direct accounts have no daily loss limit, so this reset doesn't apply to them.
 What happens if I breach a rule?
 A risk-rule breach can fail the account, close its positions, and cancel its outstanding orders. Trading stops on that account. Review the failure reason and account history, and contact support if you believe the result is incorrect.
 What time does the daily loss limit reset?
-At 12:00 a.m. (midnight) New York time, using America/New_York with daylight saving time. This is 04:00 UTC during Eastern Daylight Time and 05:00 UTC during Eastern Standard Time.
-The new trading day’s equity, including open-position profit or loss, becomes the daily-loss reference. The dollar allowance remains 3% of starting balance. The reset does not change the maximum loss floor or restore a failed account.
+At 12:00 a.m. (midnight) New York time, using America/New_York with daylight saving time. This is 04:00 UTC during Eastern Daylight Time and 05:00 UTC during Eastern Standard Time. The new trading day’s equity, including open-position profit or loss, becomes the daily-loss reference. The dollar allowance remains 3% of starting balance. The reset does not change the maximum loss floor or restore a failed account.
 Loss-Limit Extensions
 11 questions
 What is a loss-limit extension?
-An optional one-time purchase for an eligible evaluation that is close to failing. It lowers one loss limit's fail level by 1% of the account's starting balance: $500 of extra room on a $50,000 evaluation.
-It does not add balance, equity, or withdrawable funds, and it does not change your profit target. It does not guarantee that the evaluation passes or avoids failure.
+An optional one-time purchase for an eligible evaluation that is close to failing. It lowers one loss limit's fail level by 1% of the account's starting balance: $500 of extra room on a $50,000 evaluation. It does not add balance, equity, or withdrawable funds, and it does not change your profit target. It does not guarantee that the evaluation passes or avoids failure.
 Who is eligible?
 Active evaluations on Elite 3% DLL and Elite No DLL, and Signature or Prime evaluations you already hold. Elite No DLL accounts have no daily loss limit, so they can extend only the maximum loss limit. Funded accounts, Direct, Select, and other plans are not eligible.
 Does it change both loss limits?
 No. The offer is for whichever floor your equity would reach first: the daily loss floor or the maximum loss floor. Only that limit changes. The other limit and every other rule stay in force.
 Why can't I see the offer?
-Equity must be within 1% of starting balance of the fail level on the dashboard, or within 0.5% in the trading terminal.
-No offer is shown when the daily and maximum loss floors are less than 1% of starting balance apart.
-The account is not an eligible, active evaluation.
-This evaluation already has an extension, or a purchase is still processing.
-You have three extensions, including any still processing, in the last 30 days.
-It is just after midnight New York time, the account has open positions, and its new trading day has not started yet. This usually lasts a few minutes.
-A possible breach on the account is still being checked.
-The option is a pilot option that has sold out.
+Equity must be within 1% of starting balance of the fail level on the dashboard, or within 0.5% in the trading terminal. No offer is shown when the daily and maximum loss floors are less than 1% of starting balance apart. The account is not an eligible, active evaluation. This evaluation already has an extension, or a purchase is still processing. You have three extensions, including any still processing, in the last 30 days. It is just after midnight New York time, the account has open positions, and its new trading day has not started yet. This usually lasts a few minutes. A possible breach on the account is still being checked. The option is a pilot option that has sold out.
 How much does it cost?
-A one-time fee in US dollars that depends on the plan, account size, and limit. Each pilot option sells at most 50 extensions and is no longer offered once sold out. The purchase window shows the current price before you pay.
-Plan and size
-Added room
-Daily loss
-Maximum loss
-Elite 3% DLL $5K
-$50
-$16
-$10
-Elite 3% DLL $10K
-$100
-$30
-$19
-Elite 3% DLL $25K
-$250
-$65
-$40
-Elite 3% DLL $50K
-$500
-$170
-$120
-Elite No DLL $1K (giveaway accounts)
-$10
-Not offered
-Elite No DLL $5K
-$50
-Not offered
-$14
-Elite No DLL $10K
-$100
-Not offered
-$30
-Elite No DLL $25K
-$250
-Not offered
-$80
-Elite No DLL $50K
-$500
-Not offered
-$170
-Signature $10K
-$100
-$13
-Signature $25K
-$250
-$70
-$50
-Signature $50K
-$500
-$110 (pilot)
-$55 (pilot)
-Signature $100K
-$1,000
-$210
-$120 (pilot)
-Prime $10K
-$100
-Prime $25K
-$250
-$18
-Prime $50K
-$500
-$55
-$30 (pilot)
-Prime $100K
-$1,000
-$200 (pilot)
-$65
-Loss-limit extensions are a new, experimental feature. Pricing, eligibility, and availability may change or end.
+A one-time fee in US dollars that depends on the plan, account size, and limit. Each pilot option sells at most 50 extensions and is no longer offered once sold out. The purchase window shows the current price before you pay. Plan and size Added room Daily loss Maximum loss Elite 3% DLL $5K $50 $16 $10 Elite 3% DLL $10K $100 $30 $19 Elite 3% DLL $25K $250 $65 $40 Elite 3% DLL $50K $500 $170 $120 Elite No DLL $1K (giveaway accounts) $10 Not offered $5 Elite No DLL $5K $50 Not offered $14 Elite No DLL $10K $100 Not offered $30 Elite No DLL $25K $250 Not offered $80 Elite No DLL $50K $500 Not offered $170 Signature $10K $100 $13 $7 Signature $25K $250 $70 $50 Signature $50K $500 $110 (pilot) $55 (pilot) Signature $100K $1,000 $210 $120 (pilot) Prime $10K $100 $5 $3 Prime $25K $250 $18 $9 Prime $50K $500 $55 $30 (pilot) Prime $100K $1,000 $200 (pilot) $65 Loss-limit extensions are a new, experimental feature. Pricing, eligibility, and availability may change or end.
 How many can I buy?
 One per evaluation, for either the daily or the maximum loss limit, and up to three in any rolling 30 days across all of your accounts. A purchase that is still processing counts. A declined, voided, or refunded purchase does not count.
 How do I pay, and when does it activate?
-Select Extend Limit on the offer, choose Store Credit (when your available balance covers the full price) or a card (saved or new), confirm that you agree to the Loss-Limit Extension Terms, and pay. Store credit and card cannot be combined for one extension, and cryptocurrency cannot be used.
-The extension is active only once the payment is confirmed and the purchase window shows the new fail level. A payment that is still processing is not an active extension.
+Select Extend Limit on the offer, choose Store Credit (when your available balance covers the full price) or a card (saved or new), confirm that you agree to the Loss-Limit Extension Terms, and pay. Store credit and card cannot be combined for one extension, and cryptocurrency cannot be used. The extension is active only once the payment is confirmed and the purchase window shows the new fail level. A payment that is still processing is not an active extension.
 What if my account breaches while I am paying?
-Paying does not pause trading or rule enforcement. If the account reaches its fail level before the extension is active, the breach stands and the charge is voided, or refunded if it has already settled.
-Once the extension is active, reaching the old fail level alone does not fail the account. The new fail level applies, and every other rule still applies.
+Paying does not pause trading or rule enforcement. If the account reaches its fail level before the extension is active, the breach stands and the charge is voided, or refunded if it has already settled. Once the extension is active, reaching the old fail level alone does not fail the account. The new fail level applies, and every other rule still applies.
 When does an extension expire?
-A daily loss extension ends at the next midnight New York time, following daylight saving changes. It is not 24 hours from purchase, so one bought shortly before midnight may last only minutes.
-A maximum loss extension lasts until the evaluation ends. It does not carry into a funded account.
+A daily loss extension ends at the next midnight New York time, following daylight saving changes. It is not 24 hours from purchase, so one bought shortly before midnight may last only minutes. A maximum loss extension lasts until the evaluation ends. It does not carry into a funded account.
 Is it refundable?
 Once an extension is correctly applied, the fee is non-refundable except as provided in the Loss-Limit Extension Terms or required by law. A later failure, or a daily extension expiring, does not by itself entitle you to a refund. If you were charged and the extension was not applied, the charge is voided or refunded in full.
 Where can I see my new limit?
@@ -240,24 +106,19 @@ The purchase window shows the new fail level after payment. While the extension 
 Passing an Evaluation
 4 questions
 What do I need to do to pass?
-Reach your plan's profit target in account equity, including open-position profit or loss, without breaching its loss limits. Select requires 9% and Elite 10% of starting balance; Prime and Signature evaluations you already hold require 12% and 10%. Select, Prime, Signature, and 3% DLL Elite accounts must stay within both the daily loss and maximum loss limits; No DLL Elite accounts have only the maximum loss limit. There is no consistency rule or minimum trading-day requirement. Direct accounts have no evaluation to pass.
-Keep every requirement clear until the dashboard records the account as Passed. When equity reaches the profit target, the evaluation passes automatically and its open positions are closed. You do not need to close positions yourself, and closing fees or slippage cannot undo the pass. A passed evaluation stops accepting new trades and shows the next funding step.
+Reach your plan's profit target in account equity, including open-position profit or loss, without breaching its loss limits. Select requires 9% and Elite 10% of starting balance; Prime and Signature evaluations you already hold require 12% and 10%. Select, Prime, Signature, and 3% DLL Elite accounts must stay within both the daily loss and maximum loss limits; No DLL Elite accounts have only the maximum loss limit. There is no consistency rule or minimum trading-day requirement. Direct accounts have no evaluation to pass. Keep every requirement clear until the dashboard records the account as Passed. When equity reaches the profit target, the evaluation passes automatically and its open positions are closed. You do not need to close positions yourself, and closing fees or slippage cannot undo the pass. A passed evaluation stops accepting new trades and shows the next funding step.
 Is there a consistency rule?
 No. There is no consistency rule on any plan. Your profits can come from any number of trades or trading days, as long as you reach the Profit Target without breaching your plan's loss limits (No DLL Elite accounts have no Daily Loss Limit, only the Maximum Loss Limit).
 Are there minimum trading days in the evaluation?
 No. There are no minimum trading days required during the evaluation. You can pass as soon as you reach the Profit Target, provided you have not breached the Daily Loss Limit or Maximum Loss Limit.
 What happens after I pass?
-Follow the dashboard’s funding path: complete identity verification through Sumsub, then review and sign the customer agreement. A current approved identity check can be reused across your accounts.
-Eligible accounts receive a separate funded account. Some applications require Funding Review, including those that would exceed the allocation limits. Follow the status shown on the dashboard; do not repeat completed verification or signing steps. Confirm that the new account is Funded and Active before trading.
+Follow the dashboard’s funding path: complete identity verification through Sumsub, then review and sign the customer agreement. A current approved identity check can be reused across your accounts. Eligible accounts receive a separate funded account. Some applications require Funding Review, including those that would exceed the allocation limits. Follow the status shown on the dashboard; do not repeat completed verification or signing steps. Confirm that the new account is Funded and Active before trading.
 Funded Accounts
 6 questions
 Is the funded account real capital?
 No. A funded account also uses simulated capital and simulated execution. Eligible profits can support a payout request under the funded account’s terms; an account balance is not itself cash available to withdraw.
 Does the funded account have a profit target or time limit?
-A funded account has no further evaluation profit target or evaluation completion deadline. It still has risk rules, payout conditions, and the 7-Day Inactivity Rule: the funded account must record an executed trade at least once every 7 consecutive calendar days, or the account fails under the 7-Day Inactivity Rule. Review the account’s rules and agreement.
-For cash and split payouts, Select ($10K–$100K) requires at least $50 of available gross profit in the current cycle, and held Prime and Signature accounts require $100 gross. There is no minimum trading-day count, qualifying-day requirement, or consistency gate for these plans.
-For Elite, the cash minimum payout is $50 before the split across all sold sizes ($5K, $10K, $25K, and $50K), and $30 on $1K Elite giveaway accounts. For Direct, it is $25 on $2.5K and $50 on $5K, $10K, and $25K. Taking 100% store credit on any account that offers optional store credit starts at $0.01.
-Prize and giveaway accounts ($1K and $2.5K) have their own payout terms (shown in the Payouts panel).
+A funded account has no further evaluation profit target or evaluation completion deadline. It still has risk rules, payout conditions, and the 7-Day Inactivity Rule: the funded account must record an executed trade at least once every 7 consecutive calendar days, or the account fails under the 7-Day Inactivity Rule. Review the account’s rules and agreement. For cash and split payouts, Select ($10K–$100K) requires at least $50 of available gross profit in the current cycle, and held Prime and Signature accounts require $100 gross. There is no minimum trading-day count, qualifying-day requirement, or consistency gate for these plans. For Elite, the cash minimum payout is $50 before the split across all sold sizes ($5K, $10K, $25K, and $50K), and $30 on $1K Elite giveaway accounts. For Direct, it is $25 on $2.5K and $50 on $5K, $10K, and $25K. Taking 100% store credit on any account that offers optional store credit starts at $0.01. Prize and giveaway accounts ($1K and $2.5K) have their own payout terms (shown in the Payouts panel).
 Do the trading rules still apply on a funded account?
 Yes. The trading rules continue to apply once your account is funded. You must continue to stay within all applicable risk limits and trading rules, including the Daily Loss Limit and Maximum Loss Limit (No DLL Elite accounts and Direct accounts have no Daily Loss Limit, only the Maximum Loss Limit), to keep the funded account in good standing.
 Can I sell, share, or transfer my account?
@@ -265,52 +126,27 @@ No. Keep your account personal and do not share credentials, sell access, or tra
 Can I keep trading while a payout request is pending?
 No. A pending payout request locks trading on that funded account while the request is decided. Check the request status before resuming.
 Is news trading allowed on funded?
-On funded accounts, trading around every "high-impact" (red-folder) news event is restricted, based on how close you are to the release. Orders are not blocked: fills inside a restricted window go through and are flagged.
-More than 10 minutes before the release: normal trading. If a position is already open at this point, it can be held straight through the announcement.
-10 minutes before to 2 minutes before: fills that add exposure in the affected market are flagged. That covers new positions, adding to existing ones, reversing, and anything else that increases exposure.
-2 minutes before to 2 minutes after: every fill in the affected market is flagged, including closes and Take Profit or Stop Loss orders that trigger in this window. If you want to be flat for the release, close or reduce your position before this window starts. Liquidations and automatic platform close-outs are not flagged.
-If flagged trades around the same event made a combined profit of $50 or more, they go to review. Your payouts wait until the review is decided, and that profit can be removed from the account balance, including trades that could not be checked against complete calendar data. If the adjusted balance no longer covers your payout request, the request is rejected and you can submit a new one for the remaining amount.
-Restricted events include FOMC decisions and statements, CPI, PPI, Non-Farm Payrolls (NFP), GDP, Retail Sales, Unemployment/Employment reports, PCE inflation, and rate decisions from the ECB and BOJ, plus any other event classified as "High Impact"/red-folder on our economic calendar. UK, Canadian, Swiss, and Australian releases are not currently restricted unless they appear in the trading terminal's news countdown.
-For individual stocks and equity perpetuals, company earnings announcements are restricted too, whether they land before market open (BMO), after market close (AMC), or during the trading session.
+On funded accounts, trading around every "high-impact" (red-folder) news event is restricted, based on how close you are to the release. Orders are not blocked: fills inside a restricted window go through and are flagged. More than 10 minutes before the release: normal trading. If a position is already open at this point, it can be held straight through the announcement. 10 minutes before to 2 minutes before: fills that add exposure in the affected market are flagged. That covers new positions, adding to existing ones, reversing, and anything else that increases exposure. 2 minutes before to 2 minutes after: every fill in the affected market is flagged, including closes and Take Profit or Stop Loss orders that trigger in this window. If you want to be flat for the release, close or reduce your position before this window starts. Liquidations and automatic platform close-outs are not flagged. If flagged trades around the same event made a combined profit of $50 or more, they go to review. Your payouts wait until the review is decided, and that profit can be removed from the account balance, including trades that could not be checked against complete calendar data. If the adjusted balance no longer covers your payout request, the request is rejected and you can submit a new one for the remaining amount. Restricted events include FOMC decisions and statements, CPI, PPI, Non-Farm Payrolls (NFP), GDP, Retail Sales, Unemployment/Employment reports, PCE inflation, and rate decisions from the ECB and BOJ, plus any other event classified as "High Impact"/red-folder on our economic calendar. UK, Canadian, Swiss, and Australian releases are not currently restricted unless they appear in the trading terminal's news countdown. For individual stocks and equity perpetuals, company earnings announcements are restricted too, whether they land before market open (BMO), after market close (AMC), or during the trading session.
 Payouts and Profit Splits
 10 questions
 What profit split do I get?
-Select and Elite accounts are 80/20 by default: 80% of profit to you and 20% to MyFundedPerps. You can choose the 90/10 upgrade during checkout; it cannot be added to an existing account. Prime and Signature accounts you already hold keep the split they were bought with.
-Direct accounts use a fixed 95/5 split: 95% of profit to you. There is no upgrade.
+Select and Elite accounts are 80/20 by default: 80% of profit to you and 20% to MyFundedPerps. You can choose the 90/10 upgrade during checkout; it cannot be added to an existing account. Prime and Signature accounts you already hold keep the split they were bought with. Direct accounts use a fixed 95/5 split: 95% of profit to you. There is no upgrade.
 How often can I request a payout?
-Each eligible Select, Prime, and Signature funded account can submit one payout request per New York calendar day. The allowance resets at midnight America/New_York, including daylight saving time. It is not a rolling 24-hour wait. Separate funded accounts each have their own allowance.
-Elite and Direct are different: they have no daily request limit and can request payouts anytime, so there's no daily allowance to use up or wait for. See "When can I request an Elite payout?" under Elite Accounts.
-A pending request must finish and all eligibility gates must be clear before another request can be submitted. If a request is rejected, that day’s allowance is restored, so you can submit a new request right away once all eligibility gates are clear. Submitted requests cannot be cancelled. The daily window is a request allowance, not a promise of same-day payment.
+Each eligible Select, Prime, and Signature funded account can submit one payout request per New York calendar day. The allowance resets at midnight America/New_York, including daylight saving time. It is not a rolling 24-hour wait. Separate funded accounts each have their own allowance. Elite and Direct are different: they have no daily request limit and can request payouts anytime, so there's no daily allowance to use up or wait for. See "When can I request an Elite payout?" under Elite Accounts. A pending request must finish and all eligibility gates must be clear before another request can be submitted. If a request is rejected, that day’s allowance is restored, so you can submit a new request right away once all eligibility gates are clear. Submitted requests cannot be cancelled. The daily window is a request allowance, not a promise of same-day payment.
 Is there a minimum payout?
-Yes. Cash and split payout minimums are measured on gross profit before the split. On Select ($10K–$100K), the cash minimum is $50 ($40 to you on an 80/20 split, or $45 on 90/10). On held Prime and Signature accounts, the cash minimum is $100 ($80 on 80/20, or $90 on 90/10). The request form accepts your net share and shows the gross amount deducted from the account before you confirm.
-Elite cash minimums before the split are $50 across all sold sizes ($5K, $10K, $25K, and $50K) and $30 on $1K Elite giveaway accounts. Direct cash minimums before the split are $25 on $2.5K and $50 on $5K, $10K, and $25K. Taking 100% store credit on accounts that offer optional store credit has a $0.01 minimum.
-$1K and $2.5K Select prize accounts remain store credit only with $30 and $50 net minimums, and $1K Direct accounts remain store credit only from $0.01 (shown in the Payouts panel).
+Yes. Cash and split payout minimums are measured on gross profit before the split. On Select ($10K–$100K), the cash minimum is $50 ($40 to you on an 80/20 split, or $45 on 90/10). On held Prime and Signature accounts, the cash minimum is $100 ($80 on 80/20, or $90 on 90/10). The request form accepts your net share and shows the gross amount deducted from the account before you confirm. Elite cash minimums before the split are $50 across all sold sizes ($5K, $10K, $25K, and $50K) and $30 on $1K Elite giveaway accounts. Direct cash minimums before the split are $25 on $2.5K and $50 on $5K, $10K, and $25K. Taking 100% store credit on accounts that offer optional store credit has a $0.01 minimum. $1K and $2.5K Select prize accounts remain store credit only with $30 and $50 net minimums, and $1K Direct accounts remain store credit only from $0.01 (shown in the Payouts panel).
 Is there a lifetime payout limit?
-No. There is no limit on your combined lifetime payouts. Reaching a payout total does not stop you from purchasing new accounts or taking payouts from funded accounts you hold.
-A $25,000 daily profit limit applies across all of your accounts combined; see "Is there a daily profit limit?"
-Each account's minimum payout still applies to every request. Select, Prime, and Signature remain limited to one request per New York calendar day; Elite and Direct accounts can request anytime.
+No. There is no limit on your combined lifetime payouts. Reaching a payout total does not stop you from purchasing new accounts or taking payouts from funded accounts you hold. A $25,000 daily profit limit applies across all of your accounts combined; see "Is there a daily profit limit?" Each account's minimum payout still applies to every request. Select, Prime, and Signature remain limited to one request per New York calendar day; Elite and Direct accounts can request anytime.
 How are payouts paid, and how long do they take?
-Cash payouts use the connected Rise account. Before you can request a cash payout, send your Rise invitation from the Payouts panel, accept it, and finish creating your Rise account. Check the email carefully. If you already accepted but the panel still shows the invitation as waiting, select Check Rise Status. You can also take the full amount as store credit, or split a request between cash and credit once Rise is connected.
-Your Rise account must be in your own name and match the identity you verified with Sumsub: the same legal name, date of birth, and country of residence. Payouts to a Rise account held by another person or a business, or whose details differ from your verified identity, are held for manual review and may be rejected. Use the email on your MyFundedPerps profile for Rise where possible. Card purchases billed in another person's name and open chargeback disputes also hold payouts for review.
-Every cash payout request is reviewed before it is paid. Eligible payouts from store-credit-only accounts ($1K and $2.5K Select and $1K Direct) are added as store credit when you submit. Review and delivery can take longer than the daily request window; submitting a request does not guarantee an immediate transfer. Track the decision and delivery status in Payout History.
-On funded accounts, trades filled inside a restricted news window are flagged. If they made a profit of $50 or more around the same event, your payout waits until they are reviewed, and that profit can be removed from the account balance. You receive an email showing any amount removed.
-Open Payouts
+Cash payouts use the connected Rise account. Before you can request a cash payout, send your Rise invitation from the Payouts panel, accept it, and finish creating your Rise account. Check the email carefully. If you already accepted but the panel still shows the invitation as waiting, select Check Rise Status. You can also take the full amount as store credit, or split a request between cash and credit once Rise is connected. Your Rise account must be in your own name and match the identity you verified with Sumsub: the same legal name, date of birth, and country of residence. Payouts to a Rise account held by another person or a business, or whose details differ from your verified identity, are held for manual review and may be rejected. Use the email on your MyFundedPerps profile for Rise where possible. Card purchases billed in another person's name and open chargeback disputes also hold payouts for review. Every cash payout request is reviewed before it is paid. Eligible payouts from store-credit-only accounts ($1K and $2.5K Select and $1K Direct) are added as store credit when you submit. Review and delivery can take longer than the daily request window; submitting a request does not guarantee an immediate transfer. Track the decision and delivery status in Payout History. On funded accounts, trades filled inside a restricted news window are flagged. If they made a profit of $50 or more around the same event, your payout waits until they are reviewed, and that profit can be removed from the account balance. You receive an email showing any amount removed. Open Payouts
 What conditions must be met before I can request a payout?
-Your funded account must be active, with no pending payout. Select, Prime, and Signature accounts also need their daily request allowance available; Elite and Direct accounts have no daily allowance. Close every position, cancel resting orders, and wait for working orders, including TWAP orders, to settle. You need at least the applicable minimum payout in available profit for the current cycle: $0.01 net for 100% store credit on accounts with optional store credit, or for cash and split payouts: $50 gross on Select ($10K–$100K), sold Elite sizes ($5K–$50K), and Direct $5K, $10K, and $25K; $25 gross on Direct $2.5K; $30 gross on Elite $1K giveaway; and $100 gross on held Prime and Signature accounts.
-Select, Prime, and Signature have no minimum trading-day or qualifying-day requirement, consistency gate, or payout count cap. There is no lifetime payout cap; see "Is there a lifetime payout limit?" The form shows the first unmet condition and checks eligibility again when you submit. Requests remain subject to review.
-Identity checks and restricted-news trades can also hold a submitted request for review. See "How are payouts paid, and how long do they take?"
-Prize and giveaway accounts ($1K and $2.5K) have their own payout terms (shown in the Payouts panel).
+Your funded account must be active, with no pending payout. Select, Prime, and Signature accounts also need their daily request allowance available; Elite and Direct accounts have no daily allowance. Close every position, cancel resting orders, and wait for working orders, including TWAP orders, to settle. You need at least the applicable minimum payout in available profit for the current cycle: $0.01 net for 100% store credit on accounts with optional store credit, or for cash and split payouts: $50 gross on Select ($10K–$100K), sold Elite sizes ($5K–$50K), and Direct $5K, $10K, and $25K; $25 gross on Direct $2.5K; $30 gross on Elite $1K giveaway; and $100 gross on held Prime and Signature accounts. Select, Prime, and Signature have no minimum trading-day or qualifying-day requirement, consistency gate, or payout count cap. There is no lifetime payout cap; see "Is there a lifetime payout limit?" The form shows the first unmet condition and checks eligibility again when you submit. Requests remain subject to review. Identity checks and restricted-news trades can also hold a submitted request for review. See "How are payouts paid, and how long do they take?" Prize and giveaway accounts ($1K and $2.5K) have their own payout terms (shown in the Payouts panel).
 What happens to my account after a payout is approved?
-The full gross payout is deducted from the funded account and a new payout cycle begins. On Select, Prime, and Signature, profit retained below the new cycle baseline becomes a balance buffer rather than profit available for another withdrawal. On Elite and Direct, profit you leave in the account stays available for a later payout.
-On Select, Prime, and Signature, the first withdrawal locks the maximum loss limit (MLL) floor permanently to starting balance. Later withdrawals never move it. Equity exactly at that locked floor is allowed; falling below it breaches. The 3% daily loss rule still applies. On Elite and Direct, the MLL floor stays where it started no matter how many payouts you take. The 3% daily loss rule still applies on 3% DLL Elite accounts; No DLL Elite accounts and Direct accounts have no daily loss rule.
-For example, receiving $3,200 at an 80/20 split deducts $4,000 gross. Withdrawing all $4,000 of profit leaves no buffer above the locked MLL floor. Review Balance After Payout before confirming.
+The full gross payout is deducted from the funded account and a new payout cycle begins. On Select, Prime, and Signature, profit retained below the new cycle baseline becomes a balance buffer rather than profit available for another withdrawal. On Elite and Direct, profit you leave in the account stays available for a later payout. On Select, Prime, and Signature, the first withdrawal locks the maximum loss limit (MLL) floor permanently to starting balance. Later withdrawals never move it. Equity exactly at that locked floor is allowed; falling below it breaches. The 3% daily loss rule still applies. On Elite and Direct, the MLL floor stays where it started no matter how many payouts you take. The 3% daily loss rule still applies on 3% DLL Elite accounts; No DLL Elite accounts and Direct accounts have no daily loss rule. For example, receiving $3,200 at an 80/20 split deducts $4,000 gross. Withdrawing all $4,000 of profit leaves no buffer above the locked MLL floor. Review Balance After Payout before confirming.
 What time do payout requests reset?
-Select, Prime, and Signature payout allowances reset at 12:00 a.m. (midnight) New York time: 04:00 UTC during Eastern Daylight Time or 05:00 UTC during Eastern Standard Time. The Payouts panel shows your next window in local and Eastern time. Elite and Direct are different: there's no daily allowance to reset, so their payouts can be requested anytime.
-Midnight renews the daily request allowance. It does not approve or pay an existing request, and a pending request must finish before you can submit another.
+Select, Prime, and Signature payout allowances reset at 12:00 a.m. (midnight) New York time: 04:00 UTC during Eastern Daylight Time or 05:00 UTC during Eastern Standard Time. The Payouts panel shows your next window in local and Eastern time. Elite and Direct are different: there's no daily allowance to reset, so their payouts can be requested anytime. Midnight renews the daily request allowance. It does not approve or pay an existing request, and a pending request must finish before you can submit another.
 Can I redeem a payout for store credit?
-Yes. Choose 100% cash through Rise, 100% store credit, or a split between the two. The store-credit portion receives a 5% boost: converting $100 grants $105 in store credit when the payout is paid. Taking 100% store credit has a $0.01 minimum on accounts that offer optional store credit, so you do not need to wait for the cash minimum. Any request with a cash portion must meet your plan's cash minimum, and in a split the cash portion must be at least $1.
-Store credit cannot be withdrawn as cash. The full requested amount still counts toward the payout-cycle deduction; the boost increases the credit you receive without increasing the gross amount deducted from the funded account.
-Store credit expires 45 days after it is issued. $1K and $2.5K Select accounts and $1K Direct accounts are paid as store credit only, without the 5% boost ($30 and $50 net minimums on Select $1K and $2.5K; $0.01 on Direct $1K). A $1K Elite account can take cash or store credit like other Elite accounts.
+Yes. Choose 100% cash through Rise, 100% store credit, or a split between the two. The store-credit portion receives a 5% boost: converting $100 grants $105 in store credit when the payout is paid. Taking 100% store credit has a $0.01 minimum on accounts that offer optional store credit, so you do not need to wait for the cash minimum. Any request with a cash portion must meet your plan's cash minimum, and in a split the cash portion must be at least $1. Store credit cannot be withdrawn as cash. The full requested amount still counts toward the payout-cycle deduction; the boost increases the credit you receive without increasing the gross amount deducted from the funded account. Store credit expires 45 days after it is issued. $1K and $2.5K Select accounts and $1K Direct accounts are paid as store credit only, without the 5% boost ($30 and $50 net minimums on Select $1K and $2.5K; $0.01 on Direct $1K). A $1K Elite account can take cash or store credit like other Elite accounts.
 Does a payout count toward my daily loss limit?
 No. A withdrawal never counts as a daily loss. On plans with a daily loss limit, a payout first uses up any profit you made earlier in the same trading day. That withdrawn profit no longer adds room under the daily loss limit, so the daily loss floor never drops below where it started that day.
 Elite Accounts
@@ -318,52 +154,7 @@ Elite Accounts
 What are Elite accounts?
 Elite accounts are 1-Step evaluations in $5,000, $10,000, $25,000, and $50,000 sizes. Reach the profit target without breaching the maximum loss limit to receive a Sim Funded account with the same rules. Elite accounts use a static maximum loss limit and no consistency rule, and payouts can be requested anytime. Every size comes in two options: 3% DLL, which adds a 3% daily loss limit at a lower price, or No DLL, which has no daily loss limit.
 What are the Elite evaluation rules?
-Rule
-Elite $5K
-Elite $10K
-Elite $25K
-Elite $50K
-Starting Balance
-$5,000
-$10,000
-$25,000
-$50,000
-Profit Target (10%)
-$500
-$1,000
-$2,500
-$5,000
-Max Loss Limit (5%)
-$250
-$500
-$1,250
-$2,500
-Max Loss Floor
-$4,750
-$9,500
-$23,750
-$47,500
-Drawdown Model
-Static
-Static
-Static
-Static
-Daily Loss Limit (3% DLL)
-$150
-$300
-$750
-$1,500
-Daily Loss Limit (No DLL)
-None
-None
-None
-None
-Consistency Rule
-None
-None
-None
-None
-The profit target and loss limits use equity, including open-position profit or loss. When your equity reaches the profit target, the evaluation passes automatically and any open positions are closed. Closing fees or slippage cannot undo the pass.
+Rule Elite $5K Elite $10K Elite $25K Elite $50K Starting Balance $5,000 $10,000 $25,000 $50,000 Profit Target (10%) $500 $1,000 $2,500 $5,000 Max Loss Limit (5%) $250 $500 $1,250 $2,500 Max Loss Floor $4,750 $9,500 $23,750 $47,500 Drawdown Model Static Static Static Static Daily Loss Limit (3% DLL) $150 $300 $750 $1,500 Daily Loss Limit (No DLL) None None None None Consistency Rule None None None None The profit target and loss limits use equity, including open-position profit or loss. When your equity reaches the profit target, the evaluation passes automatically and any open positions are closed. Closing fees or slippage cannot undo the pass.
 What type of drawdown do Elite accounts use?
 Static. The maximum loss floor is your starting balance minus the MLL, and it doesn't trail your profits. On a $10K Elite account, the floor starts at $9,500. If your equity grows to $10,800, the floor stays at $9,500.
 Is there a daily loss limit on Elite accounts?
@@ -371,37 +162,7 @@ It depends on the option you buy. Every Elite size comes as 3% DLL or No DLL. A 
 Do Elite accounts have a consistency rule?
 No. Your profits can come from any number of trades or days, as long as you reach the profit target without breaching the maximum loss limit.
 What is the maximum exposure on Elite accounts?
-Market
-Leverage
-Elite $5K
-Elite $10K
-Elite $25K
-Elite $50K
-NAS100 and SP500
-40x
-$200,000
-$400,000
-$1,000,000
-$2,000,000
-BTC
-10x
-$50,000
-$100,000
-$250,000
-$500,000
-Gold
-20x
-$100,000
-$200,000
-$500,000
-$1,000,000
-Oil
-10x
-$50,000
-$100,000
-$250,000
-$500,000
-Exposure caps apply to each account separately. Each Elite account is also capped at 40x its starting balance in total open exposure across all markets. Other markets keep their normal leverage.
+Market Leverage Elite $5K Elite $10K Elite $25K Elite $50K NAS100 and SP500 40x $200,000 $400,000 $1,000,000 $2,000,000 BTC 10x $50,000 $100,000 $250,000 $500,000 Gold 20x $100,000 $200,000 $500,000 $1,000,000 Oil 10x $50,000 $100,000 $250,000 $500,000 Exposure caps apply to each account separately. Each Elite account is also capped at 40x its starting balance in total open exposure across all markets. Other markets keep their normal leverage.
 Is news trading allowed on Elite accounts?
 During the evaluation, yes. There are no news restrictions. On Funded Elite accounts, the high-impact news restriction applies. See "Is news trading allowed on funded?" for the specific windows.
 What happens after I pass an Elite evaluation?
@@ -417,233 +178,48 @@ What profit split do Elite accounts receive?
 When can I request an Elite payout?
 Anytime, on demand, with no daily request limit. You can request all of your profits, subject to the minimum payout ($50 before the split for cash or split payouts on sold sizes, $30 on $1K Elite giveaway, or $0.01 for 100% store credit). Close every position and cancel working orders first; only one request can be pending at a time, and trading on the account is locked while a request is pending. There is no lifetime payout cap; see "Is there a lifetime payout limit?" Payouts are subject to plan terms, eligibility, and review.
 What is the minimum payout on Elite accounts?
-Account
-Cash Minimum (before the split)
-100% Store Credit Minimum
-Elite $5K
-$50
-$0.01
-Elite $10K
-$50
-$0.01
-Elite $25K
-$50
-$0.01
-Elite $50K
-$50
-$0.01
-Elite $1K giveaway accounts have a $30 cash minimum payout (before the split) and a $0.01 minimum for 100% store credit.
+Account Cash Minimum (before the split) 100% Store Credit Minimum Elite $5K $50 $0.01 Elite $10K $50 $0.01 Elite $25K $50 $0.01 Elite $50K $50 $0.01 Elite $1K giveaway accounts have a $30 cash minimum payout (before the split) and a $0.01 minimum for 100% store credit.
 Is there a Live stage for Elite accounts?
 No. Elite accounts have no Live promotion. Accounts remain Sim Funded.
 How do Elite accounts compare to Select?
-Rule
-Elite
-Select
-Account Sizes
-$5K, $10K, $25K, $50K
-$10K, $25K, $50K, $100K
-Profit Target
-10%
-Max Loss Limit
-5% static
-3% static
-Daily Loss Limit
-3% (3% DLL option) or none (No DLL option)
-MLL After First Payout
-Doesn’t move
-Locks to starting balance
-Payout Requests
-Anytime
-One per New York calendar day
-Profit Split
-80/20 (90/10 upgrade available)
-80/20 (90/10 upgrade available)
-Prime and Signature are no longer sold. Accounts you already hold keep their rules: Prime has a 12% profit target and 5% static max loss limit, Signature a 10% profit target and 6% static max loss limit, and both otherwise follow the same rules as Select.
+Rule Elite Select Account Sizes $5K, $10K, $25K, $50K $10K, $25K, $50K, $100K Profit Target 10% 9% Max Loss Limit 5% static 3% static Daily Loss Limit 3% (3% DLL option) or none (No DLL option) 3% MLL After First Payout Doesn’t move Locks to starting balance Payout Requests Anytime One per New York calendar day Profit Split 80/20 (90/10 upgrade available) 80/20 (90/10 upgrade available) Prime and Signature are no longer sold. Accounts you already hold keep their rules: Prime has a 12% profit target and 5% static max loss limit, Signature a 10% profit target and 6% static max loss limit, and both otherwise follow the same rules as Select.
 Direct Accounts
 12 questions
 What are Direct accounts?
-Direct accounts are Sim Funded from the moment you buy them. There is no evaluation and no profit target. Verify your identity and sign your funded trader agreement, and you can start trading and requesting payouts right away. Direct accounts come in $2,500, $5,000, $10,000, and $25,000 sizes, with a 95% profit split and a 4% static maximum loss limit.
-Direct is available for a limited time.
+Direct accounts are Sim Funded from the moment you buy them. There is no evaluation and no profit target. Verify your identity and sign your funded trader agreement, and you can start trading and requesting payouts right away. Direct accounts come in $2,500, $5,000, $10,000, and $25,000 sizes, with a 95% profit split and a 4% static maximum loss limit. Direct is available for a limited time.
 What are the Direct trading rules?
-Rule
-Direct $2.5K
-Direct $5K
-Direct $10K
-Direct $25K
-Starting Balance
-$2,500
-$5,000
-$10,000
-$25,000
-Profit Target
-None
-None
-None
-None
-Max Loss Limit (4%)
-$100
-$200
-$400
-$1,000
-Max Loss Floor
-$2,400
-$4,800
-$9,600
-$24,000
-Drawdown Model
-Static
-Static
-Static
-Static
-Daily Loss Limit
-None
-None
-None
-None
-Consistency Rule
-None
-None
-None
-None
-Profit Split
-95%
-95%
-95%
-95%
-Cash Minimum Payout (before the split)
-$25
-$50
-$50
-$50
-100% Store Credit Minimum
-$0.01
-$0.01
-$0.01
-$0.01
-The maximum loss limit uses equity, including open-position profit or loss. It is static: the floor never trails your profits. Your account breaches only if equity falls below the floor. Being exactly at the floor is not a breach.
+Rule Direct $2.5K Direct $5K Direct $10K Direct $25K Starting Balance $2,500 $5,000 $10,000 $25,000 Profit Target None None None None Max Loss Limit (4%) $100 $200 $400 $1,000 Max Loss Floor $2,400 $4,800 $9,600 $24,000 Drawdown Model Static Static Static Static Daily Loss Limit None None None None Consistency Rule None None None None Profit Split 95% 95% 95% 95% Cash Minimum Payout (before the split) $25 $50 $50 $50 100% Store Credit Minimum $0.01 $0.01 $0.01 $0.01 The maximum loss limit uses equity, including open-position profit or loss. It is static: the floor never trails your profits. Your account breaches only if equity falls below the floor. Being exactly at the floor is not a breach.
 What is the Direct $1K account?
-Direct $1K is a $1,000 Direct account. Like every Direct account, it is Sim Funded with no evaluation, no profit target, and no daily loss limit. It differs from the other Direct sizes in how payouts are paid, the minimum payout, and its NAS100 and SP500 fees and leverage.
-Rule
-Direct $1K
-Starting Balance
-$1,000
-Profit Target
-None
-Max Loss Limit (4%)
-$40
-Max Loss Floor
-$960
-Drawdown Model
-Static
-Daily Loss Limit
-None
-Payout Form
-Store credit only
-Minimum Payout
-None (from $0.01)
-NAS100 and SP500 Commission
-0.001% per fill
-NAS100 and SP500 Leverage
-Up to 100x
-Total Exposure Cap
-100x starting balance ($100,000)
-Payouts on Direct $1K are paid as store credit only; there is no cash payout through Rise. There is no minimum payout, so you can request any amount of available profit, down to $0.01.
+Direct $1K is a $1,000 Direct account. Like every Direct account, it is Sim Funded with no evaluation, no profit target, and no daily loss limit. It differs from the other Direct sizes in how payouts are paid, the minimum payout, and its NAS100 and SP500 fees and leverage. Rule Direct $1K Starting Balance $1,000 Profit Target None Max Loss Limit (4%) $40 Max Loss Floor $960 Drawdown Model Static Daily Loss Limit None Payout Form Store credit only Minimum Payout None (from $0.01) NAS100 and SP500 Commission 0.001% per fill NAS100 and SP500 Leverage Up to 100x Total Exposure Cap 100x starting balance ($100,000) Payouts on Direct $1K are paid as store credit only; there is no cash payout through Rise. There is no minimum payout, so you can request any amount of available profit, down to $0.01.
 On NAS100 and SP500, the commission is 0.001% per fill and leverage goes up to 100x. Total open exposure across all markets is capped at 100x the starting balance ($100,000). A $1K Direct account does not count toward the one-open-Direct-account limit. All other Direct rules apply.
 How do I start trading my Direct account?
-Your account is funded as soon as your payment goes through, but trading stays locked until you finish two steps on the account page: verify your identity with Sumsub, then sign your funded trader agreement. Verification takes about 5 minutes with a government ID. If you already passed verification with us, you can skip straight to signing.
-Your 7-day inactivity window starts when trading unlocks, so time spent on verification does not count against you.
+Your account is funded as soon as your payment goes through, but trading stays locked until you finish two steps on the account page: verify your identity with Sumsub, then sign your funded trader agreement. Verification takes about 5 minutes with a government ID. If you already passed verification with us, you can skip straight to signing. Your 7-day inactivity window starts when trading unlocks, so time spent on verification does not count against you.
 What happens if my identity verification is rejected?
 If Sumsub asks you to fix or resubmit a document, you can try again from the account page, and your account stays locked until verification passes. If verification is finally rejected, we close the Direct account. Card payments are refunded in full to your card, and store credit payments are returned as store credit. For crypto or other payment methods, contact support about your refund. A Direct account from a code or giveaway is closed with nothing to refund.
 What profit split do Direct accounts receive?
 95% to you and 5% to MyFundedPerps on every payout. The split is fixed: there is no upgrade, and it does not change over the life of the account.
 When can I request a Direct payout?
-Anytime, from day one, with no minimum trading days and no daily request limit. Close every position and cancel working orders first; only one request can be pending at a time, and trading on the account is locked while a request is pending. For cash and split payouts, the minimum request before the split is $25 on $2,500, and $50 on $5,000, $10,000, and $25,000. Taking 100% store credit starts at $0.01.
-Profit you leave in the account stays withdrawable in a later payout. Payouts are subject to plan terms, eligibility, and review.
+Anytime, from day one, with no minimum trading days and no daily request limit. Close every position and cancel working orders first; only one request can be pending at a time, and trading on the account is locked while a request is pending. For cash and split payouts, the minimum request before the split is $25 on $2,500, and $50 on $5,000, $10,000, and $25,000. Taking 100% store credit starts at $0.01. Profit you leave in the account stays withdrawable in a later payout. Payouts are subject to plan terms, eligibility, and review.
 Does the maximum loss limit move after a Direct payout?
 No. The floor stays where it started, no matter how many payouts you take. On a $10K Direct account, it stays at $9,600.
 What leverage and exposure apply on Direct accounts?
-Direct accounts use the same leverage table as Elite accounts:
-Market
-Leverage
-Direct $2.5K
-Direct $5K
-Direct $10K
-Direct $25K
-NAS100 and SP500
-40x
-$100,000
-$200,000
-$400,000
-$1,000,000
-BTC
-10x
-$25,000
-$50,000
-$100,000
-$250,000
-Gold
-20x
-$50,000
-$100,000
-$200,000
-$500,000
-Oil
-10x
-$25,000
-$50,000
-$100,000
-$250,000
-Each amount is the most open exposure an account may hold in that market group. Each Direct account is also capped at 40x its starting balance in total open exposure across all markets. Other markets keep their normal leverage. A $1K Direct account has its own limits; see "What is the Direct $1K account?"
+Direct accounts use the same leverage table as Elite accounts: Market Leverage Direct $2.5K Direct $5K Direct $10K Direct $25K NAS100 and SP500 40x $100,000 $200,000 $400,000 $1,000,000 BTC 10x $25,000 $50,000 $100,000 $250,000 Gold 20x $50,000 $100,000 $200,000 $500,000 Oil 10x $25,000 $50,000 $100,000 $250,000 Each amount is the most open exposure an account may hold in that market group. Each Direct account is also capped at 40x its starting balance in total open exposure across all markets. Other markets keep their normal leverage. A $1K Direct account has its own limits; see "What is the Direct $1K account?"
 How many Direct accounts can I hold?
-One at a time. A Direct account counts as open while it is waiting for verification or trading. Once it is breached, closed, or refunded, you can buy another. An unpaid Direct order also holds your slot until its payment expires. A $1K Direct account from a code or giveaway does not count toward this limit.
-Direct accounts are funded accounts, so they count toward the funded allocation limits: up to $100,000 per plan type and $300,000 in total. Checkout blocks a Direct purchase that would go over either limit.
+One at a time. A Direct account counts as open while it is waiting for verification or trading. Once it is breached, closed, or refunded, you can buy another. An unpaid Direct order also holds your slot until its payment expires. A $1K Direct account from a code or giveaway does not count toward this limit. Direct accounts are funded accounts, so they count toward the funded allocation limits: up to $100,000 per plan type and $300,000 in total. Checkout blocks a Direct purchase that would go over either limit.
 Can I use a discount code on a Direct account?
 Some codes give a Direct discount, but it is usually smaller than on other plans, and many codes give none. Winning-trade offers cannot be used on Direct. Checkout always shows the final price before you pay.
 How do Direct accounts compare to Elite accounts?
-Feature
-Direct
-Elite
-Evaluation
-None, funded at purchase
-1-Step, 10% profit target
-Max Loss Limit
-4% static
-5% static
-Daily Loss Limit
-None
-3% DLL or No DLL
-Profit Split
-95%
-80%, or 90% with the upgrade
-Payouts
-On demand from day one
-On demand once funded
-Sizes
-$2.5K, $5K, $10K, $25K
-$5K, $10K, $25K, $50K
-Leverage
-Elite table
-Elite table
+Feature Direct Elite Evaluation None, funded at purchase 1-Step, 10% profit target Max Loss Limit 4% static 5% static Daily Loss Limit None 3% DLL or No DLL Profit Split 95% 80%, or 90% with the upgrade Payouts On demand from day one On demand once funded Sizes $2.5K, $5K, $10K, $25K $5K, $10K, $25K, $50K Leverage Elite table Elite table
 Prohibited Trading Activity
 16 questions
 What trading behavior is prohibited?
-MyFundedPerps is designed to evaluate the trading ability and risk management of the individual who purchased and verified the account. Any activity intended to manipulate the evaluation, circumvent risk controls, exploit the platform, misrepresent the identity of the trader, or create risk materially different from ordinary discretionary trading is prohibited.
-Violations may result in trades being removed, profits being adjusted, payout requests being denied, accounts being breached or terminated, and, in serious or repeated cases, suspension or permanent restriction from MyFundedPerps.
+MyFundedPerps is designed to evaluate the trading ability and risk management of the individual who purchased and verified the account. Any activity intended to manipulate the evaluation, circumvent risk controls, exploit the platform, misrepresent the identity of the trader, or create risk materially different from ordinary discretionary trading is prohibited. Violations may result in trades being removed, profits being adjusted, payout requests being denied, accounts being breached or terminated, and, in serious or repeated cases, suspension or permanent restriction from MyFundedPerps.
 What happens if I break the rules?
 Prohibited activity can lead to disqualification, removal of affected simulated gains, suspension, or termination. Funding and payout reviews can require additional information. Check the relevant notice and contact support about the decision; the Terms of Use and Trading Disclaimer govern enforcement.
 Can I trade multiple accounts together or copy trades between accounts?
 The built-in Copy Trading settings let you create a lead-and-follower group from eligible active challenge accounts owned by your personal login. Followers undergo independent collateral and rule checks, so their fills and results can differ. Manual follower trading is locked while copying or stop cleanup is active. Account sharing and cross-account hedging remain prohibited.
 Is cross hedging allowed?
-No. Opening opposing or substantially offsetting positions across multiple accounts in order to reduce or eliminate economic risk is prohibited.
-This includes cross hedging:
-Between two or more MyFundedPerps accounts.
-Between Evaluation and Funded Accounts.
-Between accounts belonging to different individuals.
-Between household members, friends, partners, employees, or affiliated traders.
-Through coordinated long/short positions where one account is expected to win as another loses.
-Across different account sizes, challenge types, or models when the positions are intended to offset one another.
-Through economically equivalent or highly correlated instruments when used primarily to circumvent this rule.
-MyFundedPerps may evaluate the economic substance of the trades rather than only whether the exact same symbol was traded.
+No. Opening opposing or substantially offsetting positions across multiple accounts in order to reduce or eliminate economic risk is prohibited. This includes cross hedging: Between two or more MyFundedPerps accounts. Between Evaluation and Funded Accounts. Between accounts belonging to different individuals. Between household members, friends, partners, employees, or affiliated traders. Through coordinated long/short positions where one account is expected to win as another loses. Across different account sizes, challenge types, or models when the positions are intended to offset one another. Through economically equivalent or highly correlated instruments when used primarily to circumvent this rule. MyFundedPerps may evaluate the economic substance of the trades rather than only whether the exact same symbol was traded.
 Is high-frequency trading (HFT) allowed?
 No. High-frequency trading strategies designed to generate unusually large numbers of orders, trades, modifications, or cancellations over very short periods of time are prohibited. This includes strategies intended to exploit execution speed, infrastructure differences, matching-engine behavior, price-feed delays, or similar technological advantages rather than directional market risk.
 Is latency arbitrage allowed?
@@ -665,144 +241,19 @@ No. Using one or more accounts as intentionally disposable accounts to protect, 
 Are risk-free or near risk-free strategies allowed?
 Strategies structured primarily to manufacture a nearly guaranteed outcome across accounts, platforms, instruments, markets, promotions, or platform rules may be prohibited when they defeat the purpose of evaluating genuine trading performance.
 Can I take advantage of platform bugs or loopholes?
-No. Taking advantage of software bugs, calculation errors, pricing errors, race conditions, API vulnerabilities, configuration mistakes, unintended platform behavior, or obvious loopholes is prohibited.
-If a trader discovers a potential platform error, the trader should report it rather than attempt to profit from it.
+No. Taking advantage of software bugs, calculation errors, pricing errors, race conditions, API vulnerabilities, configuration mistakes, unintended platform behavior, or obvious loopholes is prohibited. If a trader discovers a potential platform error, the trader should report it rather than attempt to profit from it.
 Is automated trading allowed?
-Automated trading must use the documented MyFundedPerps API. You must not attempt to access or call the internal APIs used by the website, including endpoints exposed through browser developer tools or browser network requests.
-The use of automation does not exempt a trader from any trading rule. Any algorithm, bot, Expert Advisor, API strategy, script, trading agent, or other automated system that engages in prohibited activity remains prohibited.
-Automation may not be used for HFT, latency arbitrage, quote stuffing, platform exploitation, cross-account coordination, risk-limit circumvention, or any other prohibited strategy.
-MyFundedPerps may impose additional limitations on automated strategies where they create excessive infrastructure usage or materially different execution behavior from ordinary trading.
+Automated trading must use the documented MyFundedPerps API. You must not attempt to access or call the internal APIs used by the website, including endpoints exposed through browser developer tools or browser network requests. The use of automation does not exempt a trader from any trading rule. Any algorithm, bot, Expert Advisor, API strategy, script, trading agent, or other automated system that engages in prohibited activity remains prohibited. Automation may not be used for HFT, latency arbitrage, quote stuffing, platform exploitation, cross-account coordination, risk-limit circumvention, or any other prohibited strategy. MyFundedPerps may impose additional limitations on automated strategies where they create excessive infrastructure usage or materially different execution behavior from ordinary trading.
 Payments, Refunds, Crypto Payments, and Points
 10 questions
 What payment methods are accepted?
 Checkout supports card and cryptocurrency payment options when available. Complete payment through the secure provider interface and use only the methods shown for your order. Check the final total before submitting.
 Which countries are not supported for card payments?
-Card payments are unavailable when your billing country, the country on your account, or the country you are connecting from is one of the 111 listed below. This includes travelling: if you are in one of these countries when you check out, pay with crypto or wait until you are back. If you are eligible to use MyFundedPerps, please pay with cryptocurrency using the options shown at checkout.
-We’re working on supporting card payments in more countries soon. We’ll update this FAQ as support becomes available.
-Card-payment restrictions are separate from the platform’s country restrictions. If your country or region is restricted from using MyFundedPerps, you cannot purchase a challenge with either card or cryptocurrency. See “Restricted Countries and Regions” in this FAQ.
-A–G
-Afghanistan
-Albania
-Algeria
-Andorra
-Angola
-Armenia
-Azerbaijan
-Bahrain
-Bangladesh
-Belize
-Benin
-Botswana
-Brazil
-Brunei
-Bulgaria
-Burkina Faso
-Burundi
-Cabo Verde
-Cambodia
-Cameroon
-Central African Republic
-Chad
-China mainland
-Colombia
-Comoros
-Cuba
-Czechia (Czech Republic)
-Côte d'Ivoire (Ivory Coast)
-Democratic Republic of the Congo (DRC)
-Djibouti
-Ecuador
-Egypt
-El Salvador
-Equatorial Guinea
-Eritrea
-Eswatini
-Ethiopia
-Gabon
-Gambia
-Ghana
-Grenada
-Guatemala
-Guinea
-Guinea-Bissau
-Guyana
-H–N
-Haiti
-Honduras
-India
-Indonesia
-Iran
-Iraq
-Israel
-Jordan
-Kazakhstan
-Kenya
-Kiribati
-Kosovo
-Kuwait
-Kyrgyzstan
-Laos
-Lebanon
-Lesotho
-Liberia
-Libya
-Lithuania
-Madagascar
-Malawi
-Malaysia
-Malta
-Mauritania
-Mauritius
-Mayotte
-Mongolia
-Morocco
-Mozambique
-Myanmar (Burma)
-Namibia
-Niger
-Nigeria
-North Korea
-North Macedonia
-O–Z
-Oman
-Pakistan
-Philippines
-Republic of the Congo
-Réunion
-Romania
-Russia
-Rwanda
-São Tomé & Príncipe
-Saudi Arabia
-Senegal
-Seychelles
-Sierra Leone
-South Africa
-Syria
-Taiwan
-Tanzania
-Thailand
-Timor-Leste (East Timor)
-Togo
-Tunisia
-Turkmenistan
-Türkiye (Turkey)
-Uganda
-Ukraine
-Venezuela
-Vietnam
-Yemen
-Zambia
-Zimbabwe
-This list can change. Contact support before purchasing if you are unsure which payment methods are available for your billing or account country.
+Card payments are unavailable when your billing country, the country on your account, or the country you are connecting from is one of the 111 listed below. This includes travelling: if you are in one of these countries when you check out, pay with crypto or wait until you are back. If you are eligible to use MyFundedPerps, please pay with cryptocurrency using the options shown at checkout. We’re working on supporting card payments in more countries soon. We’ll update this FAQ as support becomes available. Card-payment restrictions are separate from the platform’s country restrictions. If your country or region is restricted from using MyFundedPerps, you cannot purchase a challenge with either card or cryptocurrency. See “Restricted Countries and Regions” in this FAQ. A–G Afghanistan Albania Algeria Andorra Angola Armenia Azerbaijan Bahrain Bangladesh Belize Benin Botswana Brazil Brunei Bulgaria Burkina Faso Burundi Cabo Verde Cambodia Cameroon Central African Republic Chad China mainland Colombia Comoros Cuba Czechia (Czech Republic) Côte d'Ivoire (Ivory Coast) Democratic Republic of the Congo (DRC) Djibouti Ecuador Egypt El Salvador Equatorial Guinea Eritrea Eswatini Ethiopia Gabon Gambia Ghana Grenada Guatemala Guinea Guinea-Bissau Guyana H–N Haiti Honduras India Indonesia Iran Iraq Israel Jordan Kazakhstan Kenya Kiribati Kosovo Kuwait Kyrgyzstan Laos Lebanon Lesotho Liberia Libya Lithuania Madagascar Malawi Malaysia Malta Mauritania Mauritius Mayotte Mongolia Morocco Mozambique Myanmar (Burma) Namibia Niger Nigeria North Korea North Macedonia O–Z Oman Pakistan Philippines Republic of the Congo Réunion Romania Russia Rwanda São Tomé & Príncipe Saudi Arabia Senegal Seychelles Sierra Leone South Africa Syria Taiwan Tanzania Thailand Timor-Leste (East Timor) Togo Tunisia Turkmenistan Türkiye (Turkey) Uganda Ukraine Venezuela Vietnam Yemen Zambia Zimbabwe This list can change. Contact support before purchasing if you are unsure which payment methods are available for your billing or account country.
 Can I pay with cryptocurrency?
 Yes, when the crypto option is available at checkout. Follow the provider's displayed payment, network, amount, and expiry instructions, and send the full amount shown. Wait for confirmed payment; a submitted payment does not by itself issue a challenge. A payment that is short of the order total by more than a small network-fee allowance does not issue a challenge; contact support with your order number. If you pay more than the total, the difference is added to your store credit.
 What is the refund policy?
-You may request a refund within 48 hours of purchase only if the challenge has had no trading activity, including placing trades, opening positions, or accessing market data, and the purchase meets the other Refund Policy conditions.
-The following purchases are non-refundable, whether or not the account has been traded: accounts purchased with cryptocurrency, including orders paid partly with crypto and partly with store credit; and accounts paid for entirely with your Store Credit balance, including balances from payouts.
-Eligible refunds are the amount paid minus a non-refundable $25 fee and are returned to the original payment method. If support issues a refund as store credit instead, the $25 fee is not deducted, and that credit expires 45 days after the refund. If you paid partly by card and partly with store credit, the card payment can still be refunded under the same rules, and the store credit you spent returns as store credit. Purchases already consumed, transferred, replaced, credited, or refunded are not eligible. The policy includes exceptions where required by applicable law.
-Contact support with your full name, account email, challenge or order number, and reason for the request. Submitting a request does not guarantee approval.
-Read the Refund Policy
+You may request a refund within 48 hours of purchase only if the challenge has had no trading activity, including placing trades, opening positions, or accessing market data, and the purchase meets the other Refund Policy conditions. The following purchases are non-refundable, whether or not the account has been traded: accounts purchased with cryptocurrency, including orders paid partly with crypto and partly with store credit; and accounts paid for entirely with your Store Credit balance, including balances from payouts. Eligible refunds are the amount paid minus a non-refundable $25 fee and are returned to the original payment method. If support issues a refund as store credit instead, the $25 fee is not deducted, and that credit expires 45 days after the refund. If you paid partly by card and partly with store credit, the card payment can still be refunded under the same rules, and the store credit you spent returns as store credit. Purchases already consumed, transferred, replaced, credited, or refunded are not eligible. The policy includes exceptions where required by applicable law. Contact support with your full name, account email, challenge or order number, and reason for the request. Submitting a request does not guarantee approval. Read the Refund Policy
 What happens if I open a chargeback or payment dispute?
 Contact support first if you think a charge is wrong or that you are owed a refund, and give us a reasonable chance to resolve it before you go to your card issuer or payment provider.
 If a dispute or chargeback is initiated on any purchase, MyFundedPerps may immediately close all accounts under your login, including funded accounts, and suspend your access. Simulated profits on closed accounts are forfeited.
@@ -811,20 +262,13 @@ Pending payout requests are rejected, store credit used on the disputed purchase
 When do I get access after paying?
 Your evaluation account is issued after successful payment verification. Find it in the dashboard account switcher and check Purchase History for the order status. If payment is pending or its status is unavailable, check the existing order before attempting another payment.
 Can I use a discount or referral code?
-PERPS is not applied automatically. To use PERPS or another eligible discount or affiliate code, enter it at checkout, select Add Code, and wait for the confirmed discount and updated total before paying. Only one code applies; discounts do not stack.
-Affiliate commission requires the affiliate’s code on the purchase. Opening an affiliate’s referral link (myfundedperpetuals.com/@CODE) fills in their code at checkout for you; if you remove or replace it, the purchase is not credited to them. Correct or remove a rejected code before payment.
-After your first purchase, discounts above 20% apply to up to 3 orders in any 90 days. This includes PERPS, other discount codes, and affiliate codes. Once you have used all 3, those codes give 20% off until the oldest of those orders is more than 90 days old. Codes that give 20% or less are not affected. Some special promotions, reward-case codes, comeback codes, and codes issued to you personally are exempt; checkout shows the rate that applies.
+PERPS is not applied automatically. To use PERPS or another eligible discount or affiliate code, enter it at checkout, select Add Code, and wait for the confirmed discount and updated total before paying. Only one code applies; discounts do not stack. Affiliate commission requires the affiliate’s code on the purchase. Opening an affiliate’s referral link (myfundedperpetuals.com/@CODE) fills in their code at checkout for you; if you remove or replace it, the purchase is not credited to them. Correct or remove a rejected code before payment. After your first purchase, discounts above 20% apply to up to 3 orders in any 90 days. This includes PERPS, other discount codes, and affiliate codes. Once you have used all 3, those codes give 20% off until the oldest of those orders is more than 90 days old. Codes that give 20% or less are not affected. Some special promotions, reward-case codes, comeback codes, and codes issued to you personally are exempt; checkout shows the rate that applies.
 Can I use someone else's credit or debit card?
-Payment methods must comply with MyFundedPerps' payment and verification requirements.
-You may not use stolen, unauthorized, fraudulently obtained, or improperly shared payment information.
-MyFundedPerps may request verification where the name of the cardholder or payment-account holder differs from the MyFundedPerps account holder.
-Payment methods may not be shared across accounts for the purpose of concealing common ownership, circumventing account restrictions, creating duplicate accounts, abusing promotions, or avoiding fraud controls.
+Payment methods must comply with MyFundedPerps' payment and verification requirements. You may not use stolen, unauthorized, fraudulently obtained, or improperly shared payment information. MyFundedPerps may request verification where the name of the cardholder or payment-account holder differs from the MyFundedPerps account holder. Payment methods may not be shared across accounts for the purpose of concealing common ownership, circumventing account restrictions, creating duplicate accounts, abusing promotions, or avoiding fraud controls.
 What is store credit?
-Store credit is a balance on your account that you can use to buy new accounts. It comes from funded payouts you convert to credit, affiliate payouts, reward cases and merch exchanges, Trade Cases, and refunds or adjustments issued as credit. At checkout, your available store credit is applied toward the purchase price by default. You can turn off Use Store Credit to save it for later, or use the slider to apply a smaller amount.
-Store Credit expires after 45 days.
+Store credit is a balance on your account that you can use to buy new accounts. It comes from funded payouts you convert to credit, affiliate payouts, reward cases and merch exchanges, Trade Cases, and refunds or adjustments issued as credit. At checkout, your available store credit is applied toward the purchase price by default. You can turn off Use Store Credit to save it for later, or use the slider to apply a smaller amount. Store Credit expires after 45 days.
 What are FP points?
-FP Points are rewards points that can be redeemed for cases on the rewards page. FP Points are earned from challenge purchases, affiliate revenue, your first account pass, case prizes, and by exchanging eligible rewards.
-FP Points expire after 90 days.
+FP Points are rewards points that can be redeemed for cases on the rewards page. FP Points are earned from challenge purchases, affiliate revenue, your first account pass, case prizes, and by exchanging eligible rewards. FP Points expire after 90 days.
 KYC and Account Verification
 6 questions
 When do I need to verify my identity?
@@ -836,205 +280,79 @@ The service collects account and contact information and the identity, billing, 
 Is there an age requirement?
 Yes. You must be at least 18, or older if your jurisdiction's legal age is higher. Identity verification confirms that you are at least 18; you are responsible for meeting any higher local age requirement.
 Are any countries restricted?
-MyFundedPerps is unavailable in Afghanistan, Belarus, Cambodia, the Central African Republic, Cuba, the Democratic Republic of the Congo, Guinea, Haiti, Iran, Iraq, Kenya, Libya, Mali, Myanmar, North Korea, Pakistan, the Philippines, Puerto Rico, the Republic of the Congo, Russia, Somalia, South Sudan, Sudan, Syria, Taiwan, Ukraine, Uzbekistan, Venezuela, Vietnam, the U.S. Virgin Islands, and Yemen. Users there cannot register, purchase accounts, trade, receive funding or request payouts.
-New registrations are closed in Morocco. Existing users whose profile already lists Morocco keep their access.
-New registrations are also closed in Algeria, Angola, Bulgaria, Cameroon, China, Ethiopia, Ghana, Gibraltar, Guyana, Hong Kong, Indonesia, Jordan, Kosovo, Liberia, Malaysia, Malta, Nigeria, North Macedonia, Qatar, Romania, Serbia, South Africa, Uganda, and Zimbabwe.
-Existing users may trade, complete identity verification, progress to funding, sign the funded trader agreement and request payouts. They may open cases and spend FP Points on cases. They may apply eligible discount or referral codes at checkout. Their own Store Credit must cover the full amount due for accounts, resets and loss-limit extensions. Card payments, cryptocurrency, vouchers, redemption codes, competition and giveaway entries, affiliate offers and other promotions are unavailable.
-Eligible cash payouts, including previously earned commissions and competition prizes, must go through Rise. No part may be taken as Store Credit. The only exceptions are $1K Direct, $1K Select and $2.5K Select accounts, which continue to pay exclusively in Store Credit.
-Use your actual country of residence. Concealing your location or using someone else's details to bypass restrictions can lead to account closure and loss of payout eligibility. Restrictions can change. See Section 21 of the Terms of Use.
+MyFundedPerps is unavailable in Afghanistan, Belarus, Cambodia, the Central African Republic, Cuba, the Democratic Republic of the Congo, Guinea, Haiti, Iran, Iraq, Kenya, Libya, Mali, Myanmar, North Korea, Pakistan, the Philippines, Puerto Rico, the Republic of the Congo, Russia, Somalia, South Sudan, Sudan, Syria, Taiwan, Ukraine, Uzbekistan, Venezuela, Vietnam, the U.S. Virgin Islands, and Yemen. Users there cannot register, purchase accounts, trade, receive funding or request payouts. New registrations are closed in Morocco. Existing users whose profile already lists Morocco keep their access. New registrations are also closed in Algeria, Angola, Bulgaria, Cameroon, China, Ethiopia, Ghana, Gibraltar, Guyana, Hong Kong, Indonesia, Jordan, Kosovo, Liberia, Malaysia, Malta, Nigeria, North Macedonia, Qatar, Romania, Serbia, South Africa, Uganda, and Zimbabwe. Existing users may trade, complete identity verification, progress to funding, sign the funded trader agreement and request payouts. They may open cases and spend FP Points on cases. They may apply eligible discount or referral codes at checkout. Their own Store Credit must cover the full amount due for accounts, resets and loss-limit extensions. Card payments, cryptocurrency, vouchers, redemption codes, competition and giveaway entries, affiliate offers and other promotions are unavailable. Eligible cash payouts, including previously earned commissions and competition prizes, must go through Rise. No part may be taken as Store Credit. The only exceptions are $1K Direct, $1K Select and $2.5K Select accounts, which continue to pay exclusively in Store Credit. Use your actual country of residence. Concealing your location or using someone else's details to bypass restrictions can lead to account closure and loss of payout eligibility. Restrictions can change. See Section 21 of the Terms of Use.
 Can I share my identity or verification information?
-No.
-Identity verification is personal to the account holder.
-You may not:
-Allow another person to use your identification documents.
-Use another person's identification documents.
-Complete KYC or identity verification on behalf of another trader.
-Allow another person to complete verification for you.
-Create an account using another person's identity.
-Falsify your age, residence, nationality, identity, or other account information.
-Submit altered, forged, borrowed, stolen, or misleading documents.
-Create duplicate identities or accounts intended to circumvent restrictions.
-Identity sharing or identity misrepresentation may result in permanent account restrictions.
+No. Identity verification is personal to the account holder. You may not: Allow another person to use your identification documents. Use another person's identification documents. Complete KYC or identity verification on behalf of another trader. Allow another person to complete verification for you. Create an account using another person's identity. Falsify your age, residence, nationality, identity, or other account information. Submit altered, forged, borrowed, stolen, or misleading documents. Create duplicate identities or accounts intended to circumvent restrictions. Identity sharing or identity misrepresentation may result in permanent account restrictions.
 Platform and Technical Questions
 5 questions
 Where does the market data come from?
-Each market shows its price source. NAS100 uses Composite, which combines order books from Hyperliquid, Binance and Bybit. SP500 uses Hyperliquid and forex uses Veranta. The previous Hyperliquid NAS100 and Ostium SP500 listings are reduce-only. You can reduce or close an existing position there.
-Execution, positions, and balances remain simulated. Your orders are not sent to these venues to open real positions.
-Browse markets and sources
+Each market shows its price source. NAS100 uses Composite, which combines order books from Hyperliquid, Binance and Bybit. SP500 uses Hyperliquid and forex uses Veranta. The previous Hyperliquid NAS100 and Ostium SP500 listings are reduce-only. You can reduce or close an existing position there. Execution, positions, and balances remain simulated. Your orders are not sent to these venues to open real positions. Browse markets and sources
 Do I need to install anything to trade?
 No. You can trade in a supported web browser. You can also use the app’s install instructions to add it to your device where supported; installation options depend on your browser and operating system.
 How do I contact support?
-Open Support and search the published FAQ under Before You Contact Us. If you still need help, choose Message Support. Choose View Conversations to return to your Intercom conversations, and sign in to associate the conversation with your account.
-Include your account ID, order or purchase reference, approximate time, and any error or support reference. Never share sign-in codes, authenticator codes, or passkey approvals.
-If chat cannot open, email support@myfundedperpetuals.com. Phone support is also available at +1 (302) 401-1179.
-Open Support
+Open Support and search the published FAQ under Before You Contact Us. If you still need help, choose Message Support. Choose View Conversations to return to your Intercom conversations, and sign in to associate the conversation with your account. Include your account ID, order or purchase reference, approximate time, and any error or support reference. Never share sign-in codes, authenticator codes, or passkey approvals. If chat cannot open, email support@myfundedperpetuals.com. Phone support is also available at +1 (302) 401-1179. Open Support
 Where can I read the legal documents?
-Read the Terms of Use, Privacy Policy, Trading Disclaimer, Refund Policy, and Affiliate Terms on the website. Review the applicable documents before purchasing or joining a program.
-Terms of Use
-Privacy Policy
-Trading Disclaimer
-Refund Policy
-Affiliate Terms
+Read the Terms of Use, Privacy Policy, Trading Disclaimer, Refund Policy, and Affiliate Terms on the website. Review the applicable documents before purchasing or joining a program. Terms of Use Privacy Policy Trading Disclaimer Refund Policy Affiliate Terms
 Restricted Countries and Regions
-MyFundedPerps is unavailable in Afghanistan, Belarus, Cambodia, the Central African Republic, Cuba, the Democratic Republic of the Congo, Guinea, Haiti, Iran, Iraq, Kenya, Libya, Mali, Myanmar, North Korea, Pakistan, the Philippines, Puerto Rico, the Republic of the Congo, Russia, Somalia, South Sudan, Sudan, Syria, Taiwan, Ukraine, Uzbekistan, Venezuela, Vietnam, the U.S. Virgin Islands, and Yemen. Users there cannot register, purchase accounts, trade, receive funding or request payouts.
-New registrations are closed in Morocco. Existing users whose profile already lists Morocco keep their access.
-New registrations are also closed in Algeria, Angola, Bulgaria, Cameroon, China, Ethiopia, Ghana, Gibraltar, Guyana, Hong Kong, Indonesia, Jordan, Kosovo, Liberia, Malaysia, Malta, Nigeria, North Macedonia, Qatar, Romania, Serbia, South Africa, Uganda, and Zimbabwe.
-Existing users may trade, complete identity verification, progress to funding, sign the funded trader agreement and request payouts. They may open cases and spend FP Points on cases. They may apply eligible discount or referral codes at checkout. Their own Store Credit must cover the full amount due for accounts, resets and loss-limit extensions. Card payments, cryptocurrency, vouchers, redemption codes, competition and giveaway entries, affiliate offers and other promotions are unavailable.
-Eligible cash payouts, including previously earned commissions and competition prizes, must go through Rise. No part may be taken as Store Credit. The only exceptions are $1K Direct, $1K Select and $2.5K Select accounts, which continue to pay exclusively in Store Credit.
-Use your actual country of residence. Concealing your location or using someone else's details to bypass restrictions can lead to account closure and loss of payout eligibility. Restrictions can change. See Section 21 of the Terms of Use.
+MyFundedPerps is unavailable in Afghanistan, Belarus, Cambodia, the Central African Republic, Cuba, the Democratic Republic of the Congo, Guinea, Haiti, Iran, Iraq, Kenya, Libya, Mali, Myanmar, North Korea, Pakistan, the Philippines, Puerto Rico, the Republic of the Congo, Russia, Somalia, South Sudan, Sudan, Syria, Taiwan, Ukraine, Uzbekistan, Venezuela, Vietnam, the U.S. Virgin Islands, and Yemen. Users there cannot register, purchase accounts, trade, receive funding or request payouts. New registrations are closed in Morocco. Existing users whose profile already lists Morocco keep their access. New registrations are also closed in Algeria, Angola, Bulgaria, Cameroon, China, Ethiopia, Ghana, Gibraltar, Guyana, Hong Kong, Indonesia, Jordan, Kosovo, Liberia, Malaysia, Malta, Nigeria, North Macedonia, Qatar, Romania, Serbia, South Africa, Uganda, and Zimbabwe. Existing users may trade, complete identity verification, progress to funding, sign the funded trader agreement and request payouts. They may open cases and spend FP Points on cases. They may apply eligible discount or referral codes at checkout. Their own Store Credit must cover the full amount due for accounts, resets and loss-limit extensions. Card payments, cryptocurrency, vouchers, redemption codes, competition and giveaway entries, affiliate offers and other promotions are unavailable. Eligible cash payouts, including previously earned commissions and competition prizes, must go through Rise. No part may be taken as Store Credit. The only exceptions are $1K Direct, $1K Select and $2.5K Select accounts, which continue to pay exclusively in Store Credit. Use your actual country of residence. Concealing your location or using someone else's details to bypass restrictions can lead to account closure and loss of payout eligibility. Restrictions can change. See Section 21 of the Terms of Use.
 Affiliates and Promotions
 3 questions
 How does the affiliate program work?
-Apply from the Affiliates page or join through a team invitation. Approved affiliates receive a code and dashboard for attributed challenge purchases, commission, reward tiers, and payout requests.
-The rate shown on Share & Earn applies to attributed purchases. Reward tiers do not change commission rates, although the team can assign an individual rate. Commission becomes available after the refund hold; refunded or invalid sales can reverse it.
-Affiliate payouts are separate from funded trader payouts. Check the affiliate Payouts tab for available commission and payout options: Store Credit payouts can be requested anytime with a $0.01 minimum and a 5% boost. Store-credit-only requests have no per-request or 24-hour cap and are usually paid right away, unless our checks flag a request for review by the team. Rise payouts have a $100 minimum and are paid on the 15th and the last business day of each month. You must complete identity verification before your first affiliate payout.
-Open Affiliates
+Apply from the Affiliates page or join through a team invitation. Approved affiliates receive a code and dashboard for attributed challenge purchases, commission, reward tiers, and payout requests. The rate shown on Share & Earn applies to attributed purchases. Reward tiers do not change commission rates, although the team can assign an individual rate. Commission becomes available after the refund hold; refunded or invalid sales can reverse it. Affiliate payouts are separate from funded trader payouts. Check the affiliate Payouts tab for available commission and payout options: Store Credit payouts can be requested anytime with a $0.01 minimum and a 5% boost. Store-credit-only requests have no per-request or 24-hour cap and are usually paid right away, unless our checks flag a request for review by the team. Rise payouts have a $100 minimum and are paid on the 15th and the last business day of each month. You must complete identity verification before your first affiliate payout. Open Affiliates
 How does referral attribution work?
-A purchase earns affiliate commission only when the affiliate’s code is on the purchase at checkout. Opening an affiliate’s referral link fills in their code at checkout automatically, so you don't need to type it; if you remove or replace the code, the purchase is not credited to them. Only one checkout code can apply.
-Referral-link attribution uses the most recent affiliate link within the window shown on Share & Earn. Partner links use a separate seven-day attribution window when attribution cookies are allowed; they do not apply a discount or change affiliate commission.
+A purchase earns affiliate commission only when the affiliate’s code is on the purchase at checkout. Opening an affiliate’s referral link fills in their code at checkout automatically, so you don't need to type it; if you remove or replace the code, the purchase is not credited to them. Only one checkout code can apply. Referral-link attribution uses the most recent affiliate link within the window shown on Share & Earn. Partner links use a separate seven-day attribution window when attribution cookies are allowed; they do not apply a discount or change affiliate commission.
 What promotion methods are not allowed for affiliates?
 Read the current Affiliate Terms before promoting the platform. Prohibited advertising, self-referrals, fraud, and other program violations can invalidate commission or end participation. Ask support if a proposed promotion is unclear under those terms.
 Free 1K and 2.5K Select Accounts
 3 questions
 What are the rules for the 1K and 2.5K Select accounts?
-Rule
-1K Select
-2.5K Select
-Starting balance
-$1,000
-$2,500
-Max drawdown
-3% (floor at $970, $30 of room)
-3% (floor at $2,425, $75 of room)
-Daily drawdown
-3%, measured on equity
-3%, measured on equity
-Profit target
-9% ($1,090)
-9% ($2,725)
-Minimum payout request
-$30 received ($33.34 of profit before the split)
-$50 received ($55.56 of profit before the split)
-Profit split
-90%
-90%
-Payout form
-Store credit only
-Store credit only
+Rule 1K Select 2.5K Select Starting balance $1,000 $2,500 Max drawdown 3% (floor at $970, $30 of room) 3% (floor at $2,425, $75 of room) Daily drawdown 3%, measured on equity 3%, measured on equity Profit target 9% ($1,090) 9% ($2,725) Minimum payout request $30 received ($33.34 of profit before the split) $50 received ($55.56 of profit before the split) Profit split 90% 90% Payout form Store credit only Store credit only
 How are payouts paid on the 1K and 2.5K Select accounts?
-All payouts on the 1K and 2.5K Select accounts are paid in store credit at a 90% profit split.
-The usual +5% store credit boost doesn't apply to these payouts, since they're store credit only and already come with a 90% split by default.
+All payouts on the 1K and 2.5K Select accounts are paid in store credit at a 90% profit split. The usual +5% store credit boost doesn't apply to these payouts, since they're store credit only and already come with a 90% split by default.
 Is news trading allowed on these accounts?
 There are no news trading restrictions during the evaluation stage. Once funded, these accounts follow the same funded news trading rule as our other funded accounts. For full details, see "Is news trading allowed on funded?" in the Funded Accounts section.
 Ascent Accounts
 9 questions
 How does Ascent work?
-Ascent is a five-level challenge on a simulated $5,000 account. Each level starts at $5,000 on the same account. You can earn one fixed payout per account. Trading profits count toward your target but are not paid out separately.
-Choose Ascent on the homepage and select View Rules to see the targets and payouts. Finish your active Ascent run before buying another Ascent. A gift code, giveaway or drop win starts a separate run even if you already have one open.
+Ascent is a five-level challenge on a simulated $5,000 account. Each level starts at $5,000 on the same account. You can earn one fixed payout per account. Trading profits count toward your target but are not paid out separately. Choose Ascent on the homepage and select View Rules to see the targets and payouts. Finish your active Ascent run before buying another Ascent. A gift code, giveaway or drop win starts a separate run even if you already have one open.
 What are the profit targets and payouts for each level?
-You keep 90% of the payout for the level you cash out on or win. Payouts do not add up across levels.
-Level
-Profit target
-Payout
-You keep
-$250
-None
-None
-$400
-$125
-$112.50
-$500
-$375
-$337.50
-$750
-$1,500
-$1,350
-$950
-$7,250
-$6,525
+You keep 90% of the payout for the level you cash out on or win. Payouts do not add up across levels. Level Profit target Payout You keep 1 $250 None None 2 $400 $125 $112.50 3 $500 $375 $337.50 4 $750 $1,500 $1,350 5 $950 $7,250 $6,525
 What are the loss limit and deadline?
 Each level has a $250 static loss limit. If your equity reaches $4,750, the challenge ends and you lose any payout you chose to risk. There is no daily loss limit or consistency rule. You have 30 days from the start of each level to reach its target. If time runs out, you fail the level.
 How do I unlock Level 2?
 After passing Level 1, select Verify Identity on Overview or Trade to complete verification with Sumsub. If you’re already verified, you advance automatically. The 30-day clock for Level 2 starts when it opens.
 What happens if I cash out or climb?
-After passing Level 2, 3 or 4, you have 24 hours to choose. Cash Out locks in your payout and ends the challenge. If you do nothing, your payout is automatically cashed out after 24 hours.
-Climb resets your balance to $5,000 and puts your payout at risk. Pass the next level to replace it with a larger payout. Fail and you lose it. Passing Level 5 secures the top payout automatically.
+After passing Level 2, 3 or 4, you have 24 hours to choose. Cash Out locks in your payout and ends the challenge. If you do nothing, your payout is automatically cashed out after 24 hours. Climb resets your balance to $5,000 and puts your payout at risk. Pass the next level to replace it with a larger payout. Fail and you lose it. Passing Level 5 secures the top payout automatically.
 How do I claim my payout?
 After cashing out or passing Level 5, open Payouts and select Request Payout. Choose Rise, store credit or a mix where available. We usually review and send payouts within three business days.
 How much does Ascent cost?
 The list price is $25. Eligible discount codes such as PERPS lower the price at checkout.
 What is Ascent Jr. and how do I get one?
-Ascent Jr. is a three-stage challenge on a simulated $1,000 account. It is not for sale. You can get one from a redemption code, giveaway or drop.
-Each stage starts at $1,000 on the same account. You can earn one fixed payout per account and keep 100% of it. Trading profits count toward your target but are not paid out separately. Each gift code, giveaway or drop win starts its own run, even if you already have one open.
+Ascent Jr. is a three-stage challenge on a simulated $1,000 account. It is not for sale. You can get one from a redemption code, giveaway or drop. Each stage starts at $1,000 on the same account. You can earn one fixed payout per account and keep 100% of it. Trading profits count toward your target but are not paid out separately. Each gift code, giveaway or drop win starts its own run, even if you already have one open.
 What are the Ascent Jr. rules and payouts?
-Stage
-Profit target
-Payout you keep
-$100
-None
-$100
-$100
-$100
-$350
-Each stage has a $40 static loss limit. If your equity reaches $960, the challenge ends and you lose any payout you chose to risk. There is no daily loss limit or consistency rule. You have 30 days from the start of each stage to reach its target.
-Passing Stage 1 moves you straight to Stage 2. After passing Stage 2, you have 24 hours to cash out $100 or risk it for the $350 payout at Stage 3. If you do nothing, your $100 is automatically cashed out. Complete identity verification before requesting your payout in Payouts.
+Stage Profit target Payout you keep 1 $100 None 2 $100 $100 3 $100 $350 Each stage has a $40 static loss limit. If your equity reaches $960, the challenge ends and you lose any payout you chose to risk. There is no daily loss limit or consistency rule. You have 30 days from the start of each stage to reach its target. Passing Stage 1 moves you straight to Stage 2. After passing Stage 2, you have 24 hours to cash out $100 or risk it for the $350 payout at Stage 3. If you do nothing, your $100 is automatically cashed out. Complete identity verification before requesting your payout in Payouts.
+Expedition Accounts
+5 questions
+What is Expedition and how do I get one?
+Expedition is a four-level challenge on a simulated $10,000 account. Level 1 is the same for everyone. Before each later level you choose how hard it is, and harder levels raise your payout more. You can earn one fixed payout per account. Trading profits count toward your target but are not paid out separately. You can buy Expedition on the homepage at a $62.50 list price, or win one from a Silver or Expedition Case. Finish your active run before buying another. An account you win starts its own run at Level 1, even if you already have one open. There are no resets, retries, upgrades or add-ons. The $5,000 account given out in giveaways has its own rules. See Expedition Test Accounts below.
+What are the Expedition targets and payouts?
+Level 1 has a $600 profit target and pays nothing. For Levels 2, 3 and 4 you pick Low, Medium or High Risk. Each one lists its profit target and what passing it does to your payout. Level Low Risk Medium Risk High Risk 2 $500, x2 $1,000, x3 $1,500, x4 3 $500, x2 $1,000, x3 $1,500, x4 4 $500, x2 $1,100, x3.2 $2,000, x5 Your payout is $125 multiplied by the multiplier of every level you have passed, and you keep 90%. For example, passing Level 2 on Low Risk pays $250 and you keep $225. High Risk at every level pays the $10,000 maximum and you keep $9,000.
+Which Expedition risk levels can I pick?
+All three are open for Level 2. From Level 3 you can pick the risk you just passed or one next to it. After Low you can pick Low or Medium, and after High you can pick Medium or High.
+What are the Expedition loss limit and deadline?
+Every level starts at $10,000 with a $500 static loss limit. If your equity reaches $9,500, the challenge ends and you lose any payout you chose to risk. There is no daily loss limit or consistency rule. You have 30 days from the start of each level to reach its target. If time runs out, you fail the level.
+What happens after I pass an Expedition level?
+After Level 1, verify your identity with Sumsub. You then have 24 hours to pick the risk for Level 2. If you do nothing, Level 2 opens on Low Risk. After Level 2 or 3, you have 24 hours to choose. Cash Out locks in your payout and ends the challenge. Climb puts that payout at risk and starts the next level. Pass to replace it with a larger payout, or fail and lose it. If you do nothing, your payout is automatically cashed out. Passing Level 4 secures your payout automatically. To claim a payout, open Payouts and select Request Payout. Choose Rise, store credit or a mix where available. A payout that was cashed out automatically waits there until you request it. We usually review and send payouts within three business days.
 Expedition Test Accounts
 9 questions
 What is Expedition Test and how do I get one?
-Expedition Test is a five-level challenge on a simulated $5,000 account where you choose how hard each level is from Level 2. It is only available through giveaways and is not for sale.
-Each level starts at $5,000 on the same account. You can earn one fixed payout per account. Trading profits count toward your target but are not paid out separately. Each giveaway win starts its own run, even if you already have one open.
+Expedition Test is a five-level challenge on a simulated $5,000 account where you choose how hard each level is from Level 2. It is only available through giveaways and is not for sale. Each level starts at $5,000 on the same account. You can earn one fixed payout per account. Trading profits count toward your target but are not paid out separately. Each giveaway win starts its own run, even if you already have one open.
 What are the Expedition Test profit targets for each tier?
-Level 1 is always Steady. Harder tiers have higher targets and larger payouts.
-Level
-Steady
-Poised
-Bold
-Fearless
-$250
-Not available
-Not available
-Not available
-$250
-$350
-$500
-$750
-$300
-$400
-$600
-$900
-$250
-$500
-$750
-$1,000
-$400
-$600
-$1,000
-$1,500
+Level 1 is always Steady. Harder tiers have higher targets and larger payouts. Level Steady Poised Bold Fearless 1 $250 Not available Not available Not available 2 $250 $350 $500 $750 3 $300 $400 $600 $900 4 $250 $500 $750 $1,000 5 $400 $600 $1,000 $1,500
 How do I choose an Expedition Test tier?
 You can choose any tier for Level 2. From Level 3, you can stay on the same tier or move one step up or down. For example, from Steady you can choose Steady or Poised, but not Bold.
 What are the Expedition Test payouts?
-Your payout depends on the tiers you pass. You keep 90% of the payout for the level you cash out on or win. Payouts do not add up across levels, and Level 1 has no payout. This table shows the payout before the split if you stay on one tier from Level 2.
-Level
-Steady
-Poised
-Bold
-Fearless
-$49
-$59
-$74
-$98
-$108
-$153
-$250
-$450
-$216
-$460
-$1,000
-$2,250
-$560
-$1,550
-$5,000
-Closed
+Your payout depends on the tiers you pass. You keep 90% of the payout for the level you cash out on or win. Payouts do not add up across levels, and Level 1 has no payout. This table shows the payout before the split if you stay on one tier from Level 2. Level Steady Poised Bold Fearless 2 $49 $59 $74 $98 3 $108 $153 $250 $450 4 $216 $460 $1,000 $2,250 5 $560 $1,550 $5,000 Closed
 What are the Expedition Test loss limit and deadline?
 Each level has a $250 static loss limit. If your equity reaches $4,750, the challenge ends and you lose any payout you chose to risk. There is no daily loss limit or consistency rule. You have 30 days from the start of each level to reach its target. If time runs out, you fail the level.
 Why is an Expedition Test tier closed?
@@ -1042,8 +360,7 @@ A tier closes if it is more than one step from your last one, or if it would tak
 How do I unlock Level 2 on Expedition Test?
 After passing Level 1, verify your identity with Sumsub. You then have 24 hours to choose your Level 2 tier. If you don't choose, Level 2 opens on Steady. The 30-day clock starts when the level opens.
 What happens if I cash out or climb on Expedition Test?
-After passing Level 2, 3 or 4, you have 24 hours to choose. Cash Out locks in your payout and ends the challenge. If you do nothing, your payout is automatically cashed out.
-To climb, choose your next tier. Your balance resets to $5,000 and your payout is at risk. Pass to replace it with a larger payout. Fail and you lose it. Passing Level 5 secures your final payout automatically.
+After passing Level 2, 3 or 4, you have 24 hours to choose. Cash Out locks in your payout and ends the challenge. If you do nothing, your payout is automatically cashed out. To climb, choose your next tier. Your balance resets to $5,000 and your payout is at risk. Pass to replace it with a larger payout. Fail and you lose it. Passing Level 5 secures your final payout automatically.
 How do I claim my Expedition Test payout?
 After cashing out or passing Level 5, open Payouts and select Request Payout. You need to request it yourself, even if it was cashed out automatically. Choose Rise, store credit or a mix where available. We usually review and send payouts within three business days.
 Still have questions?

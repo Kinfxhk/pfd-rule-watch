@@ -1,4 +1,4 @@
-You can have any number of Evaluation Accounts of any combination. Funded accounts can only be 3 at any time (Sim Funded, Instant Sim Funded or Direct to Funded Accounts). Traders in the same household must be in control of their own accounts, and must be trading on different machines.
+You can have any number of Evaluation Accounts of any combination. Funded accounts can only be 3 at any time (Sim Funded, Instant Sim Funded or Direct 2 Funded Accounts). Traders in the same household must be in control of their own accounts, and must be trading on different machines.
 Account Size
 Max Accounts
 Trade Copier Allowed
