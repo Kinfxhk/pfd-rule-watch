@@ -25,6 +25,9 @@ Each account shows as its own row in the **Requests** tab with the status Proces
 {% step %}
 #### Funds arrive in your Payout Balance
 Payout requests are usually paid within 24 hours. When a request is paid, its status changes to Paid and the amount moves to your **Payout Balance**.
+{% hint style="info" %}
+**Part of your payout may be on hold.** Until your tax profile is approved, 30% of each new payout goes on hold. See [Payouts on hold](https://docs.vestmarkets.com/vest-capital/tax-profile#payouts-on-hold).
+{% endhint %}
 {% endstep %}
 {% endstepper %}
 ***

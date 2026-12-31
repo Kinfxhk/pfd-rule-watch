@@ -1,4 +1,5 @@
 You can have any number of Evaluation Accounts of any combination. Funded accounts can only be 3 at any time (Sim Funded, Instant Sim Funded or Direct 2 Funded Accounts). Traders in the same household must be in control of their own accounts, and must be trading on different machines.
+(Up to 5 for Launch and Propel DLL Accounts; Instant Sim Funded and Direct 2 Funded accounts stay at 3 total)
 Account Size
 Max Accounts
 Trade Copier Allowed
@@ -42,6 +43,7 @@ Direct 2 Funded
 Yes
 Sim Funded Accounts
 3 *
+(Up to 5 for Launch and Propel DLL Accounts)
 Yes
 Live Brokerage Accounts
 2 *

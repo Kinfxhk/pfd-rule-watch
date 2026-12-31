@@ -2,22 +2,22 @@
   "schema_version": 1,
   "repo": "Kinfxhk/pfd-rule-watch",
   "repo_url": "https://github.com/Kinfxhk/pfd-rule-watch",
-  "generated_at": "2026-12-30T11:15:37+08:00",
-  "generated_display": "2026-12-30 11:15 HKT",
-  "generated_date": "2026-12-30",
+  "generated_at": "2026-12-31T11:25:15+08:00",
+  "generated_display": "2026-12-31 11:25 HKT",
+  "generated_date": "2026-12-31",
   "schedule_zh": "每日香港時間 07:00 由 GitHub Actions 雲端自動巡檢（零本機依賴）",
   "stats": {
     "total_pages": 56,
-    "ok_pages": 49,
-    "blocked_pages": 7,
+    "ok_pages": 43,
+    "blocked_pages": 13,
     "error_pages": 0,
     "firms_count": 15,
-    "total_events": 2,
-    "events_today": 2,
-    "events_7d": 2,
-    "events_30d": 2,
-    "high_7d": 1,
-    "new_baselines": 6
+    "total_events": 6,
+    "events_today": 4,
+    "events_7d": 6,
+    "events_30d": 6,
+    "high_7d": 4,
+    "new_baselines": 0
   },
   "firms": {
     "tradeify": {
@@ -25,8 +25,8 @@
       "name": "Tradeify",
       "priority": 1,
       "pages_count": 8,
-      "ok_count": 7,
-      "blocked_count": 1,
+      "ok_count": 1,
+      "blocked_count": 7,
       "events_30d": 0,
       "last_changed_date": null
     },
@@ -77,8 +77,8 @@
       "pages_count": 5,
       "ok_count": 5,
       "blocked_count": 0,
-      "events_30d": 0,
-      "last_changed_date": null
+      "events_30d": 1,
+      "last_changed_date": "2026-12-31"
     },
     "ftmo-futures": {
       "slug": "ftmo-futures",
@@ -127,8 +127,8 @@
       "pages_count": 2,
       "ok_count": 2,
       "blocked_count": 0,
-      "events_30d": 1,
-      "last_changed_date": "2026-12-30"
+      "events_30d": 3,
+      "last_changed_date": "2026-12-31"
     },
     "fundednext-futures": {
       "slug": "fundednext-futures",
@@ -147,8 +147,8 @@
       "pages_count": 2,
       "ok_count": 2,
       "blocked_count": 0,
-      "events_30d": 1,
-      "last_changed_date": "2026-12-30"
+      "events_30d": 2,
+      "last_changed_date": "2026-12-31"
     },
     "earn2trade": {
       "slug": "earn2trade",
@@ -172,6 +172,306 @@
     }
   },
   "events": [
+    {
+      "id": "2026-12-31-vest_claiming_profit-59da9b41",
+      "detected_at": "2026-12-31T11:25:15+08:00",
+      "detected_display": "2026-12-31 11:25 HKT",
+      "date": "2026-12-31",
+      "key": "vest_claiming_profit",
+      "firm": "vest",
+      "firm_name": "Vest",
+      "category": "payout",
+      "category_zh": "出金規則／分潤政策",
+      "label": "Claiming Profit (Payouts)",
+      "url": "https://docs.vestmarkets.com/vest-capital/claiming-profit",
+      "severity": "high",
+      "severity_zh": "重大條款",
+      "topics_zh": [
+        "出金規則"
+      ],
+      "added_lines": 3,
+      "removed_lines": 0,
+      "summary_zh": "系統偵測到 Vest《Claiming Profit (Payouts)》官方原文有修訂（新增 3 行／刪除 0 行），涉及範疇：出金規則。請展開下方紅綠原文對照核實細節。",
+      "summary_source": "auto_rules",
+      "hunks": [
+        {
+          "context_before": [
+            "Payout requests are usually paid within 24 hours. When a request is paid, its status changes to Paid and the amount moves to your **Payout Balance**."
+          ],
+          "removed": [],
+          "added": [
+            "{% hint style=\"info\" %}",
+            "**Part of your payout may be on hold.** Until your tax profile is approved, 30% of each new payout goes on hold. See [Payouts on hold](https://docs.vestmarkets.com/vest-capital/tax-profile#payouts-on-hold).",
+            "{% endhint %}"
+          ],
+          "context_after": [
+            "{% endstep %}"
+          ],
+          "truncated": false
+        }
+      ],
+      "prev_sha256_short": "e3cab3d4bcbb",
+      "new_sha256_short": "59da9b41a2c3",
+      "history_url": "https://github.com/Kinfxhk/pfd-rule-watch/commits/main/snapshots/vest_claiming_profit.txt",
+      "snapshot_url": "https://github.com/Kinfxhk/pfd-rule-watch/blob/main/snapshots/vest_claiming_profit.txt"
+    },
+    {
+      "id": "2026-12-31-mfp_terms-1452bcfb",
+      "detected_at": "2026-12-31T11:25:15+08:00",
+      "detected_display": "2026-12-31 11:25 HKT",
+      "date": "2026-12-31",
+      "key": "mfp_terms",
+      "firm": "myfundedperps",
+      "firm_name": "MyFundedPerps",
+      "category": "terms",
+      "category_zh": "服務條款／法律協議",
+      "label": "Terms of Service",
+      "url": "https://myfundedperpetuals.com/terms",
+      "severity": "high",
+      "severity_zh": "重大條款",
+      "topics_zh": [
+        "出金規則",
+        "獲利／出金上限",
+        "KYC／合規"
+      ],
+      "added_lines": 1,
+      "removed_lines": 1,
+      "summary_zh": "系統偵測到 MyFundedPerps《Terms of Service》官方原文有修訂（新增 1 行／刪除 1 行），涉及範疇：出金規則、獲利／出金上限、KYC／合規。請展開下方紅綠原文對照核實細節。",
+      "summary_source": "auto_rules",
+      "hunks": [
+        {
+          "context_before": [
+            "12. Profit Split and Payouts"
+          ],
+          "removed": [
+            "Funded traders are entitled to receive up to 90% of simulated net profits recorded on their Funded Account according to the funded-account terms issued for that Challenge. A Funded Account balance is a simulated figure and is not money held for you. Nothing is owed until a payout request has been reviewed and approved. Payout requests are subject to the eligibility requirements and minimum withdrawal threshold applicable to the Funded Account. Each Funded Account may submit one payout request per Eastern calendar day, with the allowance resetting at midnight New York time (America/New_York), e"
+          ],
+          "added": [
+            "Funded traders are entitled to receive up to 90% of simulated net profits recorded on their Funded Account according to the funded-account terms issued for that Challenge. A Funded Account balance is a simulated figure and is not money held for you. Nothing is owed until a payout request has been reviewed and approved. Payout requests are subject to the eligibility requirements and minimum withdrawal threshold applicable to the Funded Account. Each Funded Account may submit one payout request per Eastern calendar day, with the allowance resetting at midnight New York time (America/New_York), e"
+          ],
+          "context_after": [
+            "13. Risk Disclosure"
+          ],
+          "truncated": false
+        }
+      ],
+      "prev_sha256_short": "dea40e4a54bd",
+      "new_sha256_short": "1452bcfb2569",
+      "history_url": "https://github.com/Kinfxhk/pfd-rule-watch/commits/main/snapshots/mfp_terms.txt",
+      "snapshot_url": "https://github.com/Kinfxhk/pfd-rule-watch/blob/main/snapshots/mfp_terms.txt"
+    },
+    {
+      "id": "2026-12-31-mfp_faq-3dbc4edc",
+      "detected_at": "2026-12-31T11:25:15+08:00",
+      "detected_display": "2026-12-31 11:25 HKT",
+      "date": "2026-12-31",
+      "key": "mfp_faq",
+      "firm": "myfundedperps",
+      "firm_name": "MyFundedPerps",
+      "category": "faq",
+      "category_zh": "官方 FAQ／細則",
+      "label": "Official FAQ",
+      "url": "https://myfundedperpetuals.com/faq",
+      "severity": "high",
+      "severity_zh": "重大條款",
+      "topics_zh": [
+        "出金規則",
+        "獲利／出金上限",
+        "回撤／風控",
+        "KYC／合規",
+        "收費／重置"
+      ],
+      "added_lines": 20,
+      "removed_lines": 12,
+      "summary_zh": "系統偵測到 MyFundedPerps《Official FAQ》官方原文有修訂（新增 20 行／刪除 12 行），涉及範疇：出金規則、獲利／出金上限、回撤／風控、KYC／合規。請展開下方紅綠原文對照核實細節。",
+      "summary_source": "auto_rules",
+      "hunks": [
+        {
+          "context_before": [
+            "Challenge."
+          ],
+          "removed": [
+            "159 answers across 19 categories. Not here? Ask on Discord."
+          ],
+          "added": [
+            "163 answers across 19 categories. Not here? Ask on Discord."
+          ],
+          "context_after": [
+            "Docs & API"
+          ],
+          "truncated": false
+        },
+        {
+          "context_before": [
+            "How do the plans' trading rules compare?"
+          ],
+          "removed": [
+            "Select has a 9% profit target, a 3% static maximum drawdown, and a 3% daily loss limit. Funded Select accounts can request one payout per New York calendar day. Elite has a 10% profit target, a 5% static maximum drawdown, and a choice of a 3% daily loss limit or no daily loss limit. Funded Elite accounts can request payouts anytime, with no daily limit. Select and Elite have no consistency rule, no minimum trading-day requirement, and no evaluation time limit. Their standard funded profit split is 80% to you, with an optional 90/10 upgrade at checkout. Direct has no evaluation and no profit ta"
+          ],
+          "added": [
+            "Select has a 9% profit target, a 3% static maximum drawdown, and a 3% daily loss limit. Funded Select accounts can request payouts anytime, with no daily limit. Elite has a 10% profit target, a 5% static maximum drawdown, and a choice of a 3% daily loss limit or no daily loss limit. Funded Elite accounts can request payouts anytime, with no daily limit. Select and Elite have no consistency rule, no minimum trading-day requirement, and no evaluation time limit. Their standard funded profit split is 80% to you, with an optional 90/10 upgrade at checkout. Direct has no evaluation and no profit ta"
+          ],
+          "context_after": [
+            "Is there a time limit to finish the evaluation?"
+          ],
+          "truncated": false
+        },
+        {
+          "context_before": [
+            "What is the Reduced Fee add-on?"
+          ],
+          "removed": [
+            "The Reduced Fee add-on lowers the crypto commission from 0.03% to 0.01% and halves every other commission and every swap fee for the account's life, including after funding. It's available at checkout on Select and Elite (both the 3% DLL and No DLL options) for 10% of the challenge fee after any discount code (not counting the 90/10 upgrade), with a $10 minimum. Direct accounts are not eligible. Prime and Signature accounts you already hold that were bought with the add-on keep it.",
+            "17 questions"
+          ],
+          "added": [
+            "The Reduced Fee add-on lowers the crypto commission from 0.03% to 0.01% and halves every other commission and every swap fee for the account's life, including after funding. It's available at checkout on Select and Elite (both the 3% DLL and No DLL options) for 10% of the challenge fee after any discount code (not counting the 90/10 upgrade), with a $10 minimum. Direct accounts are not eligible. Prime and Signature accounts you already hold that were bought with the add-on keep it. It cannot be combined with the 25x Index Leverage add-on. See \"What is the 25x Index Leverage add-on?\"",
+            "What is the 25x Index Leverage add-on?",
+            "The 25x Index Leverage add-on raises the maximum leverage on NAS100 and SP500 to 25x for the account's life, including after funding. It's available at checkout on Select for 20% of the challenge fee after any discount code (not counting the 90/10 upgrade). It cannot be combined with the Reduced Fee add-on, and it cannot be added to an account you already have. Every other market keeps its normal leverage. Exposure caps and loss limits do not change, so on larger accounts a market's exposure cap can limit your position before it reaches 25x your balance. Elite and Direct accounts already trade",
+            "19 questions"
+          ],
+          "context_after": [
+            "Trading Rules",
+            "What markets can I trade?"
+          ],
+          "truncated": false
+        },
+        {
+          "context_before": [
+            "What leverage and position limits apply?"
+          ],
+          "removed": [
+            "The order ticket shows the leverage available for the selected market. Market caps, personal leverage settings, account limits, available collateral, and existing exposure can further restrict an order. Review a rejection’s explanation before changing or resubmitting it."
+          ],
+          "added": [
+            "The order ticket shows the leverage available for the selected market. Market caps, personal leverage settings, account limits, available collateral, and existing exposure can further restrict an order. Review a rejection’s explanation before changing or resubmitting it. Select accounts bought with the 25x Index Leverage add-on can trade NAS100 and SP500 at up to 25x. See \"What is the 25x Index Leverage add-on?\""
+          ],
+          "context_after": [
+            "What trading fees do I pay?"
+          ],
+          "truncated": false
+        },
+        {
+          "context_before": [
+            "Yes. Each account can hold up to 15 open positions and 20 resting orders at once (Take Profit and Stop Loss orders included), and each order must be worth at least $10. Orders on one account must be at least half a second apart, with up to "
+          ],
+          "removed": [],
+          "added": [
+            "Can my Stop Loss fill at a different price than I set?",
+            "Yes. When the market reaches your Stop Loss, your position closes at the price available at or just after that moment. In a fast market, with a wide spread, or after a price gap, that can be worse than the price you set. It can also be better. A stop-loss order does not guarantee your fill price, and it does not guarantee that your account stays within its loss limits. A Stop Loss set to Limit fills only at its limit price or better, so it may not fill at all. Order history shows the difference between your trigger price and your fill as \"Slippage vs trigger\". For the full explanation, see \"Ho",
+            "Why was my Stop Loss or Take Profit refused?",
+            "The usual reason is that it was on the wrong side of the current price. If you are long, your Stop Loss must be below the current price and your Take Profit above it. If you are short, it is the other way round. A level exactly at the current price is also refused. The current price here is the middle of the best bid and ask, which can differ slightly from the last trade on the chart. If the price has already passed the level you entered, the order is refused and not filled. If it was a new stop-loss order, your position stays open without that stop. If you were moving an existing Stop Loss or"
+          ],
+          "context_after": [
+            "Is there a daily profit limit?"
+          ],
+          "truncated": false
+        },
+        {
+          "context_before": [
+            "Yes, on Select, on Prime and Signature accounts you already hold, and on Elite accounts bought with the 3% DLL option, which have a 3% daily loss limit. Elite accounts bought with the No DLL option and Direct accounts have no daily loss lim"
+          ],
+          "removed": [],
+          "added": [
+            "Does briefly touching my loss limit fail the account?",
+            "Yes. This covers the maximum loss limit on every plan, and the daily loss limit if your account has one. Your equity, including open positions, is checked on every price update, not only when a trade closes. If it reaches your loss floor even for a moment, the account fails, even if the price comes straight back. The maximum loss floor works slightly differently on Direct accounts, and on Select, Prime, and Signature funded accounts once the first withdrawal has locked the floor. There, equity exactly at the floor is allowed, and falling below it, even for a moment, fails the account. The dail"
+          ],
+          "context_after": [
+            "What happens if I breach a rule?"
+          ],
+          "truncated": false
+        },
+        {
+          "context_before": [
+            "How often can I request a payout?"
+          ],
+          "removed": [
+            "Each eligible Select, Prime, and Signature funded account can submit one payout request per New York calendar day. The allowance resets at midnight America/New_York, including daylight saving time. It is not a rolling 24-hour wait. Separate funded accounts each have their own allowance. Elite and Direct are different: they have no daily request limit and can request payouts anytime, so there's no daily allowance to use up or wait for. See \"When can I request an Elite payout?\" under Elite Accounts. A pending request must finish and all eligibility gates must be clear before another request can "
+          ],
+          "added": [
+            "Each eligible Prime and Signature funded account can submit one payout request per New York calendar day. The allowance resets at midnight America/New_York, including daylight saving time. It is not a rolling 24-hour wait. Separate funded accounts each have their own allowance. Select, Elite, and Direct are different: they have no daily request limit and can request payouts anytime, so there's no daily allowance to use up or wait for. See \"When can I request an Elite payout?\" under Elite Accounts. A pending request must finish and all eligibility gates must be clear before another request can "
+          ],
+          "context_after": [
+            "Is there a minimum payout?"
+          ],
+          "truncated": false
+        },
+        {
+          "context_before": [
+            "Is there a lifetime payout limit?"
+          ],
+          "removed": [
+            "No. There is no limit on your combined lifetime payouts. Reaching a payout total does not stop you from purchasing new accounts or taking payouts from funded accounts you hold. A $25,000 daily profit limit applies across all of your accounts combined; see \"Is there a daily profit limit?\" Each account's minimum payout still applies to every request. Select, Prime, and Signature remain limited to one request per New York calendar day; Elite and Direct accounts can request anytime."
+          ],
+          "added": [
+            "No. There is no limit on your combined lifetime payouts. Reaching a payout total does not stop you from purchasing new accounts or taking payouts from funded accounts you hold. A $25,000 daily profit limit applies across all of your accounts combined; see \"Is there a daily profit limit?\" Each account's minimum payout still applies to every request. Prime and Signature remain limited to one request per New York calendar day; Select, Elite, and Direct accounts can request anytime."
+          ],
+          "context_after": [
+            "How are payouts paid, and how long do they take?"
+          ],
+          "truncated": false
+        }
+      ],
+      "prev_sha256_short": "a209f0ed1d76",
+      "new_sha256_short": "3dbc4edcc6cb",
+      "history_url": "https://github.com/Kinfxhk/pfd-rule-watch/commits/main/snapshots/mfp_faq.txt",
+      "snapshot_url": "https://github.com/Kinfxhk/pfd-rule-watch/blob/main/snapshots/mfp_faq.txt"
+    },
+    {
+      "id": "2026-12-31-blusky_copy-f6308a8a",
+      "detected_at": "2026-12-31T11:25:15+08:00",
+      "detected_display": "2026-12-31 11:25 HKT",
+      "date": "2026-12-31",
+      "key": "blusky_copy",
+      "firm": "blusky-trading",
+      "firm_name": "BluSky Trading",
+      "category": "prohibited",
+      "category_zh": "禁止行為／風控紅線",
+      "label": "Multiple Accounts & Copy Trading",
+      "url": "https://help.blusky.pro/en/articles/12433943-multiple-accounts-copy-trading",
+      "severity": "medium",
+      "severity_zh": "規則修訂",
+      "topics_zh": [
+        "回撤／風控",
+        "實盤轉移"
+      ],
+      "added_lines": 2,
+      "removed_lines": 0,
+      "summary_zh": "系統偵測到 BluSky Trading《Multiple Accounts & Copy Trading》官方原文有修訂（新增 2 行／刪除 0 行），涉及範疇：回撤／風控、實盤轉移。請展開下方紅綠原文對照核實細節。",
+      "summary_source": "auto_rules",
+      "hunks": [
+        {
+          "context_before": [
+            "You can have any number of Evaluation Accounts of any combination. Funded accounts can only be 3 at any time (Sim Funded, Instant Sim Funded or Direct 2 Funded Accounts). Traders in the same household must be in control of their own account"
+          ],
+          "removed": [],
+          "added": [
+            "(Up to 5 for Launch and Propel DLL Accounts; Instant Sim Funded and Direct 2 Funded accounts stay at 3 total)"
+          ],
+          "context_after": [
+            "Account Size"
+          ],
+          "truncated": false
+        },
+        {
+          "context_before": [
+            "3 *"
+          ],
+          "removed": [],
+          "added": [
+            "(Up to 5 for Launch and Propel DLL Accounts)"
+          ],
+          "context_after": [
+            "Yes"
+          ],
+          "truncated": false
+        }
+      ],
+      "prev_sha256_short": "3554ee2bedc9",
+      "new_sha256_short": "f6308a8ac4fb",
+      "history_url": "https://github.com/Kinfxhk/pfd-rule-watch/commits/main/snapshots/blusky_copy.txt",
+      "snapshot_url": "https://github.com/Kinfxhk/pfd-rule-watch/blob/main/snapshots/blusky_copy.txt"
+    },
     {
       "id": "2026-12-30-mfp_faq-a209f0ed",
       "detected_at": "2026-12-30T11:15:37+08:00",
@@ -401,12 +701,12 @@
       "category": "restricted",
       "category_zh": "受限地區／資格名單",
       "url": "https://help.tradeify.co/en/articles/10495888-rules-restricted-countries",
-      "status": "ok",
-      "status_detail": "ok_playwright",
+      "status": "blocked",
+      "status_detail": "HTTP 403+pw_http_403",
       "chars": 2244,
       "sha256_short": "8d78f912a548",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
       "last_changed": null,
       "last_changed_date": null,
       "changed_today": false,
@@ -421,12 +721,12 @@
       "category": "rules",
       "category_zh": "核心交易規則",
       "url": "https://help.tradeify.co/en/articles/12853921-select-evaluation-accounts",
-      "status": "ok",
-      "status_detail": "ok_playwright",
+      "status": "blocked",
+      "status_detail": "HTTP 403+pw_http_403",
       "chars": 11625,
       "sha256_short": "2af59a8a2920",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
       "last_changed": null,
       "last_changed_date": null,
       "changed_today": false,
@@ -441,12 +741,12 @@
       "category": "rules",
       "category_zh": "核心交易規則",
       "url": "https://help.tradeify.co/en/articles/10495938-lightning-funded-accounts",
-      "status": "ok",
-      "status_detail": "ok",
+      "status": "blocked",
+      "status_detail": "HTTP 403+pw_http_403",
       "chars": 3833,
       "sha256_short": "e99da35dd9b4",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
       "last_changed": null,
       "last_changed_date": null,
       "changed_today": false,
@@ -465,8 +765,8 @@
       "status_detail": "HTTP 403+pw_http_403",
       "chars": 6581,
       "sha256_short": "fa258a990d8e",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
       "last_changed": null,
       "last_changed_date": null,
       "changed_today": false,
@@ -481,12 +781,12 @@
       "category": "prohibited",
       "category_zh": "禁止行為／風控紅線",
       "url": "https://help.tradeify.co/en/articles/10495868-rules-hedging-correlated-products",
-      "status": "ok",
-      "status_detail": "ok",
+      "status": "blocked",
+      "status_detail": "HTTP 403+pw_http_403",
       "chars": 8215,
       "sha256_short": "1d1af340f285",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
       "last_changed": null,
       "last_changed_date": null,
       "changed_today": false,
@@ -505,8 +805,8 @@
       "status_detail": "ok_playwright",
       "chars": 4572,
       "sha256_short": "f35afbb1f72f",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
       "last_changed": null,
       "last_changed_date": null,
       "changed_today": false,
@@ -521,12 +821,12 @@
       "category": "rules",
       "category_zh": "核心交易規則",
       "url": "https://help.tradeify.co/en/articles/10495874-rules-news-trading",
-      "status": "ok",
-      "status_detail": "ok_playwright",
+      "status": "blocked",
+      "status_detail": "HTTP 403+pw_http_403",
       "chars": 825,
       "sha256_short": "1ce5fb2a8608",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
       "last_changed": null,
       "last_changed_date": null,
       "changed_today": false,
@@ -541,12 +841,12 @@
       "category": "prohibited",
       "category_zh": "禁止行為／風控紅線",
       "url": "https://help.tradeify.co/en/articles/13196343-tradovate-order-entry-copy-trading",
-      "status": "ok",
-      "status_detail": "ok",
+      "status": "blocked",
+      "status_detail": "HTTP 403+pw_http_403",
       "chars": 12576,
       "sha256_short": "77a13b9cc38f",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
       "last_changed": null,
       "last_changed_date": null,
       "changed_today": false,
@@ -565,8 +865,8 @@
       "status_detail": "ok",
       "chars": 2870,
       "sha256_short": "771c2b2d89d6",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
       "last_changed": null,
       "last_changed_date": null,
       "changed_today": false,
@@ -585,8 +885,8 @@
       "status_detail": "ok",
       "chars": 4004,
       "sha256_short": "9d253393ada0",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
       "last_changed": null,
       "last_changed_date": null,
       "changed_today": false,
@@ -605,8 +905,8 @@
       "status_detail": "ok",
       "chars": 2654,
       "sha256_short": "63331fb30f8d",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
       "last_changed": null,
       "last_changed_date": null,
       "changed_today": false,
@@ -625,8 +925,8 @@
       "status_detail": "ok",
       "chars": 4691,
       "sha256_short": "f96e85a88deb",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
       "last_changed": null,
       "last_changed_date": null,
       "changed_today": false,
@@ -645,8 +945,8 @@
       "status_detail": "ok",
       "chars": 3615,
       "sha256_short": "d7766c2deca7",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
       "last_changed": null,
       "last_changed_date": null,
       "changed_today": false,
@@ -665,8 +965,8 @@
       "status_detail": "ok",
       "chars": 3949,
       "sha256_short": "f586c48a3e9b",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
       "last_changed": null,
       "last_changed_date": null,
       "changed_today": false,
@@ -685,8 +985,8 @@
       "status_detail": "ok",
       "chars": 5729,
       "sha256_short": "5946e168bf66",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
       "last_changed": null,
       "last_changed_date": null,
       "changed_today": false,
@@ -705,8 +1005,8 @@
       "status_detail": "ok",
       "chars": 9302,
       "sha256_short": "32f6c358feed",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
       "last_changed": null,
       "last_changed_date": null,
       "changed_today": false,
@@ -725,8 +1025,8 @@
       "status_detail": "ok",
       "chars": 2785,
       "sha256_short": "84d506a238cf",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
       "last_changed": null,
       "last_changed_date": null,
       "changed_today": false,
@@ -742,11 +1042,11 @@
       "category_zh": "受限地區／資格名單",
       "url": "https://apextraderfunding.com/help-center/getting-started/restricted-countries/",
       "status": "blocked",
-      "status_detail": "HTTP 403+pw_http_503",
+      "status_detail": "HTTP 403+pw_http_403",
       "chars": null,
       "sha256_short": null,
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
       "last_changed": null,
       "last_changed_date": null,
       "changed_today": false,
@@ -765,8 +1065,8 @@
       "status_detail": "HTTP 403+pw_http_403",
       "chars": null,
       "sha256_short": null,
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
       "last_changed": null,
       "last_changed_date": null,
       "changed_today": false,
@@ -785,8 +1085,8 @@
       "status_detail": "HTTP 403+pw_http_403",
       "chars": 3781,
       "sha256_short": "f246a1e03318",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
       "last_changed": null,
       "last_changed_date": null,
       "changed_today": false,
@@ -805,8 +1105,8 @@
       "status_detail": "HTTP 403+pw_http_403",
       "chars": null,
       "sha256_short": null,
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
       "last_changed": null,
       "last_changed_date": null,
       "changed_today": false,
@@ -825,8 +1125,8 @@
       "status_detail": "HTTP 403+pw_http_403",
       "chars": 6503,
       "sha256_short": "f6befce31e2e",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
       "last_changed": null,
       "last_changed_date": null,
       "changed_today": false,
@@ -845,8 +1145,8 @@
       "status_detail": "HTTP 403+pw_http_403",
       "chars": 1094,
       "sha256_short": "5b5ae8572edc",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
       "last_changed": null,
       "last_changed_date": null,
       "changed_today": false,
@@ -865,8 +1165,8 @@
       "status_detail": "ok",
       "chars": 912,
       "sha256_short": "39286e191374",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
       "last_changed": null,
       "last_changed_date": null,
       "changed_today": false,
@@ -885,8 +1185,8 @@
       "status_detail": "ok",
       "chars": 2611,
       "sha256_short": "a7182d086419",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
       "last_changed": null,
       "last_changed_date": null,
       "changed_today": false,
@@ -905,8 +1205,8 @@
       "status_detail": "ok",
       "chars": 995,
       "sha256_short": "efccfbe8054a",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
       "last_changed": null,
       "last_changed_date": null,
       "changed_today": false,
@@ -925,8 +1225,8 @@
       "status_detail": "ok",
       "chars": 809,
       "sha256_short": "bd323244dc1f",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
       "last_changed": null,
       "last_changed_date": null,
       "changed_today": false,
@@ -945,8 +1245,8 @@
       "status_detail": "ok",
       "chars": 2165,
       "sha256_short": "e52a8b550e84",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
       "last_changed": null,
       "last_changed_date": null,
       "changed_today": false,
@@ -965,8 +1265,8 @@
       "status_detail": "ok",
       "chars": 8953,
       "sha256_short": "4b4ff108a7a3",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
       "last_changed": null,
       "last_changed_date": null,
       "changed_today": false,
@@ -983,13 +1283,13 @@
       "url": "https://docs.vestmarkets.com/vest-capital/claiming-profit",
       "status": "ok",
       "status_detail": "ok",
-      "chars": 3746,
-      "sha256_short": "e3cab3d4bcbb",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
-      "last_changed": null,
-      "last_changed_date": null,
-      "changed_today": false,
+      "chars": 3991,
+      "sha256_short": "59da9b41a2c3",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
+      "last_changed": "2026-12-31T11:25:15+08:00",
+      "last_changed_date": "2026-12-31",
+      "changed_today": true,
       "history_url": "https://github.com/Kinfxhk/pfd-rule-watch/commits/main/snapshots/vest_claiming_profit.txt",
       "snapshot_url": "https://github.com/Kinfxhk/pfd-rule-watch/blob/main/snapshots/vest_claiming_profit.txt"
     },
@@ -1005,8 +1305,8 @@
       "status_detail": "ok",
       "chars": 2179,
       "sha256_short": "c25d88cb7e99",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
       "last_changed": null,
       "last_changed_date": null,
       "changed_today": false,
@@ -1025,8 +1325,8 @@
       "status_detail": "ok",
       "chars": 9911,
       "sha256_short": "be6fcb61d8f2",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
       "last_changed": null,
       "last_changed_date": null,
       "changed_today": false,
@@ -1045,8 +1345,8 @@
       "status_detail": "ok",
       "chars": 2199,
       "sha256_short": "2c5831b2fd82",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
       "last_changed": null,
       "last_changed_date": null,
       "changed_today": false,
@@ -1065,8 +1365,8 @@
       "status_detail": "ok",
       "chars": 116282,
       "sha256_short": "b9bb3b159076",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
       "last_changed": null,
       "last_changed_date": null,
       "changed_today": false,
@@ -1085,8 +1385,8 @@
       "status_detail": "ok",
       "chars": 951,
       "sha256_short": "ec6c97d7cae0",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
       "last_changed": null,
       "last_changed_date": null,
       "changed_today": false,
@@ -1105,8 +1405,8 @@
       "status_detail": "ok",
       "chars": 4019,
       "sha256_short": "031341af9d8c",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
       "last_changed": null,
       "last_changed_date": null,
       "changed_today": false,
@@ -1125,8 +1425,8 @@
       "status_detail": "ok",
       "chars": 4110,
       "sha256_short": "85005899ace1",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
       "last_changed": null,
       "last_changed_date": null,
       "changed_today": false,
@@ -1145,8 +1445,8 @@
       "status_detail": "ok",
       "chars": 2931,
       "sha256_short": "35b7e81c7e20",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
       "last_changed": null,
       "last_changed_date": null,
       "changed_today": false,
@@ -1165,8 +1465,8 @@
       "status_detail": "ok",
       "chars": 6740,
       "sha256_short": "591ba84bc079",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
       "last_changed": null,
       "last_changed_date": null,
       "changed_today": false,
@@ -1185,8 +1485,8 @@
       "status_detail": "ok",
       "chars": 1694,
       "sha256_short": "c214dd2f97cd",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
       "last_changed": null,
       "last_changed_date": null,
       "changed_today": false,
@@ -1205,8 +1505,8 @@
       "status_detail": "ok",
       "chars": 1398,
       "sha256_short": "c7fc83d6f8c5",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
       "last_changed": null,
       "last_changed_date": null,
       "changed_today": false,
@@ -1225,8 +1525,8 @@
       "status_detail": "ok",
       "chars": 2956,
       "sha256_short": "a9273d9ff146",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
       "last_changed": null,
       "last_changed_date": null,
       "changed_today": false,
@@ -1245,8 +1545,8 @@
       "status_detail": "ok",
       "chars": 1126,
       "sha256_short": "27a5e210d0db",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
       "last_changed": null,
       "last_changed_date": null,
       "changed_today": false,
@@ -1265,8 +1565,8 @@
       "status_detail": "ok",
       "chars": 93715,
       "sha256_short": "d3f85774a19c",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
       "last_changed": null,
       "last_changed_date": null,
       "changed_today": false,
@@ -1285,8 +1585,8 @@
       "status_detail": "ok",
       "chars": 9617,
       "sha256_short": "6fcdbdb445e3",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
       "last_changed": null,
       "last_changed_date": null,
       "changed_today": false,
@@ -1305,8 +1605,8 @@
       "status_detail": "ok",
       "chars": 4710,
       "sha256_short": "6650c74e0296",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
       "last_changed": null,
       "last_changed_date": null,
       "changed_today": false,
@@ -1325,8 +1625,8 @@
       "status_detail": "ok",
       "chars": 5625,
       "sha256_short": "b43b937f8b5c",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
       "last_changed": null,
       "last_changed_date": null,
       "changed_today": false,
@@ -1345,8 +1645,8 @@
       "status_detail": "ok",
       "chars": 9323,
       "sha256_short": "4b9de2bf9d1a",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
       "last_changed": null,
       "last_changed_date": null,
       "changed_today": false,
@@ -1363,13 +1663,13 @@
       "url": "https://myfundedperpetuals.com/terms",
       "status": "ok",
       "status_detail": "ok",
-      "chars": 37498,
-      "sha256_short": "dea40e4a54bd",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
-      "last_changed": null,
-      "last_changed_date": null,
-      "changed_today": false,
+      "chars": 37518,
+      "sha256_short": "1452bcfb2569",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
+      "last_changed": "2026-12-31T11:25:15+08:00",
+      "last_changed_date": "2026-12-31",
+      "changed_today": true,
       "history_url": "https://github.com/Kinfxhk/pfd-rule-watch/commits/main/snapshots/mfp_terms.txt",
       "snapshot_url": "https://github.com/Kinfxhk/pfd-rule-watch/blob/main/snapshots/mfp_terms.txt"
     },
@@ -1383,12 +1683,12 @@
       "url": "https://myfundedperpetuals.com/faq",
       "status": "ok",
       "status_detail": "ok",
-      "chars": 87010,
-      "sha256_short": "a209f0ed1d76",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
-      "last_changed": "2026-12-30T11:15:37+08:00",
-      "last_changed_date": "2026-12-30",
+      "chars": 90676,
+      "sha256_short": "3dbc4edcc6cb",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
+      "last_changed": "2026-12-31T11:25:15+08:00",
+      "last_changed_date": "2026-12-31",
       "changed_today": true,
       "history_url": "https://github.com/Kinfxhk/pfd-rule-watch/commits/main/snapshots/mfp_faq.txt",
       "snapshot_url": "https://github.com/Kinfxhk/pfd-rule-watch/blob/main/snapshots/mfp_faq.txt"
@@ -1405,8 +1705,8 @@
       "status_detail": "ok",
       "chars": 27923,
       "sha256_short": "1a4a523a63fe",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
       "last_changed": null,
       "last_changed_date": null,
       "changed_today": false,
@@ -1425,8 +1725,8 @@
       "status_detail": "ok",
       "chars": 1544,
       "sha256_short": "c955852e11ad",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
       "last_changed": null,
       "last_changed_date": null,
       "changed_today": false,
@@ -1445,8 +1745,8 @@
       "status_detail": "ok",
       "chars": 3737,
       "sha256_short": "55f53444ea35",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
       "last_changed": null,
       "last_changed_date": null,
       "changed_today": false,
@@ -1463,12 +1763,12 @@
       "url": "https://help.blusky.pro/en/articles/12433943-multiple-accounts-copy-trading",
       "status": "ok",
       "status_detail": "ok",
-      "chars": 2531,
-      "sha256_short": "3554ee2bedc9",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
-      "last_changed": "2026-12-30T11:15:37+08:00",
-      "last_changed_date": "2026-12-30",
+      "chars": 2686,
+      "sha256_short": "f6308a8ac4fb",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
+      "last_changed": "2026-12-31T11:25:15+08:00",
+      "last_changed_date": "2026-12-31",
       "changed_today": true,
       "history_url": "https://github.com/Kinfxhk/pfd-rule-watch/commits/main/snapshots/blusky_copy.txt",
       "snapshot_url": "https://github.com/Kinfxhk/pfd-rule-watch/blob/main/snapshots/blusky_copy.txt"
@@ -1485,8 +1785,8 @@
       "status_detail": "ok",
       "chars": 1256,
       "sha256_short": "94187fb351a1",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
       "last_changed": null,
       "last_changed_date": null,
       "changed_today": false,
@@ -1505,8 +1805,8 @@
       "status_detail": "ok",
       "chars": 2436,
       "sha256_short": "4ff68ed5a23f",
-      "last_checked": "2026-12-30T11:15:37+08:00",
-      "last_checked_display": "2026-12-30 11:15 HKT",
+      "last_checked": "2026-12-31T11:25:15+08:00",
+      "last_checked_display": "2026-12-31 11:25 HKT",
       "last_changed": null,
       "last_changed_date": null,
       "changed_today": false,
