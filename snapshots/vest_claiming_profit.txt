@@ -50,6 +50,6 @@ The **Requests** tab shows every payout request, including ones paid before Dece
 Your rate depends on your account. **70%, 80%, 90% or 95% with evaluation** (whichever you chose at purchase) or **95% flat on Instant**. It's set at purchase and doesn't change when your account moves to the Funded Phase. It's applied to every payout request, with no further fees or deductions.
 ***
 #### Processing Time & Frequency
-* Each payout request is paid about **24 hours** after you submit it, whatever the age of the account. Larger amounts can go through a manual review and take longer.
+* Each payout request is paid about **24 hours** after you submit it, whatever the age of the account.&#x20;
 * A payout request can't be cancelled once submitted.
 * The minimum request is **$1** of what you receive. There's no maximum and no cap on how often you request.

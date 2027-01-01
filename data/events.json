@@ -1,5 +1,49 @@
 [
   {
+    "id": "2027-01-01-vest_claiming_profit-1dbfb67f",
+    "detected_at": "2027-01-01T11:31:20+08:00",
+    "detected_display": "2027-01-01 11:31 HKT",
+    "date": "2027-01-01",
+    "key": "vest_claiming_profit",
+    "firm": "vest",
+    "firm_name": "Vest",
+    "category": "payout",
+    "category_zh": "出金規則／分潤政策",
+    "label": "Claiming Profit (Payouts)",
+    "url": "https://docs.vestmarkets.com/vest-capital/claiming-profit",
+    "severity": "high",
+    "severity_zh": "重大條款",
+    "topics_zh": [
+      "出金規則",
+      "KYC／合規"
+    ],
+    "added_lines": 1,
+    "removed_lines": 1,
+    "summary_zh": "系統偵測到 Vest《Claiming Profit (Payouts)》官方原文有修訂（新增 1 行／刪除 1 行），涉及範疇：出金規則、KYC／合規。請展開下方紅綠原文對照核實細節。",
+    "summary_source": "auto_rules",
+    "hunks": [
+      {
+        "context_before": [
+          "#### Processing Time & Frequency"
+        ],
+        "removed": [
+          "* Each payout request is paid about **24 hours** after you submit it, whatever the age of the account. Larger amounts can go through a manual review and take longer."
+        ],
+        "added": [
+          "* Each payout request is paid about **24 hours** after you submit it, whatever the age of the account.&#x20;"
+        ],
+        "context_after": [
+          "* A payout request can't be cancelled once submitted."
+        ],
+        "truncated": false
+      }
+    ],
+    "prev_sha256_short": "59da9b41a2c3",
+    "new_sha256_short": "1dbfb67fdefb",
+    "history_url": "https://github.com/Kinfxhk/pfd-rule-watch/commits/main/snapshots/vest_claiming_profit.txt",
+    "snapshot_url": "https://github.com/Kinfxhk/pfd-rule-watch/blob/main/snapshots/vest_claiming_profit.txt"
+  },
+  {
     "id": "2026-12-31-vest_claiming_profit-59da9b41",
     "detected_at": "2026-12-31T11:25:15+08:00",
     "detected_display": "2026-12-31 11:25 HKT",
