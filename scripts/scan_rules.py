@@ -27,6 +27,7 @@ import json
 import os
 import re
 import sys
+import tempfile
 import time
 import urllib.error
 import urllib.parse
@@ -64,13 +65,16 @@ NOISE_LINE_PATTERNS: tuple[re.Pattern[str], ...] = (
     re.compile(r"^Updated\s+(over\s+)?\w+\s+(ago|week|weeks|month|months|day|days|hour|hours|minute|minutes)", re.I),
     re.compile(r"^Updated\s+(this|last)\s+(week|month|year)", re.I),
     re.compile(r"^(Did this answer your question|Was this article helpful|Related Articles|Table of Contents)\b", re.I),
-    re.compile(r"^\d+\s*(days?|hours?|mins?|minutes?|secs?|seconds?)\s*$", re.I),
     re.compile(r"^(All Rights Reserved|Copyright\s*©|©\s*20\d\d)\b", re.I),
     re.compile(r"^(Skip to main content|Back to top|Search for articles|Submit a request|Sign in)\s*$", re.I),
     re.compile(r"^\d+\s+out\s+of\s+\d+\s+found\s+this\s+helpful", re.I),
     re.compile(r"^(Have more questions\?|Return to top|Recently viewed articles)\s*$", re.I),
     re.compile(r"^(Share|Print|Tweet|Copy link)\s*$", re.I),
 )
+
+# Previous snapshots discarded these standalone values, including table cells.
+RULE_VALUE = re.compile(r"(?:\d{1,2}|\d%|[$£€]\d|no|\d+\s*(?:days?|hours?|mins?|minutes?|secs?|seconds?))", re.I)
+GITBOOK_NOT_FOUND = re.compile(r"^# Page Not Found\nThe URL .+ does not exist\.", re.I)
 
 # Cut trailing boilerplate sections that frequently fluctuate without rule changes
 TAIL_CUT_MARKERS: tuple[re.Pattern[str], ...] = (
@@ -96,24 +100,24 @@ SEVERITY_LABELS: dict[str, str] = {
 }
 
 TOPIC_RULES: tuple[tuple[str, re.Pattern[str]], ...] = (
-    ("出金規則", re.compile(r"\b(payout|withdraw|withdrawal|profit\s*split|buffer|safety\s*net|minimum\s*payout|rise|plane|wise|ach|crypto\s*payout|request\s*a\s*payout)\b", re.I)),
+    ("出金規則", re.compile(r"\b(payouts?|withdraw|withdrawals?|profit\s*split|buffer|safety\s*net|minimum\s*payout|rise|plane|wise|ach|crypto\s*payout|request\s*a\s*payout)\b", re.I)),
     ("獲利／出金上限", re.compile(r"\b(cap|capped|limit|maximum\s*payout|lifetime\s*payout|daily\s*profit\s*limit|profit\s*cap|graduation\s*threshold|scaling)\b", re.I)),
-    ("禁止行為", re.compile(r"\b(prohibit|forbidden|ban|banned|gambl|hedg|micro[- ]?scalp|tick\s*scalp|arbitrage|high[- ]?frequency|exploit|abuse|all[- ]or[- ]nothing|disposable\s*account|reverse\s*trading|account\s*sharing|forfeit|breach|terminat)\b", re.I)),
-    ("受限地區", re.compile(r"\b(restricted\s*countr|prohibited\s*jurisdiction|eligib|hong\s*kong|taiwan|china|macau|ofac|sanction|travel|vpn|vps|proxy|ip\s*address|resident)\b", re.I)),
-    ("回撤／風控", re.compile(r"\b(drawdown|trailing|eod|intraday|daily\s*loss|dll|max\s*loss|liquidation|auto[- ]?liquidat|flatten|margin|leverage|notional|exposure|stop\s*loss)\b", re.I)),
-    ("一致性規則", re.compile(r"\b(consistenc|best\s*day|single\s*day|qualifying\s*day|minimum\s*trading\s*day|min\s*days)\b", re.I)),
+    ("禁止行為", re.compile(r"\b(prohibit(?:s|ed|ing|ions?)?|forbidden|ban|banned|gambl(?:e[sd]?|ing)|hedg(?:e[sd]?|ing)|micro[- ]?scalp|tick\s*scalp|arbitrage|high[- ]?frequency|exploit|abuse|all[- ]or[- ]nothing|disposable\s*account|reverse\s*trading|account\s*sharing|forfeit|breach|terminat(?:e[sd]?|ing|ion))\b", re.I)),
+    ("受限地區", re.compile(r"\b(restricted\s*countr(?:y|ies)|prohibited\s*jurisdiction|eligib(?:le|ility)|hong\s*kong|taiwan|china|macau|ofac|sanction|travel|vpn|vps|proxy|ip\s*address|resident)\b", re.I)),
+    ("回撤／風控", re.compile(r"\b(drawdown|trailing|eod|intraday|daily\s*loss|dll|max\s*loss|liquidation|auto[- ]?liquidat(?:e[sd]?|ing|ion)|flatten|margin|leverage|notional|exposure|stop\s*loss)\b", re.I)),
+    ("一致性規則", re.compile(r"\b(consistency|best\s*day|single\s*day|qualifying\s*day|minimum\s*trading\s*day|min\s*days)\b", re.I)),
     ("新聞交易", re.compile(r"\b(news\s*trading|economic\s*release|high[- ]?impact|cpi|fomc|nfp|tier\s*1|before\s*and\s*after)\b", re.I)),
-    ("跟單／多帳戶", re.compile(r"\b(copy\s*trad|group\s*trade|multiple\s*account|max\s*account|household|simultaneous|same\s*direction|correlated|automation|bot|ea|algo)\b", re.I)),
+    ("跟單／多帳戶", re.compile(r"\b(copy\s*trad(?:e[sd]?|ing)|group\s*trade|multiple\s*accounts?|max\s*accounts?|household|simultaneous|same\s*direction|correlated|automation|bot|ea|algo)\b", re.I)),
     ("KYC／合規", re.compile(r"\b(kyc|idv|identity|verification|compliance|manual\s*review|interview|freeze|frozen|suspend|audit)\b", re.I)),
     ("收費／重置", re.compile(r"\b(fee|activation\s*fee|reset|subscription|monthly|one[- ]?time|refund|chargeback|billing|pricing)\b", re.I)),
-    ("實盤轉移", re.compile(r"\b(live\s*account|transition\s*to\s*live|pro\+|live\s*funded|sim[- ]?funded|express\s*funded)\b", re.I)),
-    ("協議／隱藏條款", re.compile(r"\b(terms\s*of|arbitration|indemnif|discretion|sole\s*discretion|modify|amend|without\s*notice|liability|governing\s*law|waiver)\b", re.I)),
+    ("實盤轉移", re.compile(r"\b(live\s*accounts?|transition\s*to\s*live|pro\+|live\s*funded|sim[- ]?funded|express\s*funded)(?!\w)", re.I)),
+    ("協議／隱藏條款", re.compile(r"\b(terms\s*of|arbitration|indemnif(?:y|ication|ied)|discretion|sole\s*discretion|modify|amend|without\s*notice|liability|governing\s*law|waiver)\b", re.I)),
 )
 
 HIGH_SEVERITY_PATTERN = re.compile(
-    r"\b(payout|withdraw|profit\s*split|cap|daily\s*profit|lifetime|prohibit|forbid|ban|forfeit|breach|terminat|freeze|frozen|"
-    r"drawdown|daily\s*loss|consistenc|hong\s*kong|taiwan|china|restricted|eligible|kyc|idv|leverage|exposure|hedg|copy\s*trad|"
-    r"gambl|vpn|news\s*trading|activation\s*fee|reset|sole\s*discretion|without\s*notice|max\s*account|live\s*account)\b",
+    r"\b(payouts?|withdraw(?:als?)?|profit\s*split|cap|daily\s*profit|lifetime|prohibit(?:s|ed|ing|ions?)?|forbid(?:s|den)?|ban(?:s|ned|ning)?|forfeit|breach|terminat(?:e[sd]?|ing|ion)|freeze|frozen|"
+    r"drawdown|daily\s*loss|consistency|hong\s*kong|taiwan|china|restricted|eligible|kyc|idv|leverage|exposure|hedg(?:e[sd]?|ing)|copy\s*trad(?:e[sd]?|ing)|"
+    r"gambl(?:e[sd]?|ing)|vpn|news\s*trading|activation\s*fee|reset|sole\s*discretion|without\s*notice|max\s*accounts?|live\s*accounts?)\b",
     re.I,
 )
 
@@ -135,7 +139,7 @@ def _strip_noise_lines(raw_text: str) -> str:
     lines: list[str] = []
     for ln in raw_text.splitlines():
         ln = re.sub(r"\s+", " ", ln).strip()
-        if len(ln) < 3:
+        if len(ln) < 3 and not RULE_VALUE.fullmatch(ln):
             continue
         if any(p.match(ln) for p in TAIL_CUT_MARKERS):
             # Only cut if we already collected substantive content
@@ -174,7 +178,7 @@ def clean_html_to_text(raw_html: str) -> str:
     else:
         def _clean_regex(chunk: str) -> str:
             c = re.sub(r"<(script|style|noscript|svg|nav|header|footer|aside|form)\b[^>]*>[\s\S]*?</\1>", " ", chunk, flags=re.I)
-            c = re.sub(r"<(br|p|div|li|tr|h[1-6]|section|dt|dd)\b[^>]*>", "\n", c, flags=re.I)
+            c = re.sub(r"<(br|p|div|li|tr|td|th|h[1-6]|section|dt|dd)\b[^>]*>", "\n", c, flags=re.I)
             c = re.sub(r"<[^>]+>", " ", c)
             return _strip_noise_lines(html_lib.unescape(c))
 
@@ -216,11 +220,13 @@ def fetch_via_playwright(url: str, timeout_ms: int = 30000) -> tuple[bool, str, 
             html = page.content()
             status = resp.status if resp else 0
             browser.close()
-        if status and status >= 400:
+        if status != 200:
             return False, "", f"pw_http_{status}"
         if is_interstitial(html):
             return False, "", "pw_interstitial"
         text = clean_html_to_text(html)
+        if "\ufffd" in text:
+            return False, "", "pw_decode_error"
         if len(text) < 120:
             return False, "", f"pw_short({len(text)})"
         return True, text, "ok_playwright"
@@ -260,24 +266,31 @@ def fetch_page(session: Any, item: dict[str, Any], *, use_playwright: bool = Fal
             if session is not None:
                 r = session.get(url, timeout=25, allow_redirects=True)
                 status_code = r.status_code
-                body_text = r.text
+                if status_code == 200:
+                    body_text = r.text
             else:
                 req = urllib.request.Request(
                     url,
                     headers={"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36"},
                 )
-                with urllib.request.urlopen(req, timeout=25) as resp:
-                    status_code = resp.status
-                    body_text = resp.read().decode("utf-8", "ignore")
+                try:
+                    with urllib.request.urlopen(req, timeout=25) as resp:
+                        status_code = resp.status
+                        if status_code == 200:
+                            body_text = resp.read().decode(resp.headers.get_content_charset() or "utf-8")
+                except urllib.error.HTTPError as exc:
+                    status_code = exc.code
+                    exc.close()
 
             if status_code != 200:
                 primary_err = f"HTTP {status_code}"
                 if status_code in (403, 429, 502, 503) and attempt == 0:
                     time.sleep(3.5)
                     continue
-            elif kind != "zendesk" and kind != "md" and is_interstitial(body_text):
+            elif (kind != "zendesk" or body_text.lstrip().startswith("<")) and is_interstitial(body_text):
                 primary_err = "waf_interstitial"
             else:
+                body_text = body_text.removeprefix("\ufeff")
                 if kind == "zendesk":
                     payload = json.loads(body_text)
                     art = payload.get("article") or {}
@@ -285,9 +298,16 @@ def fetch_page(session: Any, item: dict[str, Any], *, use_playwright: bool = Fal
                     body = str(art.get("body") or "")
                     text = (title + "\n" + clean_html_to_text(body)).strip()
                 elif kind == "md":
+                    if re.match(r"\s*(?:<!doctype\s+html\b|<html\b)", body_text, re.I):
+                        return False, "", "unexpected_html"
                     text = normalize_markdown(body_text)
+                    if GITBOOK_NOT_FOUND.match(text):
+                        return False, "", "soft_404"
                 else:
                     text = clean_html_to_text(body_text)
+                if "\ufffd" in text:
+                    primary_err = "decode_error"
+                    break
                 if len(text) >= 120:
                     return True, text, "ok"
                 primary_err = f"too_short({len(text)})"
@@ -361,13 +381,26 @@ def build_structured_hunks(old_text: str, new_text: str, max_hunks: int = 8, max
             continue
 
         if len(hunks) < max_hunks:
+            truncated = (len(removed) > max_lines_per_side or len(added) > max_lines_per_side
+                         or any(len(line) > 600 for line in removed + added)
+                         or any(len(line) > 240 for line in ctx_before + ctx_after))
+            # Keep late edits visible when both excerpts would show the same prefix.
+            for i, (before, after) in enumerate(zip(removed, added)):
+                if len(before) >= 600 and before[:600] == after[:600]:
+                    end = min(len(before), len(after))
+                    first_edit = next((j for j in range(600, end) if before[j] != after[j]), end)
+                    start = first_edit - 120
+                    removed[i] = "…" + before[start:]
+                    added[i] = "…" + after[start:]
             hunks.append({
                 "context_before": [x[:240] for x in ctx_before],
                 "removed": [x[:600] for x in removed[:max_lines_per_side]],
                 "added": [x[:600] for x in added[:max_lines_per_side]],
                 "context_after": [x[:240] for x in ctx_after],
-                "truncated": (len(removed) > max_lines_per_side or len(added) > max_lines_per_side),
+                "truncated": truncated,
             })
+        elif hunks:
+            hunks[-1]["truncated"] = True
 
     return hunks, len(all_added), len(all_removed), all_added, all_removed
 
@@ -500,6 +533,16 @@ def classify_fetch_status(ok: bool, detail: str) -> str:
     return "error"
 
 
+def _write_atomic(path: Path, text: str) -> None:
+    temp = tempfile.NamedTemporaryFile(dir=path.parent, mode="w", encoding="utf-8", delete=False)
+    try:
+        with temp:
+            temp.write(text)
+        os.replace(temp.name, path)
+    finally:
+        Path(temp.name).unlink(missing_ok=True)
+
+
 def scan_watchlist(
     root: Path,
     *,
@@ -509,7 +552,25 @@ def scan_watchlist(
     repo_slug: str = REPO_DEFAULT,
     limit: int = 0,
 ) -> dict[str, Any]:
-    watchlist_path = root / "watchlist.json"
+    # Lock a stable file for the entire read/scan/publish cycle. Closing it also
+    # releases the lock after exceptions or process termination.
+    with (root / "watchlist.json").open("rb") as watchlist:
+        try:
+            if os.name == "nt":
+                import msvcrt
+                msvcrt.locking(watchlist.fileno(), msvcrt.LK_NBLCK, 1)
+            else:
+                import fcntl
+                fcntl.flock(watchlist, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        except (BlockingIOError, PermissionError) as exc:
+            raise RuntimeError(f"Another scan is running in {root}") from exc
+        return _scan_watchlist(root, json.load(watchlist), use_playwright, ai_summary, init_mode, repo_slug, limit)
+
+
+def _scan_watchlist(
+    root: Path, wl_doc: dict[str, Any], use_playwright: bool, ai_summary: bool,
+    init_mode: bool, repo_slug: str, limit: int,
+) -> dict[str, Any]:
     snap_dir = root / "snapshots"
     data_dir = root / "data"
     reports_dir = root / "reports"
@@ -517,11 +578,19 @@ def scan_watchlist(
     data_dir.mkdir(parents=True, exist_ok=True)
     reports_dir.mkdir(parents=True, exist_ok=True)
 
-    wl_doc = json.loads(watchlist_path.read_text(encoding="utf-8"))
     firms_meta: dict[str, dict[str, Any]] = wl_doc.get("firms") or {}
     items: list[dict[str, Any]] = wl_doc.get("pages") or []
     if limit > 0:
         items = items[:limit]
+
+    keys: set[str] = set()
+    for item in items:
+        key = item["key"]
+        if not key or Path(key).name != key or (snap_dir / f"{key}.txt").is_symlink():
+            raise ValueError(f"Invalid snapshot key: {key!r}")
+        if key in keys:
+            raise ValueError(f"Duplicate snapshot key: {key!r}")
+        keys.add(key)
 
     index_path = snap_dir / "index.json"
     prev_index: dict[str, dict[str, Any]] = json.loads(index_path.read_text(encoding="utf-8")) if index_path.exists() else {}
@@ -538,7 +607,7 @@ def scan_watchlist(
     ordered_items = interleave_by_host(items)
     host_last_fetch: dict[str, float] = {}
     min_host_gap = float(os.environ.get("PFD_HOST_COOLDOWN_SECS", "2.2"))
-    watchlist_by_key: dict[str, dict[str, Any]] = {}
+    pending_snapshots: dict[Path, str] = {}
 
     new_events: list[dict[str, Any]] = []
     watchlist_rows: list[dict[str, Any]] = []
@@ -606,7 +675,7 @@ def scan_watchlist(
                 "last_checked_display": now_display,
                 "last_changed": prev_meta.get("last_changed"),
                 "last_changed_date": (prev_meta.get("last_changed") or "")[:10] or None,
-                "changed_today": False,
+                "changed_today": (prev_meta.get("last_changed") or "")[:10] == today,
                 "history_url": history_url,
                 "snapshot_url": snapshot_url,
             })
@@ -614,22 +683,24 @@ def scan_watchlist(
 
         ok_count += 1
         new_sha = hashlib.sha256(text.encode("utf-8")).hexdigest()
-        changed_today = False
-
-        if not snap_file.exists():
-            snap_file.write_text(text + "\n", encoding="utf-8")
+        old_text = snap_file.read_text(encoding="utf-8").rstrip("\n") if snap_file.exists() else None
+        last_changed = prev_meta.get("last_changed")
+        baseline_at = prev_meta.get("baseline_at") or now_iso
+        if old_text is None or (item.get("kind") == "md" and GITBOOK_NOT_FOUND.match(old_text)):
+            pending_snapshots[snap_file] = text
             new_baselines += 1
-            last_changed = prev_meta.get("last_changed")
+            baseline_at = now_iso
         else:
-            old_text = snap_file.read_text(encoding="utf-8").rstrip("\n")
-            old_sha = prev_meta.get("sha256") or hashlib.sha256(old_text.encode("utf-8")).hexdigest()
-            last_changed = prev_meta.get("last_changed")
+            old_sha = hashlib.sha256(old_text.encode("utf-8")).hexdigest()
 
             if new_sha != old_sha:
                 hunks, added_n, removed_n, added_lines, removed_lines = build_structured_hunks(old_text, text)
-                substantive_count = sum(1 for x in added_lines + removed_lines if not _is_trivial_line(x))
+                # On the first successful refresh, restoring previously stripped cells
+                # alone is a parser correction, not a change to the source rules.
+                restored_values = (not prev_meta.get("retains_rule_values") and not removed_lines
+                                   and all(RULE_VALUE.fullmatch(line) for line in added_lines))
 
-                if not init_mode and hunks and substantive_count >= 1:
+                if not init_mode and hunks and not restored_values:
                     severity, topics_zh, summary_zh = classify_change(item_enriched, added_lines, removed_lines)
                     ai_text = maybe_ai_summary(item_enriched, hunks) if ai_summary else None
                     event_id = f"{today}-{key}-{new_sha[:8]}"
@@ -661,10 +732,9 @@ def scan_watchlist(
                     # Deduplicate same event id
                     if not any(e.get("id") == event_id for e in all_events):
                         new_events.append(ev)
-                    changed_today = True
                     last_changed = now_iso
 
-                snap_file.write_text(text + "\n", encoding="utf-8")
+                pending_snapshots[snap_file] = text
 
         prev_index[key] = {
             "firm": firm_slug,
@@ -675,7 +745,8 @@ def scan_watchlist(
             "fetch_url": item["url"],
             "sha256": new_sha,
             "chars": len(text),
-            "baseline_at": prev_meta.get("baseline_at") or now_iso,
+            "baseline_at": baseline_at,
+            "retains_rule_values": True,
             "last_checked": now_iso,
             "last_checked_display": now_display,
             "last_changed": last_changed,
@@ -698,7 +769,7 @@ def scan_watchlist(
             "last_checked_display": now_display,
             "last_changed": last_changed,
             "last_changed_date": (last_changed or "")[:10] or None,
-            "changed_today": changed_today,
+            "changed_today": (last_changed or "")[:10] == today,
             "history_url": history_url,
             "snapshot_url": snapshot_url,
         })
@@ -713,11 +784,11 @@ def scan_watchlist(
     all_events.sort(key=lambda e: (str(e.get("detected_at", "")), str(e.get("key", ""))), reverse=True)
     all_events = all_events[:300]
 
-    # Rolling window stats
-    cutoff_7d = (now - timedelta(days=7)).strftime("%Y-%m-%d")
-    cutoff_30d = (now - timedelta(days=30)).strftime("%Y-%m-%d")
-    events_7d = [e for e in all_events if str(e.get("date", "")) >= cutoff_7d]
-    events_30d = [e for e in all_events if str(e.get("date", "")) >= cutoff_30d]
+    # HKT calendar windows include today, even on a second run.
+    cutoff_7d = (now - timedelta(days=6)).strftime("%Y-%m-%d")
+    cutoff_30d = (now - timedelta(days=29)).strftime("%Y-%m-%d")
+    events_7d = [e for e in all_events if cutoff_7d <= str(e.get("date", "")) <= today]
+    events_30d = [e for e in all_events if cutoff_30d <= str(e.get("date", "")) <= today]
     high_7d = [e for e in events_7d if e.get("severity") == "high"]
 
     # Firm summary map
@@ -764,7 +835,8 @@ def scan_watchlist(
             "error_pages": error_count,
             "firms_count": len(firms_out),
             "total_events": len(all_events),
-            "events_today": len(new_events),
+            "events_today": sum(e["date"] == today for e in events_7d),
+            "new_events": len(new_events),
             "events_7d": len(events_7d),
             "events_30d": len(events_30d),
             "high_7d": len(high_7d),
@@ -774,11 +846,6 @@ def scan_watchlist(
         "events": all_events[:120],
         "watchlist": watchlist_rows,
     }
-
-    index_path.write_text(json.dumps(prev_index, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    events_path.write_text(json.dumps(all_events, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    (data_dir / "rule-watch.json").write_text(json.dumps(public_feed, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    (reports_dir / "new-events.json").write_text(json.dumps(new_events, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     # Write Markdown report for GitHub Step Summary and transparent audit trail
     md_lines = [
@@ -819,7 +886,14 @@ def scan_watchlist(
                 md_lines.append(f"- `{row['key']}` ({row['firm_name']} — {row['label']}): `{row['status']}` / `{row['status_detail']}`")
         md_lines.append("")
 
-    (reports_dir / "latest.md").write_text("\n".join(md_lines), encoding="utf-8")
+    # Never advance a baseline before its diff is safely in the archive.
+    _write_atomic(events_path, json.dumps(all_events, ensure_ascii=False, indent=2) + "\n")
+    for path, text in pending_snapshots.items():
+        _write_atomic(path, text + "\n")
+    _write_atomic(index_path, json.dumps(prev_index, ensure_ascii=False, indent=2) + "\n")
+    _write_atomic(data_dir / "rule-watch.json", json.dumps(public_feed, ensure_ascii=False, indent=2) + "\n")
+    _write_atomic(reports_dir / "new-events.json", json.dumps(new_events, ensure_ascii=False, indent=2) + "\n")
+    _write_atomic(reports_dir / "latest.md", "\n".join(md_lines))
     return public_feed
 
 
@@ -843,7 +917,7 @@ def main() -> int:
     print(
         f"SCAN_OK {feed['generated_display']} | "
         f"ok={st['ok_pages']}/{st['total_pages']} blocked={st['blocked_pages']} err={st['error_pages']} | "
-        f"new_events={st['events_today']} new_baselines={st['new_baselines']}"
+        f"new_events={st['new_events']} new_baselines={st['new_baselines']}"
     )
     return 0
 
