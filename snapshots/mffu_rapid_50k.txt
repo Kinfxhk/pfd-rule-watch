@@ -20,6 +20,8 @@ Consistency
 50% (Eval Only)
 50% (Eval Only)
 Minimum Trading Days
+2 Days
+2 Days
 T1 News Trading
 Yes
 Yes
@@ -29,6 +31,7 @@ At My Funded Futures, we prioritize our traders by providing the most competitiv
 1. Sim Funded Account Parameters
 Account basics
 Initial Balance:
+$0
 Max Loss Distance:
 $2,000 from your equity high-water mark (HWM)
 Drawdown Type:

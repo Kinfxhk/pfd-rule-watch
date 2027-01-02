@@ -1,5 +1,142 @@
 [
   {
+    "id": "2027-01-02-mfp_faq-cafcb263",
+    "detected_at": "2027-01-02T11:05:36+08:00",
+    "detected_display": "2027-01-02 11:05 HKT",
+    "date": "2027-01-02",
+    "key": "mfp_faq",
+    "firm": "myfundedperps",
+    "firm_name": "MyFundedPerps",
+    "category": "faq",
+    "category_zh": "官方 FAQ／細則",
+    "label": "Official FAQ",
+    "url": "https://myfundedperpetuals.com/faq",
+    "severity": "high",
+    "severity_zh": "重大條款",
+    "topics_zh": [
+      "出金規則",
+      "獲利／出金上限",
+      "禁止行為",
+      "受限地區",
+      "回撤／風控"
+    ],
+    "added_lines": 31,
+    "removed_lines": 7,
+    "summary_zh": "系統偵測到 MyFundedPerps《Official FAQ》官方原文有修訂（新增 31 行／刪除 7 行），涉及範疇：出金規則、獲利／出金上限、禁止行為、受限地區。請展開下方紅綠原文對照核實細節。",
+    "summary_source": "auto_rules",
+    "hunks": [
+      {
+        "context_before": [
+          "Challenge."
+        ],
+        "removed": [
+          "163 answers across 19 categories. Not here? Ask on Discord."
+        ],
+        "added": [
+          "174 answers across 20 categories. Not here? Ask on Discord."
+        ],
+        "context_after": [
+          "Docs & API"
+        ],
+        "truncated": false
+      },
+      {
+        "context_before": [
+          "Who is eligible?"
+        ],
+        "removed": [
+          "Active evaluations on Elite 3% DLL and Elite No DLL, and Signature or Prime evaluations you already hold. Elite No DLL accounts have no daily loss limit, so they can extend only the maximum loss limit. Funded accounts, Direct, Select, and other plans are not eligible."
+        ],
+        "added": [
+          "Active evaluations on Elite 3% DLL and Elite No DLL from $5K to $50K. Elite No DLL accounts have no daily loss limit, so they can extend only the maximum loss limit. Funded accounts and all other plans and sizes, including Prime, Signature, and Elite $1K, are not eligible. An extension you already bought stays active."
+        ],
+        "context_after": [
+          "Does it change both loss limits?"
+        ],
+        "truncated": false
+      },
+      {
+        "context_before": [
+          "Why can't I see the offer?"
+        ],
+        "removed": [
+          "…ding day has not started yet. This usually lasts a few minutes. A possible breach on the account is still being checked. The option is a pilot option that has sold out.",
+          "A one-time fee in US dollars that depends on the plan, account size, and limit. Each pilot option sells at most 50 extensions and is no longer offered once sold out. The purchase window shows the current price before you pay. Plan and size Added room Daily loss Maximum loss Elite 3% DLL $5K $50 $16 $10 Elite 3% DLL $10K $100 $30 $19 Elite 3% DLL $25K $250 $65 $40 Elite 3% DLL $50K $500 $170 $120 Elite No DLL $1K (giveaway accounts) $10 Not offered $5 Elite No DLL $5K $50 Not offered $14 Elite No DLL $10K $100 Not offered $30 Elite No DLL $25K $250 Not offered $80 Elite No DLL $50K $500 Not off"
+        ],
+        "added": [
+          "…ding day has not started yet. This usually lasts a few minutes. A possible breach on the account is still being checked.",
+          "A one-time fee in US dollars that depends on the plan, account size, and limit. The purchase window shows the current price before you pay. Plan and size Added room Daily loss Maximum loss Elite 3% DLL $5K $50 $35 $6 Elite 3% DLL $10K $100 $75 $11 Elite 3% DLL $25K $250 $110 $28 Elite 3% DLL $50K $500 $230 $55 Elite No DLL $5K $50 Not offered $8 Elite No DLL $10K $100 Not offered $30 Elite No DLL $25K $250 Not offered $45 Elite No DLL $50K $500 Not offered $100 Loss-limit extensions are a new, experimental feature. Pricing, eligibility, and availability may change or end."
+        ],
+        "context_after": [
+          "How much does it cost?",
+          "How many can I buy?"
+        ],
+        "truncated": true
+      },
+      {
+        "context_before": [
+          "How do I pay, and when does it activate?"
+        ],
+        "removed": [
+          "Select Extend Limit on the offer, choose Store Credit (when your available balance covers the full price) or a card (saved or new), confirm that you agree to the Loss-Limit Extension Terms, and pay. Store credit and card cannot be combined for one extension, and cryptocurrency cannot be used. The extension is active only once the payment is confirmed and the purchase window shows the new fail level. A payment that is still processing is not an active extension.",
+          "Paying does not pause trading or rule enforcement. If the account reaches its fail level before the extension is active, the breach stands and the charge is voided, or refunded if it has already settled. Once the extension is active, reaching the old fail level alone does not fail the account. The new fail level applies, and every other rule still applies."
+        ],
+        "added": [
+          "Select Extend Limit on the offer, choose how to pay, confirm that you agree to the Loss-Limit Extension Terms, and pay. You can pay by card, or with store credit when your balance covers the whole price. One extension cannot be split between payment methods. You can pay with crypto when the extension costs $16 or more and the account has no open positions or orders. Trading on that account is locked until the crypto payment goes through or is canceled. Crypto is not available for a daily extension in the last 30 minutes before midnight New York time. The extension is active only once the payme",
+          "Paying by card or store credit does not pause trading or rule enforcement. If the account reaches its fail level before the extension is active, the breach stands and the charge is voided, or refunded if it has already settled. Once the extension is active, reaching the old fail level alone does not fail the account. The new fail level applies, and every other rule still applies."
+        ],
+        "context_after": [
+          "What if my account breaches while I am paying?",
+          "When does an extension expire?"
+        ],
+        "truncated": true
+      },
+      {
+        "context_before": [
+          "Is it refundable?"
+        ],
+        "removed": [
+          "Once an extension is correctly applied, the fee is non-refundable except as provided in the Loss-Limit Extension Terms or required by law. A later failure, or a daily extension expiring, does not by itself entitle you to a refund. If you were charged and the extension was not applied, the charge is voided or refunded in full."
+        ],
+        "added": [
+          "Once an extension is correctly applied, the fee is non-refundable except as provided in the Loss-Limit Extension Terms or required by law. A later failure, or a daily extension expiring, does not by itself entitle you to a refund. If you paid and the extension was not applied, a card charge is voided or refunded in full, store credit is returned, and a crypto payment is returned as store credit."
+        ],
+        "context_after": [
+          "Where can I see my new limit?"
+        ],
+        "truncated": false
+      },
+      {
+        "context_before": [
+          "Rule Elite Select Account Sizes $5K, $10K, $25K, $50K $10K, $25K, $50K, $100K Profit Target 10% 9% Max Loss Limit 5% static 3% static Daily Loss Limit 3% (3% DLL option) or none (No DLL option) 3% MLL After First Payout Doesn’t move Locks t"
+        ],
+        "removed": [],
+        "added": [
+          "2027 Account",
+          "11 questions",
+          "What is the 2027 Account?",
+          "The 2027 Account is a $2,027 Elite No DLL account. It is a 1-Step evaluation: reach the profit target without breaching the maximum loss limit to receive a Sim Funded account with the same rules and no profit target. It has its own markets, leverage, minimum payout, and bonus case, covered below. Every other Elite No DLL rule applies, in the evaluation and once funded.",
+          "How do I get a 2027 Account?",
+          "The 2027 Account is not sold. You can only get one from: Giveaways Game drops Redemption codes Cases that list it as a prize, such as the 2027 Case",
+          "What are the 2027 Account rules?",
+          "Rule 2027 Account Starting Balance $2,027 Profit Target (10%) $202.70 Max Loss Limit (5%) $101.35 Max Loss Floor $1,925.65 Drawdown Model Static Daily Loss Limit None Consistency Rule None Minimum Trading Days None Evaluation Deadline None Maximum Leverage 27x Total Exposure Cap $54,729 Profit Split 80/20 Minimum Payout (before the split) $27 The profit target and maximum loss limit use equity, including open-position profit or loss. The maximum loss floor never trails your profits and does not move after a payout.",
+          "Which markets can I trade on the 2027 Account?",
+          "Only these markets: NAS100 SP500 BTC Gold (XAU) Oil (CL and BZ) An order that opens a position in any other market is rejected.",
+          "What leverage and exposure apply on the 2027 Account?",
+          "Leverage is up to 27x on every market the account can trade. Open exposure is capped at $54,729, which is 27x the starting balance. The cap applies to each market and to the account in total. NAS100 and SP500 each have their own cap, and CL and BZ share the oil cap. An order that would exceed the leverage or a cap is rejected. Reducing or closing a position is always allowed."
+        ],
+        "context_after": [
+          "Direct Accounts"
+        ],
+        "truncated": true
+      }
+    ],
+    "prev_sha256_short": "3dbc4edcc6cb",
+    "new_sha256_short": "cafcb2638d1b",
+    "history_url": "https://github.com/Kinfxhk/pfd-rule-watch/commits/main/snapshots/mfp_faq.txt",
+    "snapshot_url": "https://github.com/Kinfxhk/pfd-rule-watch/blob/main/snapshots/mfp_faq.txt"
+  },
+  {
     "id": "2027-01-01-vest_claiming_profit-1dbfb67f",
     "detected_at": "2027-01-01T11:31:20+08:00",
     "detected_display": "2027-01-01 11:31 HKT",

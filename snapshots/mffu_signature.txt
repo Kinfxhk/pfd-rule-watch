@@ -16,6 +16,9 @@ $75
 $140
 $280
 Activation fee
+$0
+$0
+$0
 Profit target (Evaluation)
 $500
 $1,000
@@ -109,12 +112,16 @@ Inactivity
 Once you reach the profit target without breaching the MLL, you are promoted to Sim Funded.
 Sim Funded stage
 Your Sim Funded account begins at a
+$0
 balance. The same static MLL and contract limits from Evaluation carry through.
 Parameter
 Signature 5k
 Signature 10k
 Signature 20k
 Starting balance
+$0
+$0
+$0
 Max Loss Limit
 $250 (static)
 $500 (static)
